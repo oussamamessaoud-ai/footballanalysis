@@ -1,0 +1,1707 @@
+match_id,team,player,minute,x,y,shot_outcome,shot_statsbomb_xg,shot_body_part,shot_technique,shot_type,is_goal
+8650,Belgium,Kevin De Bruyne,1,91.0,51.0,Off T,0.020460658,Right Foot,Normal,Open Play,0
+8650,Brazil,Thiago Emiliano da Silva,7,115.0,39.0,Post,0.27402094,Right Foot,Normal,Open Play,0
+8650,Belgium,Eden Hazard,7,106.0,31.0,Blocked,0.06590014,Right Foot,Normal,Open Play,0
+8650,Belgium,Nacer Chadli,7,92.0,29.0,Off T,0.022908047,Right Foot,Normal,Open Play,0
+8650,Brazil,José Paulo Bezzera Maciel Júnior,9,109.0,46.0,Blocked,0.17421605,Right Foot,Normal,Open Play,0
+8650,Brazil,José Paulo Bezzera Maciel Júnior,9,111.0,37.0,Wayward,0.20371178,Right Foot,Normal,Open Play,0
+8650,Belgium,Marouane Fellaini-Bakkioui,12,98.0,38.0,Blocked,0.078730114,Right Foot,Normal,Open Play,0
+8650,Brazil,Gabriel Fernando de Jesus,14,115.0,37.0,Blocked,0.27625608,Left Foot,Normal,Open Play,0
+8650,Brazil,Philippe Coutinho Correia,18,96.0,33.0,Saved,0.06166237,Right Foot,Normal,Open Play,0
+8650,Brazil,Marcelo Vieira da Silva Júnior,25,99.0,18.0,Saved,0.011753061,Left Foot,Normal,Open Play,0
+8650,Brazil,Fernando Luiz Roza,29,103.0,42.0,Blocked,0.06566521,Right Foot,Normal,Open Play,0
+8650,Brazil,Neymar da Silva Santos Junior,29,96.0,20.0,Blocked,0.009290484,Right Foot,Normal,Open Play,0
+8650,Belgium,Kevin De Bruyne,30,102.0,54.0,Goal,0.036171924,Right Foot,Normal,Open Play,1
+8650,Brazil,Gabriel Fernando de Jesus,35,110.0,45.0,Off T,0.24829954,Head,Normal,Open Play,0
+8650,Brazil,Philippe Coutinho Correia,36,98.0,21.0,Saved,0.010265937,Right Foot,Normal,Open Play,0
+8650,Belgium,Kevin De Bruyne,40,99.0,20.0,Saved,0.013607446,Right Foot,Normal,Free Kick,0
+8650,Belgium,Vincent Kompany,41,115.0,32.0,Saved,0.05695575,Right Foot,Backheel,Open Play,0
+8650,Brazil,Philippe Coutinho Correia,51,97.0,27.0,Blocked,0.032326028,Right Foot,Normal,Open Play,0
+8650,Brazil,José Paulo Bezzera Maciel Júnior,54,117.0,51.0,Saved,0.035845775,Right Foot,Normal,Open Play,0
+8650,Belgium,Eden Hazard,61,108.0,27.0,Off T,0.110522054,Left Foot,Normal,Open Play,0
+8650,Brazil,Douglas Costa de Souza,61,112.0,58.0,Saved,0.011885792,Right Foot,Normal,Open Play,0
+8650,Brazil,Philippe Coutinho Correia,63,98.0,36.0,Blocked,0.041887954,Right Foot,Normal,Open Play,0
+8650,Brazil,Douglas Costa de Souza,69,91.0,58.0,Blocked,0.0066976612,Left Foot,Normal,Open Play,0
+8650,Brazil,Douglas Costa de Souza,70,96.0,56.0,Saved,0.02142523,Left Foot,Normal,Open Play,0
+8650,Brazil,Douglas Costa de Souza,74,110.0,58.0,Saved,0.014297066,Right Foot,Normal,Open Play,0
+8650,Brazil,Neymar da Silva Santos Junior,74,109.0,45.0,Blocked,0.1545206,Right Foot,Normal,Open Play,0
+8650,Brazil,Renato Soares de Oliveira Augusto,75,111.0,42.0,Goal,0.22554597,Head,Normal,Open Play,1
+8650,Brazil,Roberto Firmino Barbosa de Oliveira,77,111.0,30.0,Off T,0.080149576,Left Foot,Normal,Open Play,0
+8650,Brazil,Renato Soares de Oliveira Augusto,80,102.0,42.0,Off T,0.14648527,Right Foot,Normal,Open Play,0
+8650,Brazil,Philippe Coutinho Correia,83,107.0,33.0,Off T,0.14369768,Right Foot,Normal,Open Play,0
+8650,Brazil,Philippe Coutinho Correia,91,96.0,37.0,Blocked,0.047560986,Right Foot,Normal,Open Play,0
+8650,Brazil,Neymar da Silva Santos Junior,93,98.0,39.0,Saved,0.047588326,Right Foot,Normal,Open Play,0
+8650,Brazil,Roberto Firmino Barbosa de Oliveira,93,115.0,42.0,Off T,0.2641403,Head,Normal,Open Play,0
+7584,Japan,Shinji Kagawa,0,98.0,47.0,Off T,0.038844906,Left Foot,Normal,Open Play,0
+7584,Japan,Gen Shōji,9,74.0,41.0,Off T,0.0054525062,Right Foot,Normal,Open Play,0
+7584,Belgium,Axel Witsel,15,95.0,33.0,Blocked,0.02329228,Left Foot,Normal,Open Play,0
+7584,Belgium,Vincent Kompany,15,111.0,51.0,Wayward,0.038868416,Head,Normal,Open Play,0
+7584,Belgium,Romelu Lukaku Menama,16,105.0,40.0,Blocked,0.068028904,Left Foot,Normal,Open Play,0
+7584,Belgium,Vincent Kompany,17,111.0,48.0,Wayward,0.062155474,Other,Normal,Open Play,0
+7584,Belgium,Vincent Kompany,17,112.0,50.0,Off T,0.09683723,Right Foot,Half Volley,Open Play,0
+7584,Belgium,Romelu Lukaku Menama,20,101.0,50.0,Blocked,0.053347003,Right Foot,Normal,Open Play,0
+7584,Belgium,Romelu Lukaku Menama,24,114.0,41.0,Wayward,0.29904982,Right Foot,Normal,Open Play,0
+7584,Belgium,Kevin De Bruyne,26,102.0,46.0,Blocked,0.074351706,Right Foot,Normal,Open Play,0
+7584,Belgium,Eden Hazard,26,102.0,26.0,Saved,0.038630188,Left Foot,Normal,Open Play,0
+7584,Belgium,Vincent Kompany,27,118.0,45.0,Wayward,0.37606573,Right Foot,Volley,Open Play,0
+7584,Japan,Takashi Inui,30,110.0,45.0,Saved,0.09179325,Head,Normal,Open Play,0
+7584,Belgium,Eden Hazard,35,103.0,33.0,Blocked,0.15255512,Right Foot,Normal,Open Play,0
+7584,Belgium,Axel Witsel,35,93.0,49.0,Off T,0.02434906,Right Foot,Normal,Open Play,0
+7584,Japan,Yuto Nagatomo,43,109.0,24.0,Blocked,0.0644201,Right Foot,Normal,Open Play,0
+7584,Japan,Genki Haraguchi,47,109.0,54.0,Goal,0.07330411,Right Foot,Normal,Open Play,1
+7584,Belgium,Eden Hazard,48,105.0,47.0,Post,0.10597108,Right Foot,Normal,Open Play,0
+7584,Belgium,Eden Hazard,48,110.0,41.0,Wayward,0.09700912,Right Foot,Normal,Open Play,0
+7584,Japan,Takashi Inui,51,94.0,33.0,Goal,0.024892166,Right Foot,Normal,Open Play,1
+7584,Belgium,Yannick Ferreira Carrasco,56,102.0,26.0,Off T,0.03521874,Right Foot,Normal,Open Play,0
+7584,Japan,Gaku Shibasaki,58,107.0,49.0,Blocked,0.05377961,Head,Normal,Open Play,0
+7584,Belgium,Romelu Lukaku Menama,61,115.0,46.0,Off T,0.15798207,Head,Normal,Open Play,0
+7584,Japan,Genki Haraguchi,63,110.0,48.0,Off T,0.10102822,Right Foot,Normal,Open Play,0
+7584,Belgium,Thomas Meunier,65,100.0,54.0,Off T,0.03213666,Right Foot,Normal,Open Play,0
+7584,Belgium,Romelu Lukaku Menama,67,112.0,46.0,Blocked,0.1751244,Right Foot,Normal,Open Play,0
+7584,Belgium,Jan Vertonghen,68,116.0,23.0,Goal,0.011378314,Head,Lob,Open Play,1
+7584,Belgium,Kevin De Bruyne,72,102.0,45.0,Blocked,0.062116995,Right Foot,Normal,Open Play,0
+7584,Belgium,Marouane Fellaini-Bakkioui,73,114.0,42.0,Goal,0.1826466,Head,Normal,Open Play,1
+7584,Japan,Takashi Inui,74,109.0,30.0,Blocked,0.09275014,Right Foot,Normal,Open Play,0
+7584,Japan,Yuto Nagatomo,74,113.0,23.0,Wayward,0.012124663,Right Foot,Half Volley,Open Play,0
+7584,Belgium,Romelu Lukaku Menama,77,114.0,47.0,Off T,0.11867756,Head,Normal,Open Play,0
+7584,Belgium,Vincent Kompany,79,114.0,57.0,Wayward,0.0088148285,Head,Normal,Open Play,0
+7584,Japan,Keisuke Honda,83,113.0,30.0,Blocked,0.12930113,Left Foot,Normal,Open Play,0
+7584,Belgium,Nacer Chadli,85,113.0,35.0,Saved,0.12926859,Head,Normal,Open Play,0
+7584,Belgium,Romelu Lukaku Menama,85,114.0,44.0,Saved,0.20452708,Head,Normal,Open Play,0
+7584,Belgium,Thomas Meunier,85,80.0,42.0,Off T,0.006299751,Right Foot,Volley,Open Play,0
+7584,Belgium,Jan Vertonghen,86,96.0,24.0,Saved,0.02341678,Left Foot,Normal,Open Play,0
+7584,Japan,Keisuke Honda,92,79.0,39.0,Saved,0.006078651,Left Foot,Normal,Free Kick,0
+7584,Belgium,Nacer Chadli,93,111.0,37.0,Goal,0.25971222,Left Foot,Normal,Open Play,1
+7554,Panama,Edgar Yoel Bárcenas Herrera,3,81.0,40.0,Off T,0.0063411808,Right Foot,Half Volley,Open Play,0
+7554,Panama,Aníbal Cesis Godoy,4,102.0,32.0,Off T,0.10595282,Left Foot,Normal,Open Play,0
+7554,England,John Stones,7,109.0,42.0,Goal,0.1349147,Head,Normal,Open Play,1
+7554,Panama,Edgar Yoel Bárcenas Herrera,15,96.0,49.0,Off T,0.034921248,Left Foot,Normal,Open Play,0
+7554,England,Harry Kane,21,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7554,England,Jesse Lingard,35,98.0,34.0,Goal,0.056802925,Right Foot,Normal,Open Play,1
+7554,England,Raheem Sterling,39,115.0,40.0,Saved,0.43374035,Head,Normal,Open Play,0
+7554,England,John Stones,39,118.0,36.0,Goal,0.5670492,Head,Normal,Open Play,1
+7554,England,Jesse Lingard,41,100.0,40.0,Blocked,0.090631545,Right Foot,Normal,Open Play,0
+7554,England,Harry Kane,45,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7554,England,Ruben Loftus-Cheek,61,97.0,51.0,Blocked,0.03459167,Left Foot,Normal,Open Play,0
+7554,England,Harry Kane,61,105.0,49.0,Goal,0.20022032,Right Foot,Normal,Open Play,1
+7554,Panama,Michael Amir Murillo Bermudez,65,115.0,51.0,Saved,0.13047156,Right Foot,Lob,Open Play,0
+7554,England,Jordan Brian Henderson,72,104.0,45.0,Off T,0.061970674,Right Foot,Volley,Open Play,0
+7554,Panama,Román Aureliano Torres Morcillo,75,116.0,36.0,Off T,0.55906206,Right Foot,Normal,Open Play,0
+7554,Panama,Felipe Abdiel Baloy Ramírez,77,109.0,44.0,Goal,0.17428838,Right Foot,Half Volley,Open Play,1
+7554,England,Raheem Sterling,81,93.0,30.0,Off T,0.021399647,Right Foot,Normal,Open Play,0
+7554,Panama,Blas Antonio Miguel Pérez Ortega,93,106.0,41.0,Blocked,0.059005667,Left Foot,Normal,Open Play,0
+7554,Panama,José Luis Rodríguez Francis,94,94.0,20.0,Off T,0.009995836,Left Foot,Normal,Open Play,0
+7539,Senegal,Salif Sané,12,84.0,34.0,Off T,0.009712145,Right Foot,Normal,Free Kick,0
+7539,Poland,Piotr Zieliński,19,95.0,35.0,Wayward,0.029653154,Left Foot,Half Volley,Open Play,0
+7539,Poland,Kamil Grosicki,19,111.0,49.0,Off T,0.24497952,Head,Diving Header,Open Play,0
+7539,Poland,Robert Lewandowski,22,101.0,46.0,Off T,0.055568192,Left Foot,Volley,Open Play,0
+7539,Senegal,Idrissa Gana Gueye,36,99.0,48.0,Blocked,0.039492566,Right Foot,Normal,Open Play,0
+7539,Senegal,Salif Sané,41,114.0,43.0,Off T,0.14218889,Head,Normal,Open Play,0
+7539,Senegal,Idrissa Gana Gueye,46,98.0,62.0,Blocked,0.015028189,Right Foot,Normal,Open Play,0
+7539,Poland,Robert Lewandowski,50,96.0,47.0,Saved,0.07070428,Right Foot,Normal,Free Kick,0
+7539,Senegal,Sadio Mané,51,109.0,35.0,Blocked,0.13267757,Left Foot,Volley,Open Play,0
+7539,Senegal,Mame Biram Diouf,53,108.0,40.0,Wayward,0.097462624,Right Foot,Half Volley,Open Play,0
+7539,Poland,Łukasz Piszczek,55,113.0,53.0,Off T,0.04273148,Right Foot,Volley,Open Play,0
+7539,Senegal,M'Baye Babacar Niang,59,113.0,40.0,Goal,0.99118865,Right Foot,Normal,Open Play,1
+7539,Poland,Kamil Grosicki,66,92.0,46.0,Blocked,0.035614714,Right Foot,Normal,Open Play,0
+7539,Poland,Arkadiusz Milik,69,116.0,46.0,Off T,0.12166226,Left Foot,Normal,Open Play,0
+7539,Poland,Dawid Kownacki,78,111.0,45.0,Saved,0.05977887,Head,Normal,Open Play,0
+7539,Poland,Grzegorz Krychowiak,85,114.0,39.0,Goal,0.36511415,Head,Diving Header,Open Play,1
+7539,Poland,Kamil Grosicki,91,88.0,38.0,Wayward,0.016516764,Left Foot,Half Volley,Open Play,0
+7550,Switzerland,Granit Xhaka,3,84.0,51.0,Off T,0.0065200645,Left Foot,Normal,Open Play,0
+7550,Serbia,Aleksandar Mitrović,4,114.0,38.0,Saved,0.24064535,Head,Normal,Open Play,0
+7550,Serbia,Filip Kostić,4,108.0,37.0,Wayward,0.08914139,Left Foot,Normal,Open Play,0
+7550,Serbia,Aleksandar Mitrović,4,115.0,39.0,Goal,0.2980266,Head,Normal,Open Play,1
+7550,Switzerland,Xherdan Shaqiri,8,95.0,58.0,Blocked,0.007398513,Left Foot,Normal,Open Play,0
+7550,Switzerland,Blerim Džemaili,9,111.0,38.0,Off T,0.15404725,Left Foot,Half Volley,Open Play,0
+7550,Serbia,Aleksandar Mitrović,13,104.0,33.0,Off T,0.06612923,Head,Normal,Open Play,0
+7550,Serbia,Sergej Milinković-Savić,15,100.0,52.0,Off T,0.035976026,Right Foot,Normal,Open Play,0
+7550,Serbia,Aleksandar Mitrović,18,104.0,32.0,Off T,0.0383034,Right Foot,Overhead Kick,Open Play,0
+7550,Switzerland,Xherdan Shaqiri,22,100.0,41.0,Blocked,0.041592665,Left Foot,Normal,Open Play,0
+7550,Switzerland,Stephan Lichtsteiner,22,97.0,51.0,Blocked,0.025827019,Right Foot,Half Volley,Open Play,0
+7550,Switzerland,Manuel Obafemi Akanji,25,113.0,37.0,Off T,0.090298526,Head,Normal,Open Play,0
+7550,Switzerland,Blerim Džemaili,29,111.0,39.0,Saved,0.24026676,Right Foot,Half Volley,Open Play,0
+7550,Switzerland,Fabian Lukas Schär,30,113.0,44.0,Off T,0.0712261,Head,Normal,Open Play,0
+7550,Serbia,Dušan Tadić,36,99.0,49.0,Saved,0.03371678,Right Foot,Half Volley,Open Play,0
+7550,Serbia,Aleksandar Mitrović,41,109.0,43.0,Off T,0.063381545,Head,Normal,Open Play,0
+7550,Serbia,Nemanja Matić,43,118.0,32.0,Off T,0.07350789,Other,Normal,Open Play,0
+7550,Serbia,Dušan Tadić,45,100.0,49.0,Off T,0.05983005,Left Foot,Volley,Open Play,0
+7550,Switzerland,Ricardo Iván Rodríguez Araya,49,98.0,18.0,Wayward,0.00962483,Right Foot,Normal,Open Play,0
+7550,Serbia,Aleksandar Mitrović,51,114.0,43.0,Off T,0.10194914,Head,Normal,Open Play,0
+7550,Switzerland,Xherdan Shaqiri,51,106.0,55.0,Blocked,0.057581827,Left Foot,Normal,Open Play,0
+7550,Switzerland,Granit Xhaka,51,95.0,22.0,Goal,0.009642546,Left Foot,Normal,Open Play,1
+7550,Switzerland,Xherdan Shaqiri,57,107.0,62.0,Post,0.010486914,Left Foot,Normal,Open Play,0
+7550,Serbia,Adem Ljajić,76,104.0,29.0,Blocked,0.052877877,Right Foot,Normal,Open Play,0
+7550,Switzerland,Breel-Donald Embolo,81,86.0,40.0,Saved,0.027681582,Right Foot,Normal,Open Play,0
+7550,Switzerland,Xherdan Shaqiri,82,86.0,36.0,Off T,0.018171605,Left Foot,Normal,Open Play,0
+7550,Switzerland,Mario Gavranović,83,110.0,43.0,Saved,0.22874036,Right Foot,Half Volley,Open Play,0
+7550,Switzerland,Ricardo Iván Rodríguez Araya,85,94.0,30.0,Blocked,0.05241076,Left Foot,Normal,Free Kick,0
+7550,Switzerland,Manuel Obafemi Akanji,85,108.0,37.0,Blocked,0.08491014,Left Foot,Normal,Open Play,0
+7550,Switzerland,Xherdan Shaqiri,89,111.0,31.0,Goal,0.36896914,Left Foot,Normal,Open Play,1
+7550,Switzerland,Xherdan Shaqiri,95,99.0,33.0,Off T,0.051912088,Left Foot,Normal,Open Play,0
+7538,Sweden,Mikael Lustig,12,85.0,51.0,Blocked,0.0075467415,Right Foot,Half Volley,Open Play,0
+7538,Sweden,Marcus Berg,19,113.0,38.0,Saved,0.48333976,Left Foot,Normal,Open Play,0
+7538,Sweden,Pontus Jansson,20,109.0,39.0,Off T,0.08360676,Head,Normal,Open Play,0
+7538,Sweden,Andreas Granqvist,28,111.0,32.0,Blocked,0.08389724,Head,Normal,Open Play,0
+7538,Sweden,Marcus Berg,28,112.0,34.0,Blocked,0.09769604,Left Foot,Normal,Open Play,0
+7538,South Korea,Jae-Sung Lee,36,106.0,56.0,Blocked,0.041962028,Left Foot,Normal,Open Play,0
+7538,Sweden,Emil Peter Forsberg,38,90.0,24.0,Blocked,0.0065049785,Right Foot,Normal,Open Play,0
+7538,Sweden,Marcus Berg,42,118.0,29.0,Wayward,0.022509541,Right Foot,Half Volley,Open Play,0
+7538,Sweden,Emil Peter Forsberg,43,94.0,29.0,Blocked,0.019979231,Right Foot,Half Volley,Open Play,0
+7538,Sweden,Andreas Granqvist,43,104.0,28.0,Saved,0.082305975,Right Foot,Normal,Open Play,0
+7538,Sweden,Viktor Claesson,46,111.0,38.0,Blocked,0.06819925,Head,Normal,Open Play,0
+7538,Sweden,Emil Peter Forsberg,48,99.0,37.0,Off T,0.058042593,Right Foot,Normal,Open Play,0
+7538,South Korea,Ja-Cheol Koo,51,107.0,30.0,Off T,0.11802932,Head,Normal,Open Play,0
+7538,Sweden,Ola Toivonen,55,113.0,37.0,Saved,0.10468406,Head,Normal,Open Play,0
+7538,South Korea,Min-Woo Kim,56,97.0,25.0,Blocked,0.026066551,Right Foot,Normal,Open Play,0
+7538,Sweden,Andreas Granqvist,64,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7538,Sweden,Sebastian Larsson,68,83.0,47.0,Blocked,0.006241017,Right Foot,Normal,Open Play,0
+7538,Sweden,Emil Peter Forsberg,68,98.0,33.0,Blocked,0.057121377,Right Foot,Normal,Open Play,0
+7538,Sweden,Viktor Claesson,70,99.0,48.0,Wayward,0.049949892,Right Foot,Half Volley,Open Play,0
+7538,South Korea,Seung-Woo Lee,81,100.0,56.0,Blocked,0.028747292,Left Foot,Normal,Open Play,0
+7538,South Korea,Hee-Chan Hwang,90,110.0,38.0,Off T,0.19956683,Head,Normal,Open Play,0
+7534,Mexico,Hirving Rodrigo Lozano Bahena,0,111.0,29.0,Blocked,0.11827388,Right Foot,Normal,Open Play,0
+7534,Germany,Timo Werner,2,114.0,54.0,Off T,0.049711905,Right Foot,Normal,Open Play,0
+7534,Germany,Mats Hummels,6,103.0,41.0,Saved,0.07167251,Left Foot,Half Volley,Open Play,0
+7534,Mexico,Miguel Arturo Layún Prado,8,95.0,38.0,Off T,0.08506853,Right Foot,Normal,Free Kick,0
+7534,Mexico,Héctor Miguel Herrera López,9,91.0,40.0,Saved,0.028636595,Right Foot,Normal,Open Play,0
+7534,Mexico,Héctor Alfredo Moreno Herrera,13,110.0,39.0,Saved,0.09705013,Head,Normal,Open Play,0
+7534,Germany,Julian Draxler,15,94.0,28.0,Saved,0.020290153,Right Foot,Half Volley,Open Play,0
+7534,Germany,Toni Kroos,15,87.0,23.0,Blocked,0.0056767375,Right Foot,Normal,Open Play,0
+7534,Germany,Timo Werner,19,105.0,46.0,Saved,0.12941124,Left Foot,Normal,Open Play,0
+7534,Germany,Toni Kroos,21,97.0,27.0,Saved,0.028065955,Left Foot,Normal,Open Play,0
+7534,Mexico,Javier Hernández Balcázar,22,100.0,31.0,Blocked,0.043891508,Left Foot,Normal,Open Play,0
+7534,Mexico,Miguel Arturo Layún Prado,26,95.0,39.0,Off T,0.041151885,Right Foot,Normal,Open Play,0
+7534,Mexico,Miguel Arturo Layún Prado,28,97.0,34.0,Saved,0.043912183,Right Foot,Normal,Open Play,0
+7534,Mexico,Hirving Rodrigo Lozano Bahena,34,109.0,32.0,Goal,0.19460402,Right Foot,Normal,Open Play,1
+7534,Germany,Sami Khedira,36,107.0,50.0,Blocked,0.06585366,Right Foot,Volley,Open Play,0
+7534,Germany,Toni Kroos,38,95.0,49.0,Saved,0.06350054,Right Foot,Normal,Free Kick,0
+7534,Mexico,Carlos Alberto Vela Garrido,44,102.0,32.0,Off T,0.13477883,Left Foot,Normal,Open Play,0
+7534,Germany,Marvin Plattenhardt,47,95.0,30.0,Saved,0.02910846,Left Foot,Normal,Open Play,0
+7534,Germany,Joshua Kimmich,52,93.0,40.0,Off T,0.028271182,Left Foot,Normal,Open Play,0
+7534,Germany,Julian Draxler,54,105.0,25.0,Blocked,0.048906885,Right Foot,Normal,Open Play,0
+7534,Germany,Toni Kroos,54,102.0,36.0,Blocked,0.07452877,Right Foot,Normal,Open Play,0
+7534,Mexico,José Andrés Guardado Hernández,56,102.0,29.0,Off T,0.074448265,Left Foot,Normal,Open Play,0
+7534,Germany,Julian Draxler,60,99.0,31.0,Blocked,0.04040635,Right Foot,Normal,Open Play,0
+7534,Germany,Joshua Kimmich,64,109.0,41.0,Off T,0.114304304,Right Foot,Overhead Kick,Open Play,0
+7534,Germany,Julian Draxler,66,104.0,31.0,Off T,0.041622043,Right Foot,Normal,Open Play,0
+7534,Germany,Timo Werner,67,114.0,34.0,Off T,0.3045737,Right Foot,Volley,Open Play,0
+7534,Germany,Marco Reus,70,114.0,58.0,Off T,0.009542241,Right Foot,Volley,Open Play,0
+7534,Germany,Toni Kroos,75,100.0,49.0,Off T,0.04795046,Right Foot,Normal,Open Play,0
+7534,Germany,Julian Draxler,76,106.0,40.0,Blocked,0.10941726,Left Foot,Normal,Open Play,0
+7534,Mexico,Miguel Arturo Layún Prado,77,97.0,48.0,Off T,0.073443435,Right Foot,Normal,Open Play,0
+7534,Germany,Mesut Özil,78,99.0,52.0,Blocked,0.034154605,Left Foot,Half Volley,Open Play,0
+7534,Mexico,Miguel Arturo Layún Prado,81,101.0,54.0,Off T,0.058029506,Right Foot,Normal,Open Play,0
+7534,Germany,Toni Kroos,83,99.0,33.0,Saved,0.050513986,Left Foot,Normal,Open Play,0
+7534,Germany,Mario Gómez García,85,113.0,35.0,Blocked,0.090416625,Head,Normal,Open Play,0
+7534,Germany,Mario Gómez García,86,113.0,40.0,Off T,0.24410489,Head,Normal,Open Play,0
+7534,Germany,Mario Gómez García,88,117.0,39.0,Saved,0.55386275,Right Foot,Normal,Open Play,0
+7534,Germany,Julian Brandt,88,96.0,31.0,Off T,0.035709005,Right Foot,Half Volley,Open Play,0
+7534,Germany,Jérôme Boateng,89,95.0,59.0,Saved,0.0076826327,Left Foot,Normal,Open Play,0
+7543,Spain,Daniel Carvajal Ramos,3,101.0,62.0,Off T,0.0062442855,Right Foot,Half Volley,Open Play,0
+7543,Iran,Vahid Amiri,5,95.0,26.0,Off T,0.017048458,Left Foot,Volley,Open Play,0
+7543,Spain,Diego da Silva Costa,9,114.0,45.0,Wayward,0.101224825,Head,Normal,Open Play,0
+7543,Iran,Karim Ansarifard,13,93.0,37.0,Off T,0.030081216,Left Foot,Normal,Open Play,0
+7543,Spain,David Josué Jiménez Silva,18,97.0,48.0,Blocked,0.036545493,Left Foot,Normal,Open Play,0
+7543,Spain,Sergio Ramos García,21,88.0,34.0,Blocked,0.02891147,Right Foot,Normal,Free Kick,0
+7543,Spain,David Josué Jiménez Silva,24,95.0,49.0,Saved,0.056378577,Left Foot,Normal,Free Kick,0
+7543,Spain,David Josué Jiménez Silva,29,113.0,40.0,Off T,0.18056935,Left Foot,Normal,Open Play,0
+7543,Spain,Francisco Román Alarcón Suárez,30,98.0,61.0,Off T,0.008805185,Right Foot,Normal,Open Play,0
+7543,Spain,David Josué Jiménez Silva,41,113.0,36.0,Blocked,0.14056613,Left Foot,Normal,Open Play,0
+7543,Spain,Francisco Román Alarcón Suárez,44,96.0,29.0,Blocked,0.029175429,Right Foot,Normal,Open Play,0
+7543,Spain,David Josué Jiménez Silva,46,104.0,48.0,Blocked,0.077532336,Left Foot,Normal,Open Play,0
+7543,Spain,Gerard Piqué Bernabéu,48,114.0,41.0,Blocked,0.23135321,Right Foot,Normal,Open Play,0
+7543,Spain,Sergio Busquets i Burgos,49,96.0,43.0,Saved,0.036238745,Right Foot,Normal,Open Play,0
+7543,Spain,Diego da Silva Costa,50,113.0,31.0,Wayward,0.11566157,Left Foot,Normal,Open Play,0
+7543,Spain,Francisco Román Alarcón Suárez,51,105.0,51.0,Off T,0.05967502,Right Foot,Normal,Open Play,0
+7543,Iran,Karim Ansarifard,52,104.0,28.0,Off T,0.041793868,Right Foot,Normal,Open Play,0
+7543,Spain,Diego da Silva Costa,53,107.0,36.0,Goal,0.25931305,Right Foot,Normal,Open Play,1
+7543,Iran,Mehdi Taremi,59,112.0,39.0,Off T,0.0797548,Head,Normal,Open Play,0
+7543,Spain,Sergio Ramos García,69,109.0,46.0,Blocked,0.089459024,Right Foot,Normal,Open Play,0
+7543,Spain,Gerard Piqué Bernabéu,69,118.0,39.0,Blocked,0.69309485,Left Foot,Normal,Open Play,0
+7543,Spain,Francisco Román Alarcón Suárez,77,99.0,56.0,Blocked,0.046205834,Right Foot,Normal,Free Kick,0
+7543,Iran,Mehdi Taremi,81,117.0,47.0,Off T,0.13669233,Head,Normal,Open Play,0
+7543,Iran,Sardar Azmoun,90,109.0,37.0,Wayward,0.121088564,Head,Normal,Open Play,0
+7544,Uruguay,Luis Alberto Suárez Díaz,1,101.0,30.0,Blocked,0.03504409,Left Foot,Half Volley,Open Play,0
+7544,Saudi Arabia,Mohammed Al Burayk,7,93.0,31.0,Blocked,0.05547695,Right Foot,Normal,Free Kick,0
+7544,Uruguay,Edinson Roberto Cavani Gómez,12,110.0,34.0,Off T,0.101114124,Left Foot,Half Volley,Open Play,0
+7544,Uruguay,Luis Alberto Suárez Díaz,14,119.0,53.0,Off T,0.011932639,Right Foot,Half Volley,Open Play,0
+7544,Saudi Arabia,Fahad Mosaed Al Muwallad Al Harbi,20,111.0,57.0,Off T,0.0121245505,Right Foot,Normal,Open Play,0
+7544,Uruguay,Luis Alberto Suárez Díaz,22,114.0,43.0,Goal,0.40584227,Left Foot,Volley,Open Play,1
+7544,Uruguay,Edinson Roberto Cavani Gómez,24,110.0,52.0,Blocked,0.1273453,Right Foot,Normal,Open Play,0
+7544,Saudi Arabia,Hattan Babhir,25,96.0,58.0,Saved,0.0094235735,Left Foot,Normal,Open Play,0
+7544,Saudi Arabia,Hattan Babhir,28,112.0,49.0,Off T,0.10249908,Right Foot,Normal,Open Play,0
+7544,Saudi Arabia,Salem Mohammed Al Dawsari,37,83.0,40.0,Off T,0.0055306493,Right Foot,Normal,Open Play,0
+7544,Uruguay,Luis Alberto Suárez Díaz,50,87.0,42.0,Saved,0.023920795,Right Foot,Normal,Free Kick,0
+7544,Uruguay,Carlos Andrés Sánchez Arcosa,61,112.0,47.0,Off T,0.15817063,Head,Diving Header,Open Play,0
+7544,Uruguay,Luis Alberto Suárez Díaz,63,105.0,59.0,Blocked,0.009338622,Left Foot,Normal,Open Play,0
+7544,Uruguay,José Martín Cáceres Silva,67,114.0,43.0,Off T,0.17345619,Head,Normal,Open Play,0
+7544,Uruguay,José Martín Cáceres Silva,76,112.0,34.0,Blocked,0.193565,Right Foot,Half Volley,Open Play,0
+7544,Uruguay,Lucas Torreira Di Pascua,79,92.0,40.0,Blocked,0.025469651,Right Foot,Normal,Open Play,0
+7544,Uruguay,Edinson Roberto Cavani Gómez,79,105.0,45.0,Off T,0.08319649,Head,Normal,Open Play,0
+7544,Uruguay,Edinson Roberto Cavani Gómez,85,104.0,41.0,Saved,0.37744683,Right Foot,Normal,Open Play,0
+7544,Uruguay,Luis Alberto Suárez Díaz,88,102.0,40.0,Wayward,0.0815443,Other,Half Volley,Open Play,0
+7544,Saudi Arabia,Yasir Gharsan Al Shahrani,89,94.0,21.0,Blocked,0.008307631,Left Foot,Normal,Open Play,0
+7544,Saudi Arabia,Mohammed Kanoo,89,111.0,47.0,Saved,0.05516719,Head,Normal,Open Play,0
+7544,Saudi Arabia,Yasir Gharsan Al Shahrani,90,98.0,24.0,Blocked,0.024956208,Right Foot,Normal,Open Play,0
+7546,Peru,Édison Michael Flores Peralta,1,96.0,43.0,Blocked,0.04638079,Left Foot,Normal,Open Play,0
+7546,Peru,Víctor Yoshimar Yotún Flores,5,62.0,36.0,Off T,0.002964359,Left Foot,Normal,Open Play,0
+7546,France,Antoine Griezmann,10,114.0,54.0,Off T,0.040895715,Right Foot,Normal,Open Play,0
+7546,France,Paul Pogba,11,88.0,54.0,Off T,0.009108837,Right Foot,Normal,Open Play,0
+7546,France,Raphaël Varane,13,115.0,34.0,Off T,0.10144759,Head,Normal,Open Play,0
+7546,France,Antoine Griezmann,15,102.0,51.0,Saved,0.051455326,Right Foot,Half Volley,Open Play,0
+7546,Peru,Édison Michael Flores Peralta,23,97.0,27.0,Off T,0.027215322,Left Foot,Normal,Open Play,0
+7546,Peru,José Paolo Guerrero Gonzáles,30,110.0,33.0,Saved,0.20325628,Left Foot,Normal,Open Play,0
+7546,France,Kylian Mbappé Lottin,32,112.0,38.0,Saved,0.27977735,Right Foot,Backheel,Open Play,0
+7546,France,Olivier Giroud,33,109.0,29.0,Blocked,0.09149722,Left Foot,Normal,Open Play,0
+7546,France,Kylian Mbappé Lottin,33,119.0,41.0,Goal,0.9293175,Right Foot,Volley,Open Play,1
+7546,France,Lucas Hernández Pi,42,109.0,27.0,Saved,0.053871572,Left Foot,Normal,Open Play,0
+7546,France,Lucas Hernández Pi,42,112.0,29.0,Off T,0.115647,Left Foot,Volley,Open Play,0
+7546,Peru,Pedro Jesús Aquino Sánchez,49,93.0,39.0,Post,0.032040957,Right Foot,Normal,Open Play,0
+7546,Peru,Christian Alberto Cueva Bravo,57,101.0,30.0,Blocked,0.049853675,Right Foot,Normal,Open Play,0
+7546,Peru,André Martín Carrillo Díaz,60,94.0,37.0,Off T,0.03232524,Right Foot,Normal,Open Play,0
+7546,Peru,José Paolo Guerrero Gonzáles,66,105.0,40.0,Wayward,0.10677668,Head,Normal,Open Play,0
+7546,Peru,Luis Jan Piers Advíncula Castrillón,67,98.0,61.0,Off T,0.009771249,Left Foot,Normal,Open Play,0
+7546,Peru,Jefferson Agustín Farfán Guadalupe,73,116.0,29.0,Off T,0.046855085,Left Foot,Volley,Open Play,0
+7546,France,Ousmane Dembélé,81,105.0,44.0,Off T,0.07033722,Left Foot,Half Volley,Open Play,0
+7546,Peru,José Paolo Guerrero Gonzáles,87,87.0,43.0,Saved,0.02880108,Right Foot,Normal,Free Kick,0
+7546,France,Blaise Matuidi,91,97.0,40.0,Off T,0.039226346,Left Foot,Volley,Open Play,0
+7546,Peru,José Paolo Guerrero Gonzáles,92,107.0,30.0,Off T,0.038980518,Head,Normal,Open Play,0
+7546,France,Olivier Giroud,93,106.0,32.0,Blocked,0.07983788,Left Foot,Normal,Open Play,0
+7545,Croatia,Ivan Perišić,4,109.0,27.0,Saved,0.10931223,Left Foot,Normal,Open Play,0
+7545,Argentina,Maximiliano Eduardo Meza,12,104.0,41.0,Blocked,0.07232099,Right Foot,Normal,Open Play,0
+7545,Croatia,Marcelo Brozović,20,87.0,35.0,Blocked,0.017617416,Right Foot,Normal,Open Play,0
+7545,Argentina,Enzo Nicolás Pérez,29,106.0,33.0,Off T,0.33644146,Left Foot,Normal,Open Play,0
+7545,Croatia,Mario Mandžukić,32,115.0,34.0,Off T,0.2433502,Head,Diving Header,Open Play,0
+7545,Croatia,Ante Rebić,46,99.0,34.0,Off T,0.09167263,Right Foot,Normal,Open Play,0
+7545,Argentina,Marcos Javier Acuña,48,96.0,28.0,Blocked,0.037094012,Left Foot,Normal,Open Play,0
+7545,Argentina,Sergio Leonel Agüero del Castillo,52,111.0,29.0,Saved,0.13586974,Left Foot,Normal,Open Play,0
+7545,Croatia,Ante Rebić,52,108.0,30.0,Goal,0.3903937,Right Foot,Volley,Open Play,1
+7545,Argentina,Maximiliano Eduardo Meza,63,113.0,34.0,Saved,0.1882397,Left Foot,Normal,Open Play,0
+7545,Argentina,Lionel Andrés Messi Cuccittini,63,117.0,36.0,Blocked,0.2574592,Left Foot,Normal,Open Play,0
+7545,Argentina,Nicolás Hernán Otamendi,63,109.0,43.0,Off T,0.06496638,Head,Normal,Open Play,0
+7545,Croatia,Mario Mandžukić,65,115.0,49.0,Off T,0.19214138,Right Foot,Normal,Open Play,0
+7545,Argentina,Paulo Bruno Exequiel Dybala,70,107.0,59.0,Off T,0.011055459,Left Foot,Normal,Open Play,0
+7545,Croatia,Ivan Rakitić,79,103.0,24.0,Blocked,0.02916088,Right Foot,Normal,Open Play,0
+7545,Croatia,Luka Modrić,79,93.0,45.0,Goal,0.026013188,Right Foot,Normal,Open Play,1
+7545,Argentina,Gonzalo Gerardo Higuaín,83,100.0,27.0,Saved,0.036090992,Right Foot,Normal,Open Play,0
+7545,Croatia,Ivan Rakitić,85,89.0,36.0,Post,0.039510775,Right Foot,Normal,Free Kick,0
+7545,Croatia,Mateo Kovačić,85,103.0,34.0,Off T,0.10598648,Head,Normal,Open Play,0
+7545,Croatia,Mario Mandžukić,88,99.0,50.0,Blocked,0.04277814,Left Foot,Normal,Open Play,0
+7545,Croatia,Luka Modrić,88,87.0,54.0,Off T,0.007149363,Right Foot,Normal,Open Play,0
+7545,Argentina,Maximiliano Eduardo Meza,90,108.0,31.0,Blocked,0.07852001,Left Foot,Normal,Open Play,0
+7545,Croatia,Ivan Rakitić,90,98.0,38.0,Saved,0.10333694,Right Foot,Normal,Open Play,0
+7545,Croatia,Ivan Rakitić,90,112.0,40.0,Goal,0.43328673,Right Foot,Normal,Open Play,1
+7585,England,Ashley Young,5,115.0,18.0,Saved,0.009816105,Right Foot,Normal,Free Kick,0
+7585,England,Raheem Sterling,7,112.0,54.0,Blocked,0.03820353,Right Foot,Normal,Open Play,0
+7585,England,Raheem Sterling,12,98.0,37.0,Blocked,0.045127578,Right Foot,Normal,Open Play,0
+7585,England,Harry Kane,15,119.0,36.0,Off T,0.6250739,Head,Normal,Open Play,0
+7585,Colombia,Juan Guillermo Cuadrado Bello,21,97.0,56.0,Blocked,0.021760419,Right Foot,Normal,Open Play,0
+7585,Colombia,Johan Andrés Mojica Palacio,21,90.0,18.0,Off T,0.0061799968,Left Foot,Normal,Open Play,0
+7585,England,Raheem Sterling,30,101.0,46.0,Blocked,0.06310501,Left Foot,Normal,Open Play,0
+7585,Colombia,Juan Fernando Quintero Paniagua,32,92.0,49.0,Off T,0.02860382,Left Foot,Normal,Open Play,0
+7585,England,Kieran Trippier,41,99.0,31.0,Off T,0.0893018,Right Foot,Normal,Free Kick,0
+7585,England,Harry Kane,44,94.0,59.0,Off T,0.008124489,Right Foot,Normal,Open Play,0
+7585,Colombia,Juan Fernando Quintero Paniagua,46,97.0,52.0,Saved,0.030466357,Left Foot,Normal,Open Play,0
+7585,England,Jesse Lingard,46,108.0,50.0,Off T,0.06307399,Right Foot,Volley,Open Play,0
+7585,England,Harry Kane,56,108.0,40.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7585,Colombia,Juan Fernando Quintero Paniagua,58,78.0,41.0,Blocked,0.0063226367,Left Foot,Normal,Open Play,0
+7585,England,Bamidele Alli,62,117.0,32.0,Off T,0.10895206,Head,Normal,Open Play,0
+7585,England,Harry Maguire,72,108.0,45.0,Off T,0.059315044,Head,Normal,Open Play,0
+7585,Colombia,Juan Guillermo Cuadrado Bello,80,108.0,52.0,Off T,0.079690136,Right Foot,Normal,Open Play,0
+7585,England,Harry Maguire,83,115.0,31.0,Off T,0.089014076,Head,Normal,Open Play,0
+7585,Colombia,Davinson Sánchez Mina,84,110.0,46.0,Wayward,0.12324874,Head,Normal,Open Play,0
+7585,Colombia,Radamel Falcao García Zárate,85,114.0,45.0,Off T,0.09918101,Head,Normal,Open Play,0
+7585,Colombia,Radamel Falcao García Zárate,86,94.0,47.0,Saved,0.02089629,Right Foot,Normal,Open Play,0
+7585,Colombia,Andrés Mateus Uribe Villa,91,82.0,41.0,Saved,0.00644605,Right Foot,Normal,Open Play,0
+7585,Colombia,Yerry Fernando Mina González,92,114.0,41.0,Goal,0.1694467,Head,Normal,Open Play,1
+7585,Colombia,Carlos Arturo Bacca Ahumada,100,109.0,42.0,Blocked,0.06629666,Head,Normal,Open Play,0
+7585,Colombia,Davinson Sánchez Mina,101,109.0,42.0,Off T,0.0617387,Head,Normal,Open Play,0
+7585,Colombia,Radamel Falcao García Zárate,103,108.0,39.0,Off T,0.1108727,Head,Normal,Open Play,0
+7585,England,Jesse Lingard,105,98.0,45.0,Blocked,0.04739213,Left Foot,Volley,Open Play,0
+7585,England,Jamie Vardy,107,112.0,56.0,Blocked,0.013426386,Right Foot,Normal,Open Play,0
+7585,England,Danny Rose,111,113.0,25.0,Off T,0.01549221,Left Foot,Normal,Open Play,0
+7585,England,Eric Dier,114,112.0,44.0,Off T,0.11420015,Head,Normal,Open Play,0
+7585,England,Harry Maguire,118,111.0,45.0,Wayward,0.07117139,Head,Normal,Open Play,0
+7585,Colombia,Radamel Falcao García Zárate,120,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7585,England,Harry Kane,121,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7585,Colombia,Juan Guillermo Cuadrado Bello,121,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7585,England,Marcus Rashford,122,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7585,Colombia,Luis Fernando Muriel Fruto,123,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7585,England,Jordan Brian Henderson,123,109.0,41.0,Saved,0.7835,Right Foot,Normal,Penalty,0
+7585,Colombia,Andrés Mateus Uribe Villa,124,109.0,41.0,Post,0.7835,Right Foot,Normal,Penalty,0
+7585,England,Kieran Trippier,125,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7585,Colombia,Carlos Arturo Bacca Ahumada,126,109.0,41.0,Saved,0.7835,Right Foot,Normal,Penalty,0
+7585,England,Eric Dier,127,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7569,Tunisia,Ferjani Sassi,6,101.0,40.0,Blocked,0.12016924,Right Foot,Normal,Open Play,0
+7569,Tunisia,Naïm Sliti,6,104.0,33.0,Wayward,0.18272044,Right Foot,Overhead Kick,Open Play,0
+7569,Panama,Ricardo Guardia Avila,8,78.0,22.0,Off T,0.006804785,Left Foot,Normal,Open Play,0
+7569,Tunisia,Naïm Sliti,8,95.0,42.0,Off T,0.056628663,Right Foot,Half Volley,Open Play,0
+7569,Panama,Gabriel Arturo Torres Tejada,10,113.0,32.0,Wayward,0.15354061,Other,Normal,Open Play,0
+7569,Tunisia,Fakhreddine Ben Youssef,15,104.0,27.0,Blocked,0.048992414,Right Foot,Normal,Open Play,0
+7569,Tunisia,Naïm Sliti,20,102.0,48.0,Saved,0.07830034,Right Foot,Volley,Open Play,0
+7569,Panama,Luis Carlos Ovalle Victoria,32,90.0,20.0,Saved,0.0069125295,Right Foot,Normal,Open Play,0
+7569,Panama,Román Aureliano Torres Morcillo,32,108.0,30.0,Blocked,0.064090684,Right Foot,Normal,Open Play,0
+7569,Panama,José Luis Rodríguez Francis,32,94.0,34.0,Blocked,0.03133579,Left Foot,Normal,Open Play,0
+7569,Tunisia,Fakhreddine Ben Youssef,38,116.0,38.0,Off T,0.30306762,Head,Normal,Open Play,0
+7569,Tunisia,Wahbi Khazri,40,109.0,54.0,Off T,0.048267953,Right Foot,Volley,Open Play,0
+7569,Tunisia,Wahbi Khazri,45,105.0,54.0,Blocked,0.04845559,Right Foot,Volley,Open Play,0
+7569,Tunisia,Wahbi Khazri,45,109.0,54.0,Saved,0.05502656,Right Foot,Volley,Open Play,0
+7569,Tunisia,Fakhreddine Ben Youssef,50,114.0,40.0,Goal,0.55791056,Right Foot,Normal,Open Play,1
+7569,Tunisia,Fakhreddine Ben Youssef,52,109.0,47.0,Saved,0.40925014,Right Foot,Normal,Open Play,0
+7569,Tunisia,Hamdi Nagguez,55,113.0,50.0,Wayward,0.08575495,Other,Volley,Open Play,0
+7569,Tunisia,Ghilane Chalali,56,103.0,51.0,Wayward,0.060271066,Right Foot,Half Volley,Open Play,0
+7569,Tunisia,Wahbi Khazri,61,104.0,56.0,Saved,0.034605168,Right Foot,Normal,Open Play,0
+7569,Panama,Edgar Yoel Bárcenas Herrera,62,104.0,42.0,Saved,0.19272226,Right Foot,Volley,Open Play,0
+7569,Tunisia,Wahbi Khazri,65,117.0,43.0,Goal,0.7630343,Right Foot,Normal,Open Play,1
+7569,Panama,José Luis Rodríguez Francis,69,108.0,31.0,Saved,0.07895462,Left Foot,Normal,Open Play,0
+7569,Panama,Aníbal Cesis Godoy,92,104.0,31.0,Off T,0.10425556,Left Foot,Volley,Open Play,0
+7569,Panama,Edgar Yoel Bárcenas Herrera,95,94.0,50.0,Saved,0.052178748,Right Foot,Normal,Free Kick,0
+7572,Japan,Shinji Okazaki,11,113.0,38.0,Off T,0.18346742,Head,Diving Header,Open Play,0
+7572,Japan,Yoshinori Muto,12,100.0,28.0,Saved,0.059056483,Right Foot,Normal,Open Play,0
+7572,Poland,Robert Lewandowski,14,98.0,32.0,Blocked,0.054395676,Right Foot,Normal,Open Play,0
+7572,Japan,Gotoku Sakai,15,97.0,43.0,Saved,0.062735535,Left Foot,Normal,Open Play,0
+7572,Poland,Rafał Kurzawa,22,93.0,38.0,Blocked,0.044366844,Left Foot,Normal,Open Play,0
+7572,Poland,Kamil Grosicki,31,108.0,39.0,Saved,0.13426797,Head,Normal,Open Play,0
+7572,Poland,Jacek Góralski,32,85.0,48.0,Off T,0.006573843,Right Foot,Normal,Open Play,0
+7572,Japan,Takashi Usami,34,114.0,58.0,Saved,0.011623721,Right Foot,Normal,Open Play,0
+7572,Poland,Rafał Kurzawa,36,104.0,50.0,Off T,0.061134342,Right Foot,Volley,Open Play,0
+7572,Japan,Tomoaki Makino,40,109.0,38.0,Wayward,0.07206442,Head,Normal,Open Play,0
+7572,Japan,Takashi Usami,52,97.0,32.0,Blocked,0.04554054,Right Foot,Normal,Open Play,0
+7572,Japan,Yoshinori Muto,57,113.0,41.0,Wayward,0.10740796,Head,Normal,Open Play,0
+7572,Japan,Tomoaki Makino,57,118.0,34.0,Off T,0.12342296,Right Foot,Overhead Kick,Open Play,0
+7572,Poland,Jan Bednarek,58,114.0,46.0,Goal,0.20855306,Right Foot,Volley,Open Play,1
+7572,Japan,Takashi Usami,61,104.0,35.0,Blocked,0.11634326,Right Foot,Normal,Open Play,0
+7572,Poland,Piotr Zieliński,63,96.0,47.0,Blocked,0.039988436,Left Foot,Normal,Open Play,0
+7572,Poland,Kamil Grosicki,67,106.0,35.0,Off T,0.09800385,Head,Normal,Open Play,0
+7572,Japan,Takashi Inui,69,107.0,16.0,Off T,0.0072147795,Right Foot,Normal,Open Play,0
+7572,Japan,Maya Yoshida,71,113.0,39.0,Off T,0.1017525,Head,Normal,Open Play,0
+7572,Poland,Robert Lewandowski,73,109.0,43.0,Off T,0.26756054,Right Foot,Normal,Open Play,0
+7572,Poland,Kamil Glik,77,109.0,41.0,Off T,0.06256303,Head,Normal,Open Play,0
+7572,Poland,Artur Jędrzejczyk,81,110.0,40.0,Blocked,0.06330646,Head,Normal,Open Play,0
+7561,Croatia,Mateo Kovačić,18,101.0,46.0,Blocked,0.060011856,Right Foot,Volley,Open Play,0
+7561,Iceland,Hörður Björgvin Magnússon,27,112.0,34.0,Off T,0.0732138,Head,Normal,Open Play,0
+7561,Iceland,Gylfi Þór Sigurðsson,30,94.0,19.0,Saved,0.007674473,Right Foot,Normal,Free Kick,0
+7561,Iceland,Birkir Bjarnason,33,104.0,36.0,Blocked,0.06737653,Right Foot,Normal,Open Play,0
+7561,Iceland,Birkir Bjarnason,33,105.0,41.0,Blocked,0.0741302,Right Foot,Normal,Open Play,0
+7561,Croatia,Ivan Perišić,36,95.0,41.0,Off T,0.040457163,Left Foot,Half Volley,Open Play,0
+7561,Croatia,Marko Pjaca,39,91.0,40.0,Blocked,0.027670745,Right Foot,Normal,Open Play,0
+7561,Iceland,Alfreð Finnbogason,39,103.0,45.0,Off T,0.13476612,Right Foot,Normal,Open Play,0
+7561,Croatia,Luka Modrić,40,87.0,46.0,Off T,0.02248241,Right Foot,Normal,Open Play,0
+7561,Iceland,Emil Hallfreðsson,43,85.0,35.0,Off T,0.0148026515,Left Foot,Normal,Open Play,0
+7561,Iceland,Birkir Bjarnason,45,108.0,42.0,Saved,0.12390236,Right Foot,Half Volley,Open Play,0
+7561,Iceland,Aron Einar Gunnarsson,46,104.0,56.0,Saved,0.032808866,Right Foot,Normal,Open Play,0
+7561,Croatia,Milan Badelj,50,93.0,49.0,Post,0.02910992,Right Foot,Normal,Open Play,0
+7561,Croatia,Milan Badelj,52,106.0,40.0,Goal,0.15725932,Right Foot,Normal,Open Play,1
+7561,Iceland,Hörður Björgvin Magnússon,54,117.0,48.0,Wayward,0.094022386,Head,Normal,Open Play,0
+7561,Iceland,Sverrir Ingi Ingason,54,113.0,39.0,Saved,0.14512381,Head,Normal,Open Play,0
+7561,Iceland,Sverrir Ingi Ingason,55,113.0,42.0,Post,0.08829386,Head,Normal,Open Play,0
+7561,Iceland,Johann Berg Guðmunds­son,56,101.0,61.0,Blocked,0.010740825,Left Foot,Normal,Open Play,0
+7561,Iceland,Gylfi Þór Sigurðsson,65,108.0,60.0,Off T,0.009020671,Right Foot,Normal,Open Play,0
+7561,Croatia,Andrej Kramarić,65,91.0,34.0,Blocked,0.02832047,Left Foot,Normal,Open Play,0
+7561,Iceland,Birkir Bjarnason,72,112.0,33.0,Off T,0.27502066,Left Foot,Normal,Open Play,0
+7561,Croatia,Josip Pivarić,73,100.0,19.0,Off T,0.009257236,Left Foot,Normal,Open Play,0
+7561,Iceland,Gylfi Þór Sigurðsson,75,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7561,Iceland,Johann Berg Guðmunds­son,76,98.0,60.0,Saved,0.008520809,Left Foot,Normal,Open Play,0
+7561,Croatia,Ivan Perišić,84,95.0,55.0,Off T,0.03921014,Left Foot,Normal,Free Kick,0
+7561,Croatia,Ivan Rakitić,87,104.0,16.0,Off T,0.008552793,Right Foot,Normal,Free Kick,0
+7561,Croatia,Andrej Kramarić,88,104.0,33.0,Off T,0.07215265,Right Foot,Normal,Open Play,0
+7561,Croatia,Ivan Perišić,89,111.0,28.0,Goal,0.124663696,Left Foot,Normal,Open Play,1
+7561,Croatia,Ivan Rakitić,91,101.0,41.0,Off T,0.054780398,Right Foot,Normal,Open Play,0
+7561,Iceland,Aron Einar Gunnarsson,93,114.0,38.0,Blocked,0.18976888,Head,Normal,Open Play,0
+7540,Russia,Roman Zobnin,4,100.0,22.0,Blocked,0.01924025,Left Foot,Normal,Open Play,0
+7540,Russia,Sergei Ignashevich,5,110.0,38.0,Saved,0.11243659,Head,Normal,Open Play,0
+7540,Russia,Aleksandr Golovin,5,96.0,37.0,Off T,0.054492563,Right Foot,Normal,Open Play,0
+7540,Russia,Denis Cheryshev,12,99.0,48.0,Blocked,0.029840613,Left Foot,Normal,Open Play,0
+7540,Egypt,Marwan Mohsen,14,116.0,33.0,Blocked,0.110154584,Head,Normal,Open Play,0
+7540,Egypt,Mahmoud Ibrahim Hassan,15,105.0,24.0,Off T,0.02676571,Right Foot,Normal,Open Play,0
+7540,Russia,Denis Cheryshev,18,92.0,34.0,Off T,0.021579333,Right Foot,Normal,Open Play,0
+7540,Russia,Yury Gazinskiy,22,89.0,32.0,Off T,0.01850139,Right Foot,Normal,Open Play,0
+7540,Egypt,Mahmoud Ibrahim Hassan,24,99.0,28.0,Blocked,0.03949043,Right Foot,Normal,Open Play,0
+7540,Egypt,Marwan Mohsen,33,117.0,25.0,Wayward,0.012645621,Head,Normal,Open Play,0
+7540,Egypt,Marwan Mohsen,34,113.0,34.0,Off T,0.10735543,Head,Normal,Open Play,0
+7540,Russia,Denis Cheryshev,38,90.0,39.0,Wayward,0.016148616,Left Foot,Normal,Open Play,0
+7540,Egypt,Marwan Mohsen,38,107.0,41.0,Saved,0.13225357,Head,Normal,Open Play,0
+7540,Russia,Artem Dzyuba,40,113.0,47.0,Off T,0.093272045,Head,Normal,Open Play,0
+7540,Egypt,Mohamed Salah,41,104.0,46.0,Off T,0.06451939,Left Foot,Normal,Open Play,0
+7540,Russia,Roman Zobnin,46,97.0,55.0,Blocked,0.023341442,Right Foot,Normal,Open Play,0
+7540,Egypt,Mohamed Salah,55,107.0,33.0,Blocked,0.13687143,Left Foot,Normal,Open Play,0
+7540,Russia,Denis Cheryshev,58,111.0,47.0,Goal,0.112002075,Left Foot,Normal,Open Play,1
+7540,Russia,Artem Dzyuba,61,108.0,44.0,Goal,0.24069965,Right Foot,Normal,Open Play,1
+7540,Egypt,Ali Gabr,62,107.0,49.0,Off T,0.06319924,Head,Normal,Open Play,0
+7540,Egypt,Mahmoud Ibrahim Hassan,66,101.0,40.0,Off T,0.09748146,Right Foot,Normal,Open Play,0
+7540,Egypt,Abdalla Mahmoud El Said Bekhit,69,90.0,34.0,Off T,0.02183278,Right Foot,Normal,Open Play,0
+7540,Egypt,Mohamed Salah,72,108.0,40.0,Goal,0.7835,Left Foot,Normal,Penalty,1
+7540,Russia,Sergei Ignashevich,74,117.0,34.0,Saved,0.23959623,Head,Diving Header,Open Play,0
+7540,Egypt,Mohamed Salah,87,102.0,38.0,Blocked,0.060671132,Left Foot,Half Volley,Open Play,0
+7540,Egypt,Amr Medhat Warda,89,102.0,59.0,Off T,0.014450283,Left Foot,Normal,Open Play,0
+7540,Egypt,Tarek Hamed,93,93.0,50.0,Blocked,0.026327193,Right Foot,Normal,Open Play,0
+7531,Iceland,Gylfi Þór Sigurðsson,0,96.0,53.0,Off T,0.023992069,Left Foot,Normal,Open Play,0
+7531,Argentina,Nicolás Hernán Otamendi,4,111.0,43.0,Off T,0.16911486,Left Foot,Volley,Open Play,0
+7531,Argentina,Nicolás Alejandro Tagliafico,7,105.0,45.0,Off T,0.08400753,Head,Diving Header,Open Play,0
+7531,Iceland,Alfreð Finnbogason,8,115.0,57.0,Off T,0.012627738,Right Foot,Half Volley,Open Play,0
+7531,Iceland,Johann Berg Guðmunds­son,8,100.0,54.0,Blocked,0.03494443,Left Foot,Normal,Open Play,0
+7531,Iceland,Birkir Bjarnason,8,107.0,32.0,Off T,0.31297603,Right Foot,Normal,Open Play,0
+7531,Argentina,Nicolás Hernán Otamendi,12,86.0,50.0,Off T,0.010176116,Right Foot,Normal,Open Play,0
+7531,Argentina,Lionel Andrés Messi Cuccittini,16,97.0,49.0,Saved,0.03815293,Left Foot,Normal,Open Play,0
+7531,Argentina,Faustino Marcos Alberto Rojo,18,90.0,23.0,Blocked,0.0062765433,Left Foot,Normal,Open Play,0
+7531,Argentina,Sergio Leonel Agüero del Castillo,18,106.0,37.0,Goal,0.07673583,Left Foot,Normal,Open Play,1
+7531,Argentina,Lionel Andrés Messi Cuccittini,20,96.0,26.0,Saved,0.019393038,Left Foot,Normal,Open Play,0
+7531,Iceland,Alfreð Finnbogason,22,114.0,40.0,Wayward,0.23878485,Other,Normal,Open Play,0
+7531,Iceland,Alfreð Finnbogason,22,113.0,39.0,Goal,0.28817946,Right Foot,Normal,Open Play,1
+7531,Argentina,Nicolás Alejandro Tagliafico,26,111.0,34.0,Blocked,0.06255798,Head,Normal,Open Play,0
+7531,Argentina,Nicolás Hernán Otamendi,27,109.0,35.0,Saved,0.06963823,Head,Normal,Open Play,0
+7531,Argentina,Lucas Rodrigo Biglia,32,95.0,31.0,Off T,0.027525058,Right Foot,Normal,Open Play,0
+7531,Argentina,Lionel Andrés Messi Cuccittini,38,111.0,22.0,Blocked,0.01300174,Left Foot,Normal,Open Play,0
+7531,Argentina,Lucas Rodrigo Biglia,41,116.0,48.0,Off T,0.106955945,Head,Normal,Open Play,0
+7531,Iceland,Gylfi Þór Sigurðsson,44,111.0,26.0,Saved,0.053129368,Right Foot,Normal,Open Play,0
+7531,Iceland,Gylfi Þór Sigurðsson,45,102.0,29.0,Off T,0.055793043,Right Foot,Volley,Open Play,0
+7531,Argentina,Nicolás Hernán Otamendi,47,113.0,44.0,Off T,0.11763951,Head,Normal,Open Play,0
+7531,Iceland,Gylfi Þór Sigurðsson,49,118.0,24.0,Blocked,0.0116975065,Right Foot,Normal,Open Play,0
+7531,Argentina,Sergio Leonel Agüero del Castillo,55,111.0,49.0,Blocked,0.08008037,Right Foot,Normal,Open Play,0
+7531,Argentina,Sergio Leonel Agüero del Castillo,56,107.0,55.0,Blocked,0.030517573,Right Foot,Normal,Open Play,0
+7531,Argentina,Éver Maximiliano David Banega,58,101.0,37.0,Blocked,0.069268815,Left Foot,Normal,Open Play,0
+7531,Argentina,Lionel Andrés Messi Cuccittini,63,109.0,41.0,Saved,0.7835,Left Foot,Normal,Penalty,0
+7531,Argentina,Lionel Andrés Messi Cuccittini,63,105.0,58.0,Blocked,0.019748092,Left Foot,Normal,Open Play,0
+7531,Argentina,Lionel Andrés Messi Cuccittini,65,92.0,58.0,Off T,0.0077727404,Left Foot,Normal,Free Kick,0
+7531,Argentina,Eduardo Antonio Salvio,69,100.0,53.0,Blocked,0.030180966,Left Foot,Normal,Open Play,0
+7531,Argentina,Éver Maximiliano David Banega,70,97.0,20.0,Saved,0.009970189,Right Foot,Normal,Open Play,0
+7531,Argentina,Lionel Andrés Messi Cuccittini,72,92.0,61.0,Blocked,0.008096782,Left Foot,Normal,Free Kick,0
+7531,Argentina,Lionel Andrés Messi Cuccittini,80,97.0,44.0,Off T,0.04472891,Left Foot,Normal,Open Play,0
+7531,Argentina,Cristian David Pavón,82,100.0,27.0,Blocked,0.029067878,Right Foot,Normal,Open Play,0
+7531,Argentina,Lionel Andrés Messi Cuccittini,83,98.0,44.0,Blocked,0.05503503,Left Foot,Normal,Open Play,0
+7531,Argentina,Javier Alejandro Mascherano,87,95.0,55.0,Saved,0.01982028,Right Foot,Normal,Open Play,0
+7531,Argentina,Lionel Andrés Messi Cuccittini,91,105.0,52.0,Off T,0.048534878,Right Foot,Normal,Open Play,0
+7531,Argentina,Lionel Andrés Messi Cuccittini,94,90.0,36.0,Blocked,0.043020435,Left Foot,Normal,Free Kick,0
+7570,Belgium,Youri Tielemans,5,93.0,52.0,Saved,0.022962598,Right Foot,Normal,Open Play,0
+7570,Belgium,Michy Batshuayi Tunga,9,117.0,40.0,Blocked,0.25720772,Right Foot,Normal,Open Play,0
+7570,England,Marcus Rashford,11,91.0,20.0,Blocked,0.006949785,Right Foot,Normal,Open Play,0
+7570,England,Jamie Vardy,13,112.0,42.0,Off T,0.17350295,Head,Normal,Open Play,0
+7570,Belgium,Michy Batshuayi Tunga,26,109.0,55.0,Blocked,0.037858445,Right Foot,Normal,Open Play,0
+7570,Belgium,Marouane Fellaini-Bakkioui,26,107.0,33.0,Blocked,0.068467006,Right Foot,Normal,Open Play,0
+7570,Belgium,Youri Tielemans,26,91.0,49.0,Blocked,0.019955475,Right Foot,Normal,Open Play,0
+7570,England,Ruben Loftus-Cheek,33,113.0,40.0,Off T,0.08550697,Head,Normal,Open Play,0
+7570,Belgium,Adnan Januzaj,34,90.0,41.0,Blocked,0.024078226,Left Foot,Normal,Open Play,0
+7570,Belgium,Anga Dedryck Boyata,35,111.0,43.0,Wayward,0.10147972,Head,Diving Header,Open Play,0
+7570,England,Jamie Vardy,35,109.0,35.0,Wayward,0.07114903,Head,Normal,Open Play,0
+7570,Belgium,Thorgan Hazard,37,99.0,34.0,Off T,0.054440886,Right Foot,Normal,Open Play,0
+7570,Belgium,Thorgan Hazard,39,108.0,27.0,Wayward,0.0480227,Right Foot,Volley,Open Play,0
+7570,England,Marcus Rashford,47,107.0,27.0,Off T,0.07081192,Right Foot,Normal,Open Play,0
+7570,Belgium,Adnan Januzaj,50,105.0,53.0,Goal,0.07781259,Left Foot,Normal,Open Play,1
+7570,England,Trent Alexander-Arnold,53,93.0,42.0,Blocked,0.06266041,Right Foot,Normal,Free Kick,0
+7570,Belgium,Adnan Januzaj,54,107.0,54.0,Blocked,0.06467166,Left Foot,Normal,Open Play,0
+7570,England,Marcus Rashford,65,104.0,33.0,Saved,0.46036732,Right Foot,Normal,Open Play,0
+7570,England,Fabian Delph,66,86.0,50.0,Off T,0.0065541323,Left Foot,Normal,Open Play,0
+7570,England,Fabian Delph,69,99.0,33.0,Blocked,0.055591382,Left Foot,Half Volley,Open Play,0
+7570,England,Marcus Rashford,80,92.0,55.0,Off T,0.01720768,Right Foot,Normal,Free Kick,0
+7570,England,Daniel Nii Tackie Mensah Welbeck,82,106.0,31.0,Blocked,0.07303211,Left Foot,Normal,Open Play,0
+7570,England,Daniel Nii Tackie Mensah Welbeck,86,116.0,30.0,Off T,0.11735268,Right Foot,Normal,Open Play,0
+7570,Belgium,Dries Mertens,88,99.0,49.0,Saved,0.05145745,Right Foot,Normal,Open Play,0
+7570,Belgium,Thorgan Hazard,88,110.0,26.0,Blocked,0.049130097,Right Foot,Normal,Open Play,0
+7570,Belgium,Marouane Fellaini-Bakkioui,91,113.0,29.0,Off T,0.08778975,Left Foot,Normal,Open Play,0
+7586,Switzerland,Xherdan Shaqiri,0,89.0,60.0,Off T,0.0066578025,Left Foot,Normal,Open Play,0
+7586,Switzerland,Steven Zuber,6,103.0,22.0,Saved,0.018274585,Right Foot,Normal,Open Play,0
+7586,Sweden,Marcus Berg,7,108.0,56.0,Off T,0.053133797,Right Foot,Half Volley,Open Play,0
+7586,Sweden,Marcus Berg,7,104.0,41.0,Blocked,0.13240822,Right Foot,Normal,Open Play,0
+7586,Sweden,Albin Ekdal,8,101.0,41.0,Off T,0.064965196,Right Foot,Volley,Open Play,0
+7586,Sweden,Mikael Lustig,13,93.0,50.0,Wayward,0.020048771,Right Foot,Volley,Open Play,0
+7586,Switzerland,Steven Zuber,23,112.0,51.0,Off T,0.057390075,Head,Normal,Open Play,0
+7586,Sweden,Marcus Berg,27,108.0,49.0,Saved,0.076549776,Left Foot,Half Volley,Open Play,0
+7586,Switzerland,Granit Xhaka,33,81.0,48.0,Off T,0.006197928,Left Foot,Normal,Open Play,0
+7586,Switzerland,Xherdan Shaqiri,35,98.0,60.0,Blocked,0.008389957,Left Foot,Normal,Open Play,0
+7586,Switzerland,Blerim Džemaili,37,104.0,31.0,Off T,0.059255723,Right Foot,Normal,Open Play,0
+7586,Sweden,Emil Peter Forsberg,39,90.0,51.0,Blocked,0.02941522,Right Foot,Normal,Free Kick,0
+7586,Sweden,Albin Ekdal,40,113.0,33.0,Off T,0.16979344,Right Foot,Volley,Open Play,0
+7586,Sweden,Ola Toivonen,48,109.0,47.0,Off T,0.126767,Left Foot,Half Volley,Open Play,0
+7586,Switzerland,Ricardo Iván Rodríguez Araya,52,93.0,26.0,Blocked,0.017152697,Right Foot,Normal,Open Play,0
+7586,Sweden,Emil Peter Forsberg,63,104.0,16.0,Blocked,0.008370536,Right Foot,Normal,Free Kick,0
+7586,Sweden,Emil Peter Forsberg,65,101.0,42.0,Goal,0.0959111,Right Foot,Normal,Open Play,1
+7586,Sweden,Albin Ekdal,68,93.0,49.0,Off T,0.026191495,Right Foot,Normal,Open Play,0
+7586,Switzerland,Ricardo Iván Rodríguez Araya,68,93.0,21.0,Saved,0.009722147,Right Foot,Normal,Open Play,0
+7586,Switzerland,Xherdan Shaqiri,70,104.0,58.0,Blocked,0.025396068,Left Foot,Normal,Open Play,0
+7586,Switzerland,Granit Xhaka,71,88.0,33.0,Blocked,0.019179972,Left Foot,Normal,Open Play,0
+7586,Switzerland,Xherdan Shaqiri,77,95.0,52.0,Blocked,0.01532167,Left Foot,Normal,Open Play,0
+7586,Switzerland,Michael Lang,78,112.0,53.0,Blocked,0.054058094,Right Foot,Half Volley,Open Play,0
+7586,Switzerland,Breel-Donald Embolo,78,113.0,36.0,Blocked,0.07843667,Head,Normal,Open Play,0
+7586,Switzerland,Ricardo Iván Rodríguez Araya,85,100.0,31.0,Blocked,0.040360313,Right Foot,Normal,Open Play,0
+7586,Switzerland,Josip Drmic,85,101.0,38.0,Blocked,0.057245187,Left Foot,Half Volley,Open Play,0
+7586,Switzerland,Haris Seferović,90,112.0,30.0,Saved,0.05994916,Head,Normal,Open Play,0
+7586,Sweden,Ola Toivonen,96,102.0,38.0,Saved,0.10691146,Right Foot,Normal,Free Kick,0
+7557,Portugal,Cristiano Ronaldo dos Santos Aveiro,2,112.0,27.0,Saved,0.08121445,Right Foot,Normal,Open Play,0
+7557,Iran,Vahid Amiri,6,101.0,29.0,Off T,0.037193935,Left Foot,Normal,Open Play,0
+7557,Portugal,João Mário Naval da Costa Eduardo,8,102.0,35.0,Off T,0.1189627,Right Foot,Half Volley,Open Play,0
+7557,Portugal,Cristiano Ronaldo dos Santos Aveiro,15,95.0,55.0,Blocked,0.040589333,Right Foot,Normal,Free Kick,0
+7557,Portugal,José Miguel da Rocha Fonte,16,100.0,39.0,Blocked,0.07572546,Right Foot,Volley,Open Play,0
+7557,Portugal,Kléper Laveran Lima Ferreira,17,114.0,35.0,Off T,0.10350718,Head,Normal,Open Play,0
+7557,Portugal,André Miguel Valente Silva,18,103.0,34.0,Wayward,0.09211938,Head,Normal,Open Play,0
+7557,Iran,Ramin Rezaeian,21,93.0,23.0,Off T,0.00943477,Right Foot,Normal,Free Kick,0
+7557,Portugal,José Miguel da Rocha Fonte,29,117.0,50.0,Wayward,0.047731504,Head,Normal,Open Play,0
+7557,Iran,Saeid Ezatolahi Afagh,33,109.0,47.0,Saved,0.16871624,Head,Normal,Open Play,0
+7557,Portugal,Cristiano Ronaldo dos Santos Aveiro,39,83.0,34.0,Saved,0.0063647768,Right Foot,Normal,Open Play,0
+7557,Portugal,Ricardo Andrade Quaresma Bernardo,40,112.0,55.0,Off T,0.0343897,Right Foot,Half Volley,Open Play,0
+7557,Portugal,Ricardo Andrade Quaresma Bernardo,44,102.0,58.0,Goal,0.019847075,Right Foot,Normal,Open Play,1
+7557,Portugal,Cristiano Ronaldo dos Santos Aveiro,52,108.0,40.0,Saved,0.7835,Right Foot,Normal,Penalty,0
+7557,Iran,Sardar Azmoun,57,111.0,36.0,Wayward,0.13161746,Head,Normal,Open Play,0
+7557,Portugal,Raphaël Adelino José Guerreiro,61,93.0,30.0,Blocked,0.03069333,Left Foot,Normal,Open Play,0
+7557,Portugal,Cristiano Ronaldo dos Santos Aveiro,65,97.0,35.0,Off T,0.035576884,Right Foot,Normal,Open Play,0
+7557,Portugal,Adrien Sebastian Perruchet Silva,70,96.0,24.0,Off T,0.022153322,Right Foot,Normal,Open Play,0
+7557,Iran,Saman Ghoddos,71,98.0,38.0,Off T,0.069136985,Right Foot,Normal,Open Play,0
+7557,Portugal,André Miguel Valente Silva,76,95.0,51.0,Off T,0.03004273,Right Foot,Normal,Open Play,0
+7557,Iran,Sardar Azmoun,88,113.0,32.0,Blocked,0.08758336,Head,Normal,Open Play,0
+7557,Iran,Karim Ansarifard,92,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7557,Iran,Saman Ghoddos,93,97.0,45.0,Blocked,0.038286034,Right Foot,Normal,Open Play,0
+7557,Iran,Mehdi Taremi,93,113.0,33.0,Off T,0.25150082,Left Foot,Normal,Open Play,0
+7542,Morocco,Khalid Boutaïb,1,109.0,30.0,Off T,0.077987716,Head,Normal,Open Play,0
+7542,Portugal,Raphaël Adelino José Guerreiro,3,91.0,39.0,Blocked,0.022848671,Left Foot,Volley,Open Play,0
+7542,Portugal,Cristiano Ronaldo dos Santos Aveiro,3,115.0,41.0,Goal,0.18227948,Head,Normal,Open Play,1
+7542,Portugal,Cristiano Ronaldo dos Santos Aveiro,8,108.0,56.0,Off T,0.04095015,Right Foot,Normal,Open Play,0
+7542,Morocco,Medhi Amine El Mouttaqi Benatia,10,114.0,33.0,Saved,0.08036203,Head,Normal,Open Play,0
+7542,Morocco,Manuel Marouan da Costa Trinidade,13,109.0,45.0,Off T,0.0881195,Head,Normal,Open Play,0
+7542,Morocco,Hakim Ziyech,17,109.0,26.0,Blocked,0.05608462,Left Foot,Normal,Open Play,0
+7542,Morocco,Hakim Ziyech,22,92.0,25.0,Saved,0.013198647,Right Foot,Normal,Open Play,0
+7542,Morocco,Khalid Boutaïb,29,108.0,44.0,Wayward,0.22690645,Head,Normal,Open Play,0
+7542,Portugal,Cristiano Ronaldo dos Santos Aveiro,31,100.0,34.0,Blocked,0.082563296,Right Foot,Normal,Free Kick,0
+7542,Morocco,Karim El Ahmadi Al Aroos,33,87.0,28.0,Off T,0.0058760555,Right Foot,Normal,Open Play,0
+7542,Portugal,Gonçalo Manuel Ganchinho Guedes,38,109.0,34.0,Saved,0.20104031,Right Foot,Volley,Open Play,0
+7542,Morocco,Younès Belhanda,46,112.0,41.0,Off T,0.117750056,Head,Normal,Open Play,0
+7542,Portugal,José Miguel da Rocha Fonte,47,111.0,42.0,Off T,0.081678025,Head,Normal,Open Play,0
+7542,Portugal,Gonçalo Manuel Ganchinho Guedes,50,107.0,31.0,Wayward,0.069918275,Right Foot,Normal,Open Play,0
+7542,Portugal,Cristiano Ronaldo dos Santos Aveiro,50,103.0,53.0,Off T,0.05287904,Right Foot,Normal,Open Play,0
+7542,Morocco,Younès Belhanda,54,105.0,57.0,Saved,0.041491136,Right Foot,Normal,Open Play,0
+7542,Morocco,Younès Belhanda,56,112.0,50.0,Saved,0.113801956,Head,Normal,Open Play,0
+7542,Morocco,Medhi Amine El Mouttaqi Benatia,59,107.0,42.0,Off T,0.13597772,Left Foot,Normal,Open Play,0
+7542,Morocco,Mbark Boussoufa,63,113.0,34.0,Wayward,0.084413245,Head,Normal,Open Play,0
+7542,Morocco,Hakim Ziyech,67,96.0,54.0,Off T,0.042571124,Left Foot,Normal,Free Kick,0
+7542,Portugal,Cristiano Ronaldo dos Santos Aveiro,70,93.0,17.0,Blocked,0.006081588,Right Foot,Normal,Open Play,0
+7542,Morocco,Medhi Amine El Mouttaqi Benatia,77,113.0,47.0,Off T,0.15676288,Other,Normal,Open Play,0
+7542,Morocco,Nabil Dirar,80,86.0,54.0,Off T,0.006087828,Right Foot,Normal,Open Play,0
+7542,Portugal,Bruno Miguel Borges Fernandes,81,97.0,52.0,Off T,0.03569857,Right Foot,Normal,Open Play,0
+7542,Portugal,Cristiano Ronaldo dos Santos Aveiro,84,102.0,31.0,Blocked,0.101404436,Right Foot,Normal,Free Kick,0
+7542,Morocco,Hakim Ziyech,89,112.0,50.0,Blocked,0.07717339,Left Foot,Normal,Open Play,0
+7542,Morocco,Medhi Amine El Mouttaqi Benatia,92,111.0,38.0,Off T,0.13053852,Left Foot,Normal,Open Play,0
+7542,Portugal,Bruno Miguel Borges Fernandes,94,90.0,21.0,Off T,0.007644402,Right Foot,Normal,Open Play,0
+8656,England,Kieran Trippier,4,96.0,43.0,Goal,0.087601066,Right Foot,Normal,Free Kick,1
+8656,England,Harry Maguire,13,111.0,37.0,Off T,0.06737803,Head,Normal,Open Play,0
+8656,Croatia,Ivan Perišić,18,94.0,20.0,Off T,0.009048959,Right Foot,Normal,Open Play,0
+8656,Croatia,Ante Rebić,20,98.0,41.0,Blocked,0.062660925,Left Foot,Normal,Open Play,0
+8656,Croatia,Ivan Perišić,22,87.0,26.0,Off T,0.0076604215,Right Foot,Half Volley,Open Play,0
+8656,Croatia,Ante Rebić,31,101.0,50.0,Saved,0.052557826,Left Foot,Normal,Open Play,0
+8656,England,Jesse Lingard,35,102.0,41.0,Off T,0.07025741,Right Foot,Normal,Open Play,0
+8656,England,Raheem Sterling,36,104.0,52.0,Blocked,0.044552676,Left Foot,Normal,Open Play,0
+8656,Croatia,Šime Vrsaljko,42,88.0,51.0,Off T,0.014083298,Right Foot,Normal,Open Play,0
+8656,England,Jesse Lingard,55,96.0,45.0,Blocked,0.07605162,Left Foot,Normal,Open Play,0
+8656,Croatia,Ivan Rakitić,60,97.0,34.0,Off T,0.030502638,Left Foot,Volley,Open Play,0
+8656,Croatia,Ivan Perišić,64,103.0,41.0,Blocked,0.059572116,Right Foot,Normal,Open Play,0
+8656,England,Harry Kane,66,118.0,56.0,Off T,0.012158659,Right Foot,Normal,Open Play,0
+8656,Croatia,Ivan Perišić,67,114.0,40.0,Goal,0.20912401,Left Foot,Normal,Open Play,1
+8656,Croatia,Ivan Perišić,71,112.0,30.0,Post,0.15445817,Left Foot,Normal,Open Play,0
+8656,Croatia,Ante Rebić,71,111.0,44.0,Saved,0.33236027,Left Foot,Normal,Open Play,0
+8656,Croatia,Marcelo Brozović,72,98.0,48.0,Off T,0.030021574,Right Foot,Volley,Open Play,0
+8656,England,Jesse Lingard,76,115.0,55.0,Wayward,0.016519846,Right Foot,Normal,Open Play,0
+8656,England,Jordan Brian Henderson,77,95.0,45.0,Off T,0.03295447,Right Foot,Normal,Open Play,0
+8656,Croatia,Mario Mandžukić,82,113.0,52.0,Saved,0.071416385,Right Foot,Volley,Open Play,0
+8656,Croatia,Ivan Perišić,83,113.0,24.0,Off T,0.034025826,Right Foot,Normal,Open Play,0
+8656,Croatia,Dejan Lovren,89,89.0,57.0,Off T,0.006736835,Right Foot,Normal,Open Play,0
+8656,England,Harry Kane,91,113.0,33.0,Off T,0.054013368,Head,Normal,Open Play,0
+8656,England,Eric Dier,97,92.0,51.0,Blocked,0.020738635,Right Foot,Normal,Open Play,0
+8656,England,John Stones,98,113.0,49.0,Blocked,0.06443832,Head,Normal,Open Play,0
+8656,Croatia,Andrej Kramarić,101,106.0,58.0,Blocked,0.017686963,Left Foot,Normal,Open Play,0
+8656,Croatia,Andrej Kramarić,105,101.0,34.0,Blocked,0.07233582,Left Foot,Normal,Open Play,0
+8656,Croatia,Mario Mandžukić,106,114.0,39.0,Saved,0.4161531,Right Foot,Normal,Open Play,0
+8656,Croatia,Marcelo Brozović,107,111.0,27.0,Off T,0.061426584,Left Foot,Normal,Open Play,0
+8656,Croatia,Mario Mandžukić,108,114.0,33.0,Goal,0.25109488,Left Foot,Normal,Open Play,1
+8656,Croatia,Ivan Perišić,113,107.0,32.0,Blocked,0.11611599,Left Foot,Normal,Open Play,0
+8656,Croatia,Marcelo Brozović,115,97.0,22.0,Saved,0.010755873,Right Foot,Normal,Open Play,0
+8656,Croatia,Andrej Kramarić,119,109.0,52.0,Off T,0.12152097,Right Foot,Normal,Open Play,0
+7548,Brazil,Philippe Coutinho Correia,2,98.0,51.0,Off T,0.036142077,Right Foot,Normal,Open Play,0
+7548,Costa Rica,Cristian Gamboa Luna,6,88.0,59.0,Off T,0.007548474,Right Foot,Normal,Open Play,0
+7548,Costa Rica,Celso Borges Mora,12,107.0,48.0,Off T,0.09443319,Right Foot,Normal,Open Play,0
+7548,Costa Rica,Bryan Oviedo,14,82.0,29.0,Blocked,0.006780131,Left Foot,Normal,Open Play,0
+7548,Brazil,Thiago Emiliano da Silva,22,106.0,25.0,Off T,0.032397527,Head,Normal,Open Play,0
+7548,Brazil,Marcelo Vieira da Silva Júnior,25,99.0,22.0,Blocked,0.016899822,Left Foot,Normal,Open Play,0
+7548,Brazil,Marcelo Vieira da Silva Júnior,28,97.0,20.0,Off T,0.0112173855,Left Foot,Normal,Open Play,0
+7548,Brazil,Philippe Coutinho Correia,29,92.0,23.0,Off T,0.008158741,Right Foot,Normal,Open Play,0
+7548,Brazil,Willian Borges da Silva,33,100.0,52.0,Off T,0.041545574,Left Foot,Normal,Open Play,0
+7548,Brazil,Marcelo Vieira da Silva Júnior,40,96.0,23.0,Saved,0.0191676,Right Foot,Normal,Open Play,0
+7548,Brazil,Neymar da Silva Santos Junior,47,117.0,39.0,Blocked,0.49476126,Right Foot,Volley,Open Play,0
+7548,Brazil,Gabriel Fernando de Jesus,48,112.0,40.0,Post,0.19056164,Head,Normal,Open Play,0
+7548,Brazil,Philippe Coutinho Correia,48,105.0,41.0,Blocked,0.07274404,Right Foot,Normal,Open Play,0
+7548,Brazil,Neymar da Silva Santos Junior,55,110.0,42.0,Saved,0.18450306,Right Foot,Normal,Open Play,0
+7548,Brazil,Philippe Coutinho Correia,57,103.0,48.0,Saved,0.056714255,Right Foot,Normal,Open Play,0
+7548,Costa Rica,Óscar Esau Duarte Gaitán,59,104.0,40.0,Wayward,0.04993162,Right Foot,Volley,Open Play,0
+7548,Brazil,Gabriel Fernando de Jesus,60,108.0,31.0,Blocked,0.092250206,Right Foot,Normal,Open Play,0
+7548,Brazil,Neymar da Silva Santos Junior,62,100.0,24.0,Saved,0.030233286,Left Foot,Normal,Open Play,0
+7548,Brazil,Thiago Emiliano da Silva,68,111.0,44.0,Wayward,0.09530205,Head,Diving Header,Open Play,0
+7548,Brazil,Carlos Henrique Casimiro,69,112.0,41.0,Saved,0.102238975,Head,Normal,Open Play,0
+7548,Brazil,Neymar da Silva Santos Junior,71,98.0,38.0,Off T,0.10716484,Right Foot,Normal,Open Play,0
+7548,Brazil,Neymar da Silva Santos Junior,75,108.0,27.0,Blocked,0.03701403,Right Foot,Normal,Open Play,0
+7548,Brazil,Philippe Coutinho Correia,84,89.0,28.0,Saved,0.013194866,Right Foot,Normal,Open Play,0
+7548,Brazil,Carlos Henrique Casimiro,86,96.0,46.0,Saved,0.036078174,Right Foot,Normal,Open Play,0
+7548,Brazil,Philippe Coutinho Correia,90,113.0,38.0,Goal,0.4204949,Right Foot,Normal,Open Play,1
+7548,Brazil,Roberto Firmino Barbosa de Oliveira,93,112.0,32.0,Off T,0.15961349,Right Foot,Normal,Open Play,0
+7548,Brazil,Neymar da Silva Santos Junior,96,115.0,42.0,Goal,0.837965,Left Foot,Normal,Open Play,1
+7578,Uruguay,Edinson Roberto Cavani Gómez,7,97.0,32.0,Saved,0.060392763,Right Foot,Normal,Open Play,0
+7578,Egypt,Mahmoud Ibrahim Hassan,11,108.0,51.0,Saved,0.10038112,Right Foot,Half Volley,Open Play,0
+7578,Uruguay,Luis Alberto Suárez Díaz,13,109.0,55.0,Off T,0.04369932,Right Foot,Normal,Open Play,0
+7578,Uruguay,Edinson Roberto Cavani Gómez,22,102.0,23.0,Blocked,0.027233513,Left Foot,Normal,Open Play,0
+7578,Uruguay,José Martín Cáceres Silva,23,114.0,48.0,Wayward,0.06760274,Head,Normal,Open Play,0
+7578,Uruguay,Luis Alberto Suárez Díaz,23,116.0,35.0,Off T,0.52513975,Right Foot,Normal,Open Play,0
+7578,Egypt,Marwan Mohsen,25,100.0,51.0,Saved,0.056479577,Right Foot,Normal,Open Play,0
+7578,Uruguay,Matías Vecino Falero,28,83.0,53.0,Off T,0.005622683,Right Foot,Normal,Open Play,0
+7578,Uruguay,Luis Alberto Suárez Díaz,31,88.0,38.0,Blocked,0.027368054,Right Foot,Normal,Free Kick,0
+7578,Egypt,Abdalla Mahmoud El Said Bekhit,42,105.0,48.0,Wayward,0.07929382,Right Foot,Overhead Kick,Open Play,0
+7578,Egypt,Tarek Hamed,45,88.0,37.0,Blocked,0.019357108,Right Foot,Normal,Open Play,0
+7578,Uruguay,Luis Alberto Suárez Díaz,45,114.0,48.0,Saved,0.20541766,Right Foot,Normal,Open Play,0
+7578,Egypt,Mahmoud Ibrahim Hassan,55,92.0,19.0,Off T,0.009718898,Right Foot,Normal,Open Play,0
+7578,Uruguay,Carlos Andrés Sánchez Arcosa,67,94.0,50.0,Blocked,0.031815737,Right Foot,Normal,Open Play,0
+7578,Uruguay,Edinson Roberto Cavani Gómez,69,108.0,49.0,Blocked,0.069045424,Left Foot,Normal,Open Play,0
+7578,Egypt,Ahmed Fathy Abdel Meneim Ibrahim,71,98.0,62.0,Saved,0.008270875,Right Foot,Normal,Open Play,0
+7578,Egypt,Mohamed Naser Elsayed Elneny,80,105.0,52.0,Blocked,0.06409918,Right Foot,Normal,Open Play,0
+7578,Uruguay,Edinson Roberto Cavani Gómez,82,99.0,34.0,Saved,0.058034446,Right Foot,Volley,Open Play,0
+7578,Uruguay,José María Giménez de Vargas,82,112.0,44.0,Off T,0.07687706,Head,Normal,Open Play,0
+7578,Uruguay,José María Giménez de Vargas,84,112.0,36.0,Blocked,0.0793723,Head,Normal,Open Play,0
+7578,Uruguay,Edinson Roberto Cavani Gómez,87,98.0,21.0,Post,0.011360643,Right Foot,Normal,Free Kick,0
+7578,Uruguay,José Martín Cáceres Silva,87,110.0,38.0,Blocked,0.5580403,Right Foot,Half Volley,Open Play,0
+7578,Uruguay,José María Giménez de Vargas,88,113.0,37.0,Goal,0.0937962,Head,Normal,Open Play,1
+7578,Egypt,Mohamed Naser Elsayed Elneny,94,104.0,56.0,Blocked,0.026887877,Right Foot,Volley,Open Play,0
+7553,Mexico,Edson Omar Álvarez Velázquez,7,112.0,41.0,Wayward,0.108760424,Head,Normal,Open Play,0
+7553,Mexico,Javier Hernández Balcázar,11,107.0,45.0,Off T,0.05888787,Head,Normal,Open Play,0
+7553,Mexico,Carlos Joel Salcedo Hernández,16,111.0,49.0,Saved,0.055134527,Head,Normal,Open Play,0
+7553,South Korea,Heung-Min Son,21,109.0,51.0,Blocked,0.08637872,Left Foot,Normal,Open Play,0
+7553,South Korea,Heung-Min Son,21,111.0,49.0,Blocked,0.08545184,Right Foot,Half Volley,Open Play,0
+7553,South Korea,Heung-Min Son,21,98.0,49.0,Blocked,0.043937247,Left Foot,Normal,Open Play,0
+7553,South Korea,Sung-Yeung Ki,22,109.0,44.0,Saved,0.06718748,Head,Normal,Open Play,0
+7553,Mexico,Carlos Alberto Vela Garrido,25,109.0,41.0,Goal,0.7835,Left Foot,Normal,Penalty,1
+7553,Mexico,Miguel Arturo Layún Prado,27,105.0,42.0,Saved,0.09150781,Right Foot,Normal,Open Play,0
+7553,South Korea,Heung-Min Son,30,87.0,41.0,Off T,0.026791243,Right Foot,Normal,Free Kick,0
+7553,South Korea,Heung-Min Son,38,118.0,30.0,Saved,0.031374734,Right Foot,Normal,Open Play,0
+7553,Mexico,Hirving Rodrigo Lozano Bahena,42,108.0,26.0,Off T,0.07445391,Right Foot,Normal,Open Play,0
+7553,South Korea,Seon-Min Moon,44,94.0,48.0,Blocked,0.018994939,Left Foot,Normal,Open Play,0
+7553,South Korea,Heung-Min Son,44,99.0,32.0,Blocked,0.0442519,Left Foot,Normal,Open Play,0
+7553,Mexico,Hirving Rodrigo Lozano Bahena,49,100.0,28.0,Off T,0.026885381,Right Foot,Normal,Open Play,0
+7553,Mexico,Javier Hernández Balcázar,51,90.0,46.0,Off T,0.037323274,Right Foot,Normal,Open Play,0
+7553,South Korea,Seon-Min Moon,51,110.0,47.0,Blocked,0.1644079,Right Foot,Normal,Open Play,0
+7553,South Korea,Jae-Sung Lee,52,105.0,68.0,Saved,0.005266859,Left Foot,Normal,Open Play,0
+7553,South Korea,Sung-Yeung Ki,55,103.0,18.0,Saved,0.008576281,Right Foot,Normal,Open Play,0
+7553,Mexico,José Andrés Guardado Hernández,57,96.0,46.0,Blocked,0.04806095,Right Foot,Normal,Open Play,0
+7553,Mexico,José Andrés Guardado Hernández,57,104.0,36.0,Saved,0.09060148,Left Foot,Normal,Open Play,0
+7553,Mexico,Hirving Rodrigo Lozano Bahena,59,100.0,39.0,Blocked,0.19791076,Left Foot,Normal,Open Play,0
+7553,South Korea,Jae-Sung Lee,60,104.0,38.0,Blocked,0.08345764,Left Foot,Normal,Open Play,0
+7553,Mexico,Carlos Alberto Vela Garrido,61,101.0,58.0,Off T,0.019312114,Left Foot,Normal,Open Play,0
+7553,Mexico,Javier Hernández Balcázar,65,111.0,32.0,Goal,0.25309914,Right Foot,Normal,Open Play,1
+7553,South Korea,Hee-Chan Hwang,69,99.0,40.0,Saved,0.049417518,Right Foot,Normal,Open Play,0
+7553,South Korea,Sung-Yeung Ki,73,88.0,52.0,Blocked,0.009588097,Right Foot,Normal,Open Play,0
+7553,South Korea,Jae-Sung Lee,81,95.0,49.0,Blocked,0.021833424,Left Foot,Normal,Open Play,0
+7553,South Korea,Heung-Min Son,87,94.0,40.0,Off T,0.05194924,Right Foot,Normal,Open Play,0
+7553,Mexico,Héctor Miguel Herrera López,91,96.0,47.0,Off T,0.03211408,Right Foot,Half Volley,Open Play,0
+7553,South Korea,Heung-Min Son,92,97.0,54.0,Goal,0.02292819,Left Foot,Normal,Open Play,1
+7536,Belgium,Romelu Lukaku Menama,0,113.0,34.0,Off T,0.0747409,Left Foot,Normal,Open Play,0
+7536,Panama,Edgar Yoel Bárcenas Herrera,3,96.0,51.0,Wayward,0.016566036,Left Foot,Half Volley,Open Play,0
+7536,Belgium,Yannick Ferreira Carrasco,5,104.0,24.0,Saved,0.0327767,Right Foot,Normal,Open Play,0
+7536,Belgium,Dries Mertens,6,104.0,54.0,Saved,0.06243627,Right Foot,Normal,Open Play,0
+7536,Belgium,Eden Hazard,11,118.0,30.0,Off T,0.02878628,Left Foot,Normal,Open Play,0
+7536,Belgium,Dries Mertens,18,110.0,57.0,Off T,0.016349373,Right Foot,Normal,Open Play,0
+7536,Belgium,Kevin De Bruyne,21,98.0,22.0,Off T,0.014519094,Right Foot,Normal,Open Play,0
+7536,Belgium,Eden Hazard,25,103.0,56.0,Off T,0.031556185,Right Foot,Normal,Open Play,0
+7536,Belgium,Eden Hazard,37,109.0,54.0,Saved,0.0654758,Right Foot,Normal,Open Play,0
+7536,Panama,Román Aureliano Torres Morcillo,38,104.0,37.0,Wayward,0.07518605,Right Foot,Half Volley,Open Play,0
+7536,Belgium,Dries Mertens,40,103.0,50.0,Off T,0.04146307,Right Foot,Volley,Open Play,0
+7536,Panama,Armando Enrique Cooper Whitaker,41,92.0,53.0,Off T,0.023121053,Right Foot,Normal,Open Play,0
+7536,Belgium,Dries Mertens,46,105.0,59.0,Goal,0.009998361,Right Foot,Volley,Open Play,1
+7536,Belgium,Kevin De Bruyne,51,97.0,26.0,Off T,0.044222042,Right Foot,Normal,Free Kick,0
+7536,Panama,Michael Amir Murillo Bermudez,53,111.0,49.0,Saved,0.34641263,Right Foot,Normal,Open Play,0
+7536,Panama,Román Aureliano Torres Morcillo,54,111.0,38.0,Off T,0.09954064,Head,Normal,Open Play,0
+7536,Panama,Edgar Yoel Bárcenas Herrera,57,99.0,33.0,Off T,0.055223983,Right Foot,Normal,Open Play,0
+7536,Belgium,Kevin De Bruyne,64,94.0,37.0,Blocked,0.06298261,Right Foot,Normal,Free Kick,0
+7536,Belgium,Romelu Lukaku Menama,68,114.0,43.0,Goal,0.33809787,Head,Normal,Open Play,1
+7536,Belgium,Romelu Lukaku Menama,74,110.0,29.0,Goal,0.33248875,Left Foot,Lob,Open Play,1
+7536,Belgium,Eden Hazard,82,95.0,29.0,Blocked,0.05616185,Right Foot,Normal,Free Kick,0
+7536,Panama,Fidel Escobar Mendieta,88,96.0,19.0,Saved,0.009304588,Right Foot,Normal,Free Kick,0
+7555,Poland,Dawid Kownacki,1,104.0,21.0,Blocked,0.009801016,Right Foot,Normal,Open Play,0
+7555,Poland,Robert Lewandowski,4,115.0,39.0,Wayward,0.2728475,Head,Normal,Open Play,0
+7555,Colombia,Santiago Arias Naranjo,14,95.0,52.0,Blocked,0.017330227,Right Foot,Half Volley,Open Play,0
+7555,Poland,Piotr Zieliński,17,95.0,52.0,Blocked,0.02723293,Left Foot,Normal,Open Play,0
+7555,Colombia,Juan Guillermo Cuadrado Bello,34,82.0,30.0,Off T,0.006297056,Right Foot,Normal,Open Play,0
+7555,Colombia,Yerry Fernando Mina González,39,116.0,38.0,Goal,0.54294956,Head,Normal,Open Play,1
+7555,Poland,Bartosz Bereszyński,46,105.0,55.0,Off T,0.0516608,Head,Normal,Open Play,0
+7555,Poland,Robert Lewandowski,48,112.0,44.0,Off T,0.08806232,Head,Normal,Open Play,0
+7555,Colombia,Juan Fernando Quintero Paniagua,50,85.0,57.0,Off T,0.006554862,Left Foot,Normal,Open Play,0
+7555,Colombia,Radamel Falcao García Zárate,50,102.0,51.0,Off T,0.05552095,Right Foot,Normal,Open Play,0
+7555,Colombia,James David Rodríguez Rubio,52,105.0,53.0,Blocked,0.054039653,Left Foot,Normal,Open Play,0
+7555,Colombia,Juan Fernando Quintero Paniagua,55,98.0,35.0,Blocked,0.0645288,Left Foot,Normal,Open Play,0
+7555,Colombia,Juan Guillermo Cuadrado Bello,56,88.0,50.0,Off T,0.013328942,Right Foot,Normal,Open Play,0
+7555,Poland,Robert Lewandowski,57,110.0,29.0,Saved,0.20361854,Left Foot,Normal,Open Play,0
+7555,Poland,Robert Lewandowski,65,112.0,41.0,Blocked,0.1499422,Head,Normal,Open Play,0
+7555,Colombia,Radamel Falcao García Zárate,69,108.0,47.0,Goal,0.31125227,Right Foot,Normal,Open Play,1
+7555,Poland,Piotr Zieliński,73,94.0,50.0,Off T,0.021134824,Right Foot,Half Volley,Open Play,0
+7555,Colombia,Juan Guillermo Cuadrado Bello,74,105.0,38.0,Goal,0.19299302,Right Foot,Normal,Open Play,1
+7555,Poland,Łukasz Teodorczyk,80,109.0,34.0,Blocked,0.06877008,Head,Normal,Open Play,0
+7555,Poland,Grzegorz Krychowiak,80,116.0,33.0,Blocked,0.20201232,Right Foot,Normal,Open Play,0
+7555,Colombia,Andrés Mateus Uribe Villa,83,118.0,47.0,Blocked,0.09850289,Left Foot,Backheel,Open Play,0
+7555,Colombia,James David Rodríguez Rubio,84,89.0,15.0,Off T,0.0061194333,Left Foot,Normal,Free Kick,0
+7555,Poland,Robert Lewandowski,87,91.0,33.0,Saved,0.019115308,Right Foot,Normal,Open Play,0
+7555,Colombia,Jefferson Andrés Lerma Solís,89,92.0,50.0,Blocked,0.017525094,Left Foot,Normal,Open Play,0
+7576,Portugal,Cristiano Ronaldo dos Santos Aveiro,3,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7576,Spain,David Josué Jiménez Silva,9,106.0,38.0,Off T,0.17203248,Right Foot,Volley,Open Play,0
+7576,Portugal,Gonçalo Manuel Ganchinho Guedes,15,96.0,53.0,Blocked,0.023871757,Right Foot,Normal,Open Play,0
+7576,Portugal,Cristiano Ronaldo dos Santos Aveiro,17,99.0,63.0,Blocked,0.008962571,Right Foot,Normal,Free Kick,0
+7576,Spain,David Josué Jiménez Silva,20,113.0,31.0,Blocked,0.077663854,Left Foot,Normal,Open Play,0
+7576,Spain,Diego da Silva Costa,23,105.0,45.0,Goal,0.07830886,Right Foot,Normal,Open Play,1
+7576,Spain,Francisco Román Alarcón Suárez,25,103.0,20.0,Post,0.0092897555,Right Foot,Volley,Open Play,0
+7576,Spain,David Josué Jiménez Silva,28,100.0,54.0,Blocked,0.05749292,Left Foot,Normal,Free Kick,0
+7576,Spain,Andrés Iniesta Luján,34,110.0,29.0,Off T,0.073567346,Left Foot,Normal,Open Play,0
+7576,Spain,Sergio Busquets i Burgos,38,111.0,40.0,Off T,0.10047825,Head,Normal,Open Play,0
+7576,Spain,Francisco Román Alarcón Suárez,41,101.0,55.0,Saved,0.02509576,Left Foot,Normal,Open Play,0
+7576,Portugal,Cristiano Ronaldo dos Santos Aveiro,43,101.0,36.0,Goal,0.08400426,Left Foot,Normal,Open Play,1
+7576,Portugal,Bruno Miguel Borges Fernandes,48,87.0,35.0,Off T,0.02081828,Right Foot,Normal,Open Play,0
+7576,Spain,Diego da Silva Costa,54,118.0,41.0,Goal,0.79165405,Right Foot,Normal,Open Play,1
+7576,Spain,José Ignacio Fernández Iglesias,57,99.0,52.0,Goal,0.035519395,Right Foot,Half Volley,Open Play,1
+7576,Spain,Diego da Silva Costa,70,110.0,35.0,Off T,0.17698126,Left Foot,Normal,Open Play,0
+7576,Portugal,Kléper Laveran Lima Ferreira,71,116.0,34.0,Wayward,0.14278555,Head,Normal,Open Play,0
+7576,Portugal,Ricardo Andrade Quaresma Bernardo,75,107.0,64.0,Off T,0.007522316,Right Foot,Normal,Open Play,0
+7576,Spain,Iago Aspas Juncal,81,100.0,48.0,Saved,0.06286274,Left Foot,Normal,Open Play,0
+7576,Portugal,Cristiano Ronaldo dos Santos Aveiro,87,96.0,44.0,Goal,0.08682875,Right Foot,Normal,Free Kick,1
+7576,Portugal,Ricardo Andrade Quaresma Bernardo,91,108.0,31.0,Blocked,0.087241955,Right Foot,Normal,Open Play,0
+7576,Portugal,Cristiano Ronaldo dos Santos Aveiro,91,113.0,44.0,Off T,0.18906035,Head,Normal,Open Play,0
+7565,Brazil,Philippe Coutinho Correia,1,104.0,37.0,Blocked,0.08790639,Right Foot,Normal,Open Play,0
+7565,Brazil,Gabriel Fernando de Jesus,3,114.0,28.0,Saved,0.09553115,Right Foot,Normal,Open Play,0
+7565,Serbia,Filip Kostić,13,96.0,46.0,Blocked,0.03160092,Left Foot,Half Volley,Open Play,0
+7565,Serbia,Aleksandar Mitrović,14,108.0,43.0,Wayward,0.071207,Head,Normal,Open Play,0
+7565,Brazil,Neymar da Silva Santos Junior,24,117.0,30.0,Saved,0.055385347,Left Foot,Normal,Open Play,0
+7565,Brazil,Gabriel Fernando de Jesus,28,114.0,29.0,Blocked,0.15078197,Right Foot,Normal,Open Play,0
+7565,Serbia,Aleksandar Mitrović,33,110.0,42.0,Off T,0.10374196,Left Foot,Volley,Open Play,0
+7565,Brazil,José Paulo Bezzera Maciel Júnior,34,106.0,39.0,Goal,0.31224898,Right Foot,Lob,Open Play,1
+7565,Serbia,Dušan Tadić,39,95.0,45.0,Off T,0.032582965,Left Foot,Volley,Open Play,0
+7565,Brazil,Neymar da Silva Santos Junior,45,101.0,18.0,Off T,0.010284821,Right Foot,Normal,Open Play,0
+7565,Serbia,Sergej Milinković-Savić,54,96.0,50.0,Blocked,0.031538606,Right Foot,Normal,Open Play,0
+7565,Brazil,Neymar da Silva Santos Junior,56,111.0,28.0,Saved,0.12364933,Left Foot,Normal,Open Play,0
+7565,Serbia,Aleksandar Mitrović,60,112.0,41.0,Blocked,0.28301764,Head,Normal,Open Play,0
+7565,Serbia,Sergej Milinković-Savić,62,104.0,28.0,Off T,0.05241559,Right Foot,Normal,Open Play,0
+7565,Serbia,Aleksandar Mitrović,64,113.0,37.0,Saved,0.12310901,Head,Normal,Open Play,0
+7565,Brazil,Thiago Emiliano da Silva,67,116.0,36.0,Goal,0.17739391,Head,Normal,Open Play,1
+7565,Brazil,Philippe Coutinho Correia,69,101.0,43.0,Blocked,0.052411966,Right Foot,Normal,Open Play,0
+7565,Brazil,Filipe Luís Kasmirski,70,95.0,40.0,Saved,0.03148136,Left Foot,Half Volley,Open Play,0
+7565,Brazil,Neymar da Silva Santos Junior,72,104.0,30.0,Blocked,0.059994984,Right Foot,Normal,Open Play,0
+7565,Brazil,Carlos Henrique Casimiro,77,80.0,43.0,Off T,0.006776994,Right Foot,Normal,Open Play,0
+7565,Serbia,Nemanja Matić,78,109.0,40.0,Off T,0.12900412,Left Foot,Normal,Open Play,0
+7565,Brazil,Neymar da Silva Santos Junior,82,106.0,43.0,Off T,0.0904818,Right Foot,Normal,Open Play,0
+7565,Serbia,Aleksandar Mitrović,86,106.0,43.0,Blocked,0.081434235,Right Foot,Normal,Open Play,0
+7565,Brazil,Neymar da Silva Santos Junior,88,108.0,30.0,Blocked,0.07397224,Right Foot,Normal,Open Play,0
+7565,Serbia,Andrija Živković,91,99.0,59.0,Off T,0.008667415,Left Foot,Normal,Open Play,0
+7565,Brazil,Neymar da Silva Santos Junior,92,114.0,52.0,Saved,0.09150794,Right Foot,Normal,Open Play,0
+7551,Germany,Julian Draxler,2,113.0,42.0,Blocked,0.2657264,Right Foot,Half Volley,Open Play,0
+7551,Germany,Jonas Hector,2,104.0,40.0,Blocked,0.061157048,Left Foot,Volley,Open Play,0
+7551,Sweden,Marcus Berg,11,106.0,40.0,Saved,0.36402932,Right Foot,Normal,Open Play,0
+7551,Germany,Jérôme Boateng,15,97.0,53.0,Blocked,0.025292808,Left Foot,Normal,Open Play,0
+7551,Sweden,Marcus Berg,17,105.0,43.0,Blocked,0.08216722,Right Foot,Volley,Open Play,0
+7551,Germany,Sebastian Rudy,18,92.0,42.0,Blocked,0.027065128,Right Foot,Normal,Open Play,0
+7551,Sweden,Ola Toivonen,31,112.0,48.0,Goal,0.10376687,Right Foot,Lob,Open Play,1
+7551,Germany,İlkay Gündoğan,38,94.0,28.0,Saved,0.021909917,Right Foot,Normal,Open Play,0
+7551,Germany,Jérôme Boateng,44,96.0,62.0,Off T,0.008810984,Left Foot,Normal,Open Play,0
+7551,Sweden,Marcus Berg,46,107.0,47.0,Saved,0.113480166,Head,Normal,Open Play,0
+7551,Germany,Marco Reus,47,112.0,40.0,Goal,0.16725664,Left Foot,Half Volley,Open Play,1
+7551,Germany,Toni Kroos,48,101.0,29.0,Blocked,0.03777922,Right Foot,Normal,Open Play,0
+7551,Germany,Thomas Müller,50,111.0,54.0,Off T,0.052033167,Head,Normal,Open Play,0
+7551,Germany,Jonas Hector,55,112.0,30.0,Saved,0.12256524,Left Foot,Normal,Open Play,0
+7551,Germany,Toni Kroos,62,105.0,29.0,Blocked,0.0749021,Left Foot,Normal,Open Play,0
+7551,Germany,Toni Kroos,64,93.0,38.0,Blocked,0.02860656,Right Foot,Normal,Open Play,0
+7551,Germany,Marco Reus,72,106.0,22.0,Blocked,0.017588291,Right Foot,Volley,Open Play,0
+7551,Germany,Toni Kroos,72,105.0,26.0,Wayward,0.040610082,Right Foot,Volley,Open Play,0
+7551,Sweden,Emil Peter Forsberg,75,98.0,20.0,Saved,0.009230858,Left Foot,Volley,Open Play,0
+7551,Germany,Timo Werner,80,109.0,49.0,Off T,0.13043028,Right Foot,Normal,Open Play,0
+7551,Sweden,Andreas Granqvist,82,110.0,45.0,Saved,0.12888776,Head,Normal,Open Play,0
+7551,Germany,Mario Gómez García,87,111.0,40.0,Saved,0.16166209,Head,Normal,Open Play,0
+7551,Germany,Julian Brandt,91,101.0,46.0,Post,0.064983755,Left Foot,Normal,Open Play,0
+7551,Sweden,John Guidetti,93,107.0,59.0,Saved,0.013604501,Right Foot,Normal,Open Play,0
+7551,Germany,Toni Kroos,94,111.0,20.0,Goal,0.009705122,Right Foot,Normal,Open Play,1
+7537,England,Jesse Lingard,2,113.0,39.0,Saved,0.19693047,Right Foot,Normal,Open Play,0
+7537,England,Harry Maguire,2,108.0,41.0,Off T,0.078440964,Head,Normal,Open Play,0
+7537,England,Harry Kane,10,97.0,36.0,Blocked,0.045925878,Right Foot,Normal,Open Play,0
+7537,England,John Stones,10,112.0,47.0,Saved,0.098931395,Head,Normal,Open Play,0
+7537,England,Harry Kane,10,116.0,46.0,Goal,0.19627495,Right Foot,Volley,Open Play,1
+7537,England,Jordan Brian Henderson,17,94.0,48.0,Saved,0.024635071,Right Foot,Volley,Open Play,0
+7537,Tunisia,Naïm Sliti,22,91.0,21.0,Off T,0.006881288,Right Foot,Normal,Open Play,0
+7537,England,Jesse Lingard,23,116.0,50.0,Off T,0.0688049,Right Foot,Half Volley,Open Play,0
+7537,Tunisia,Ferjani Sassi,26,98.0,46.0,Blocked,0.05048326,Right Foot,Normal,Open Play,0
+7537,Tunisia,Fakhreddine Ben Youssef,27,108.0,36.0,Wayward,0.06507511,Head,Normal,Open Play,0
+7537,England,Harry Maguire,30,111.0,58.0,Saved,0.010569053,Head,Normal,Open Play,0
+7537,Tunisia,Ferjani Sassi,34,108.0,40.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7537,England,Bamidele Alli,38,118.0,47.0,Blocked,0.108573206,Head,Normal,Open Play,0
+7537,England,Raheem Sterling,38,117.0,37.0,Wayward,0.40336105,Right Foot,Overhead Kick,Open Play,0
+7537,England,John Stones,38,114.0,39.0,Wayward,0.43713534,Left Foot,Normal,Open Play,0
+7537,England,Jesse Lingard,42,106.0,41.0,Blocked,0.13074626,Left Foot,Half Volley,Open Play,0
+7537,England,Jesse Lingard,43,108.0,54.0,Post,0.2161229,Right Foot,Half Volley,Open Play,0
+7537,England,Bamidele Alli,50,112.0,40.0,Saved,0.087220274,Head,Normal,Open Play,0
+7537,England,John Stones,60,106.0,40.0,Wayward,0.052625064,Head,Normal,Open Play,0
+7537,England,Kieran Trippier,68,93.0,27.0,Off T,0.0375056,Right Foot,Normal,Free Kick,0
+7537,Tunisia,Wahbi Khazri,71,106.0,60.0,Blocked,0.008759379,Right Foot,Normal,Open Play,0
+7537,Tunisia,Naïm Sliti,71,93.0,43.0,Off T,0.030954175,Left Foot,Normal,Open Play,0
+7537,England,Ashley Young,78,96.0,34.0,Off T,0.07838383,Right Foot,Normal,Free Kick,0
+7537,England,Harry Kane,90,116.0,36.0,Goal,0.35426354,Head,Normal,Open Play,1
+7580,France,Antoine Griezmann,8,95.0,50.0,Post,0.06554038,Left Foot,Normal,Free Kick,0
+7580,France,Antoine Griezmann,12,108.0,40.0,Goal,0.7835,Left Foot,Normal,Penalty,1
+7580,France,Paul Pogba,20,102.0,33.0,Off T,0.09104843,Right Foot,Normal,Free Kick,0
+7580,Argentina,Éver Maximiliano David Banega,21,96.0,27.0,Blocked,0.027343327,Right Foot,Normal,Open Play,0
+7580,Argentina,Ángel Fabián Di María Hernández,40,90.0,38.0,Goal,0.023531355,Left Foot,Normal,Open Play,1
+7580,Argentina,Lionel Andrés Messi Cuccittini,47,104.0,56.0,Blocked,0.026417136,Left Foot,Normal,Open Play,0
+7580,Argentina,Gabriel Iván Mercado,47,111.0,42.0,Goal,0.28001544,Left Foot,Normal,Open Play,1
+7580,France,Antoine Griezmann,55,116.0,45.0,Off T,0.17972884,Right Foot,Normal,Open Play,0
+7580,France,Benjamin Pavard,56,100.0,56.0,Goal,0.024150338,Right Foot,Half Volley,Open Play,1
+7580,France,Blaise Matuidi,63,108.0,35.0,Blocked,0.07552241,Left Foot,Normal,Open Play,0
+7580,France,Kylian Mbappé Lottin,63,112.0,30.0,Goal,0.117784284,Left Foot,Normal,Open Play,1
+7580,Argentina,Lionel Andrés Messi Cuccittini,65,95.0,24.0,Blocked,0.030227054,Left Foot,Normal,Free Kick,0
+7580,Argentina,Lionel Andrés Messi Cuccittini,65,96.0,22.0,Blocked,0.008551168,Left Foot,Half Volley,Open Play,0
+7580,France,Kylian Mbappé Lottin,67,107.0,51.0,Goal,0.22098207,Right Foot,Normal,Open Play,1
+7580,France,Olivier Giroud,69,108.0,27.0,Off T,0.07977028,Left Foot,Normal,Open Play,0
+7580,Argentina,Nicolás Hernán Otamendi,72,114.0,36.0,Wayward,0.19252568,Right Foot,Normal,Open Play,0
+7580,Argentina,Lionel Andrés Messi Cuccittini,84,107.0,49.0,Saved,0.17476669,Right Foot,Normal,Open Play,0
+7580,Argentina,Sergio Leonel Agüero del Castillo,85,106.0,48.0,Blocked,0.15172864,Right Foot,Normal,Open Play,0
+7580,Argentina,Ángel Fabián Di María Hernández,89,114.0,55.0,Blocked,0.017985687,Left Foot,Normal,Open Play,0
+7580,Argentina,Sergio Leonel Agüero del Castillo,92,112.0,37.0,Goal,0.19387953,Head,Normal,Open Play,1
+7580,Argentina,Ángel Fabián Di María Hernández,94,113.0,38.0,Wayward,0.31958774,Right Foot,Volley,Open Play,0
+7581,Denmark,Mathias Jørgensen Jatta,0,115.0,34.0,Goal,0.12611686,Left Foot,Normal,Open Play,1
+7581,Croatia,Mario Mandžukić,3,112.0,36.0,Goal,0.26349646,Right Foot,Normal,Open Play,1
+7581,Croatia,Ivan Perišić,11,101.0,55.0,Blocked,0.06305066,Left Foot,Normal,Free Kick,0
+7581,Croatia,Ivan Perišić,18,103.0,24.0,Blocked,0.030144284,Right Foot,Normal,Open Play,0
+7581,Denmark,Christian Dannemann Eriksen,22,96.0,37.0,Blocked,0.037469286,Right Foot,Normal,Open Play,0
+7581,Denmark,Martin Braithwaite Christensen,26,111.0,50.0,Saved,0.13162047,Right Foot,Normal,Open Play,0
+7581,Croatia,Ivan Rakitić,28,94.0,32.0,Saved,0.038346656,Right Foot,Normal,Open Play,0
+7581,Croatia,Ivan Perišić,28,110.0,32.0,Wayward,0.16490108,Left Foot,Half Volley,Open Play,0
+7581,Croatia,Ivan Perišić,28,111.0,34.0,Off T,0.120503984,Right Foot,Volley,Open Play,0
+7581,Croatia,Ante Rebić,31,97.0,30.0,Blocked,0.030320106,Right Foot,Normal,Open Play,0
+7581,Denmark,Christian Dannemann Eriksen,33,96.0,57.0,Off T,0.016978217,Left Foot,Half Volley,Open Play,0
+7581,Croatia,Dejan Lovren,38,115.0,39.0,Off T,0.18463199,Head,Normal,Open Play,0
+7581,Croatia,Ivan Rakitić,43,104.0,31.0,Saved,0.07601792,Left Foot,Normal,Open Play,0
+7581,Croatia,Ivan Perišić,45,98.0,62.0,Off T,0.011261932,Right Foot,Half Volley,Open Play,0
+7581,Denmark,Martin Braithwaite Christensen,55,115.0,52.0,Off T,0.0686043,Right Foot,Normal,Open Play,0
+7581,Croatia,Ivan Perišić,63,108.0,21.0,Blocked,0.012094772,Right Foot,Normal,Open Play,0
+7581,Croatia,Ante Rebić,64,102.0,26.0,Blocked,0.030008089,Right Foot,Normal,Open Play,0
+7581,Denmark,Nicolai Jørgensen,71,107.0,50.0,Saved,0.070741735,Right Foot,Normal,Open Play,0
+7581,Denmark,Christian Dannemann Eriksen,73,101.0,30.0,Off T,0.04147935,Right Foot,Normal,Open Play,0
+7581,Croatia,Luka Modrić,76,96.0,51.0,Off T,0.027416315,Right Foot,Normal,Open Play,0
+7581,Croatia,Ante Rebić,77,97.0,58.0,Saved,0.012468111,Left Foot,Normal,Open Play,0
+7581,Croatia,Ivan Perišić,83,113.0,31.0,Off T,0.11325187,Head,Normal,Open Play,0
+7581,Croatia,Josip Pivarić,85,98.0,30.0,Blocked,0.038121704,Left Foot,Normal,Open Play,0
+7581,Denmark,Lasse Schöne,86,97.0,50.0,Off T,0.036073588,Right Foot,Normal,Open Play,0
+7581,Croatia,Ivan Rakitić,91,88.0,40.0,Off T,0.020794695,Right Foot,Normal,Open Play,0
+7581,Denmark,Martin Braithwaite Christensen,92,100.0,50.0,Off T,0.039959002,Right Foot,Half Volley,Open Play,0
+7581,Denmark,Thomas Delaney,91,78.0,47.0,Blocked,0.005800442,Left Foot,Normal,Open Play,0
+7581,Denmark,Lasse Schöne,92,95.0,45.0,Blocked,0.029309789,Right Foot,Volley,Open Play,0
+7581,Denmark,Lasse Schöne,98,95.0,47.0,Off T,0.027793115,Right Foot,Normal,Open Play,0
+7581,Croatia,Mateo Kovačić,105,98.0,30.0,Blocked,0.04311312,Right Foot,Normal,Open Play,0
+7581,Denmark,Pione Sisto Ifolo Emirmija,107,106.0,20.0,Off T,0.010282481,Right Foot,Normal,Open Play,0
+7581,Denmark,Nicolai Jørgensen,112,112.0,27.0,Off T,0.05426612,Right Foot,Half Volley,Open Play,0
+7581,Croatia,Luka Modrić,115,109.0,41.0,Saved,0.7835,Right Foot,Normal,Penalty,0
+7581,Croatia,Luka Modrić,118,97.0,33.0,Saved,0.072142854,Right Foot,Normal,Open Play,0
+7581,Croatia,Andrej Kramarić,119,98.0,28.0,Off T,0.034648996,Right Foot,Normal,Open Play,0
+7581,Denmark,Christian Dannemann Eriksen,120,108.0,40.0,Saved,0.7835,Right Foot,Normal,Penalty,0
+7581,Croatia,Milan Badelj,120,108.0,40.0,Saved,0.7835,Right Foot,Normal,Penalty,0
+7581,Denmark,Simon Thorup Kjær,121,108.0,40.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7581,Croatia,Andrej Kramarić,122,108.0,40.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7581,Denmark,Michael Krohn-Dehli,123,108.0,40.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7581,Croatia,Luka Modrić,124,108.0,40.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7581,Denmark,Lasse Schöne,125,108.0,40.0,Saved,0.7835,Right Foot,Normal,Penalty,0
+7581,Croatia,Josip Pivarić,126,108.0,40.0,Saved,0.7835,Left Foot,Normal,Penalty,0
+7581,Denmark,Nicolai Jørgensen,127,108.0,40.0,Saved,0.7835,Right Foot,Normal,Penalty,0
+7581,Croatia,Ivan Rakitić,128,108.0,40.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7549,Iceland,Gylfi Þór Sigurðsson,2,92.0,40.0,Saved,0.054394327,Right Foot,Normal,Free Kick,0
+7549,Iceland,Gylfi Þór Sigurðsson,4,99.0,39.0,Saved,0.10112726,Right Foot,Normal,Open Play,0
+7549,Nigeria,Kenneth Josiah Omeruo,7,104.0,39.0,Wayward,0.04417076,Head,Normal,Open Play,0
+7549,Iceland,Birkir Bjarnason,20,114.0,27.0,Blocked,0.06373091,Left Foot,Volley,Open Play,0
+7549,Iceland,Birkir Bjarnason,33,109.0,24.0,Off T,0.029692495,Right Foot,Volley,Open Play,0
+7549,Iceland,Alfreð Finnbogason,44,113.0,40.0,Off T,0.19456063,Other,Normal,Open Play,0
+7549,Iceland,Jón Daði Böðvarsson,46,113.0,51.0,Off T,0.045343757,Head,Normal,Open Play,0
+7549,Nigeria,Oghenekaro Etebo,45,96.0,47.0,Saved,0.03887468,Right Foot,Normal,Open Play,0
+7549,Nigeria,Ahmed Musa,48,112.0,46.0,Goal,0.13957413,Right Foot,Half Volley,Open Play,1
+7549,Nigeria,Onyinye Wilfred Ndidi,56,84.0,26.0,Saved,0.005955098,Right Foot,Normal,Open Play,0
+7549,Nigeria,Victor Moses,65,106.0,61.0,Off T,0.008576407,Right Foot,Normal,Open Play,0
+7549,Iceland,Rúrik Gíslason,67,99.0,28.0,Off T,0.043580372,Right Foot,Normal,Open Play,0
+7549,Nigeria,Victor Moses,67,101.0,55.0,Blocked,0.030264711,Left Foot,Normal,Open Play,0
+7549,Nigeria,Oghenekaro Etebo,68,95.0,38.0,Blocked,0.049115922,Right Foot,Normal,Open Play,0
+7549,Nigeria,William Troost-Ekong,69,107.0,48.0,Off T,0.09659774,Head,Diving Header,Open Play,0
+7549,Nigeria,Leon Aderemi Balogun,71,112.0,43.0,Off T,0.07888537,Head,Normal,Open Play,0
+7549,Nigeria,Kelechi Promise Iheanacho,73,98.0,54.0,Blocked,0.025410693,Left Foot,Normal,Open Play,0
+7549,Nigeria,Ahmed Musa,73,101.0,27.0,Post,0.043000102,Right Foot,Normal,Open Play,0
+7549,Nigeria,Victor Moses,73,104.0,50.0,Off T,0.0531975,Right Foot,Normal,Open Play,0
+7549,Nigeria,Ahmed Musa,74,113.0,41.0,Goal,0.5295454,Right Foot,Normal,Open Play,1
+7549,Nigeria,William Troost-Ekong,78,92.0,39.0,Blocked,0.027320247,Left Foot,Normal,Open Play,0
+7549,Iceland,Gylfi Þór Sigurðsson,82,108.0,40.0,Off T,0.7835,Right Foot,Normal,Penalty,0
+7549,Nigeria,Kelechi Promise Iheanacho,83,98.0,48.0,Off T,0.046937406,Left Foot,Normal,Open Play,0
+7549,Iceland,Alfreð Finnbogason,87,112.0,27.0,Saved,0.15761892,Left Foot,Normal,Open Play,0
+7549,Nigeria,Onyinye Wilfred Ndidi,88,91.0,42.0,Blocked,0.033122007,Right Foot,Normal,Open Play,0
+7549,Iceland,Sverrir Ingi Ingason,89,107.0,41.0,Off T,0.078613296,Head,Normal,Open Play,0
+7549,Nigeria,Alex Iwobi,96,103.0,39.0,Blocked,0.061611153,Left Foot,Normal,Open Play,0
+7529,Nigeria,Alex Iwobi,12,89.0,40.0,Blocked,0.018994473,Right Foot,Normal,Open Play,0
+7529,Croatia,Ivan Perišić,13,99.0,46.0,Off T,0.06695514,Right Foot,Normal,Open Play,0
+7529,Croatia,Andrej Kramarić,15,86.0,35.0,Off T,0.019367732,Right Foot,Normal,Open Play,0
+7529,Nigeria,Odion Jude Ighalo,20,109.0,59.0,Blocked,0.011507075,Right Foot,Normal,Open Play,0
+7529,Nigeria,Oghenekaro Etebo,21,93.0,41.0,Off T,0.022628231,Right Foot,Half Volley,Open Play,0
+7529,Croatia,Ante Rebić,31,101.0,23.0,Blocked,0.028548675,Right Foot,Normal,Open Play,0
+7529,Croatia,Mario Mandžukić,31,113.0,41.0,Blocked,0.3240008,Head,Diving Header,Open Play,0
+7529,Nigeria,Odion Jude Ighalo,33,106.0,33.0,Blocked,0.16620727,Left Foot,Normal,Open Play,0
+7529,Croatia,Andrej Kramarić,38,107.0,37.0,Off T,0.11621209,Head,Normal,Open Play,0
+7529,Croatia,Šime Vrsaljko,41,104.0,59.0,Off T,0.011776743,Right Foot,Normal,Open Play,0
+7529,Nigeria,Alex Iwobi,45,104.0,31.0,Blocked,0.06691181,Right Foot,Half Volley,Open Play,0
+7529,Nigeria,Victor Moses,45,91.0,47.0,Off T,0.022370031,Right Foot,Normal,Open Play,0
+7529,Nigeria,Victor Moses,48,108.0,57.0,Off T,0.03658591,Left Foot,Normal,Open Play,0
+7529,Croatia,Ivan Rakitić,49,88.0,41.0,Off T,0.018438444,Right Foot,Normal,Open Play,0
+7529,Nigeria,Alex Iwobi,51,112.0,21.0,Blocked,0.011302559,Right Foot,Normal,Open Play,0
+7529,Nigeria,Odion Jude Ighalo,58,108.0,34.0,Saved,0.13110706,Head,Normal,Open Play,0
+7529,Croatia,Mario Mandžukić,62,112.0,44.0,Off T,0.10399987,Head,Normal,Open Play,0
+7529,Croatia,Luka Modrić,70,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7529,Croatia,Dejan Lovren,73,108.0,46.0,Blocked,0.07854937,Head,Normal,Open Play,0
+7529,Nigeria,Kelechi Promise Iheanacho,76,108.0,52.0,Off T,0.052039362,Left Foot,Normal,Open Play,0
+7529,Nigeria,Leon Aderemi Balogun,81,106.0,40.0,Saved,0.11239032,Head,Normal,Open Play,0
+7529,Nigeria,Oghenekaro Etebo,86,86.0,29.0,Off T,0.0064550717,Right Foot,Normal,Open Play,0
+7529,Nigeria,Victor Moses,86,108.0,49.0,Blocked,0.103822425,Right Foot,Normal,Open Play,0
+7529,Croatia,Mateo Kovačić,91,111.0,52.0,Saved,0.14311777,Right Foot,Normal,Open Play,0
+7562,Australia,Mile Jedinak,4,97.0,53.0,Off T,0.027759347,Right Foot,Normal,Open Play,0
+7562,Australia,Tom Rogić,11,95.0,46.0,Blocked,0.037056766,Left Foot,Normal,Open Play,0
+7562,Peru,André Martín Carrillo Díaz,17,104.0,53.0,Goal,0.03970575,Right Foot,Volley,Open Play,1
+7562,Australia,Mathew Leckie,20,112.0,42.0,Wayward,0.118186094,Head,Normal,Open Play,0
+7562,Peru,José Paolo Guerrero Gonzáles,24,109.0,37.0,Saved,0.13641801,Head,Normal,Open Play,0
+7562,Australia,Tom Rogić,26,105.0,40.0,Saved,0.24210833,Left Foot,Normal,Open Play,0
+7562,Peru,Víctor Yoshimar Yotún Flores,32,83.0,33.0,Off T,0.0056918976,Left Foot,Normal,Open Play,0
+7562,Australia,Trent Sainsbury,34,116.0,43.0,Off T,0.15594603,Head,Normal,Open Play,0
+7562,Australia,Trent Sainsbury,39,115.0,34.0,Off T,0.11028426,Head,Normal,Open Play,0
+7562,Peru,José Paolo Guerrero Gonzáles,49,111.0,36.0,Goal,0.15455943,Left Foot,Normal,Open Play,1
+7562,Australia,Mile Jedinak,51,113.0,50.0,Saved,0.07718142,Head,Normal,Open Play,0
+7562,Australia,Aaron Mooy,54,96.0,61.0,Blocked,0.009029534,Right Foot,Normal,Free Kick,0
+7562,Australia,Trent Sainsbury,55,113.0,52.0,Wayward,0.04171371,Head,Normal,Open Play,0
+7562,Australia,Mile Jedinak,58,116.0,39.0,Wayward,0.25410923,Head,Normal,Open Play,0
+7562,Australia,Tim Cahill,58,111.0,51.0,Wayward,0.058087178,Head,Normal,Open Play,0
+7562,Australia,Aziz Eraltay Behich,58,107.0,32.0,Off T,0.11772655,Left Foot,Half Volley,Open Play,0
+7562,Australia,Tim Cahill,59,110.0,35.0,Blocked,0.18379883,Right Foot,Normal,Open Play,0
+7562,Australia,Mathew Leckie,65,112.0,50.0,Blocked,0.073874444,Right Foot,Normal,Open Play,0
+7562,Australia,Daniel Arzani,66,96.0,31.0,Off T,0.059451457,Right Foot,Normal,Open Play,0
+7562,Australia,Mile Jedinak,82,93.0,36.0,Off T,0.062956445,Right Foot,Normal,Free Kick,0
+7571,Senegal,M'Baye Babacar Niang,0,96.0,26.0,Off T,0.025465408,Right Foot,Lob,Open Play,0
+7571,Colombia,Juan Fernando Quintero Paniagua,11,96.0,53.0,Saved,0.048187166,Left Foot,Normal,Free Kick,0
+7571,Senegal,Keita Baldé Diao,26,107.0,23.0,Saved,0.033191733,Right Foot,Normal,Open Play,0
+7571,Senegal,Ismaïla Sarr,27,104.0,59.0,Saved,0.011666485,Left Foot,Normal,Open Play,0
+7571,Senegal,Salif Sané,36,90.0,41.0,Off T,0.020333083,Right Foot,Normal,Open Play,0
+7571,Senegal,Sadio Mané,63,95.0,51.0,Off T,0.047152,Right Foot,Normal,Free Kick,0
+7571,Colombia,Luis Fernando Muriel Fruto,64,105.0,49.0,Blocked,0.06531282,Left Foot,Normal,Open Play,0
+7571,Colombia,Radamel Falcao García Zárate,65,114.0,43.0,Off T,0.11338981,Head,Normal,Open Play,0
+7571,Colombia,Yerry Fernando Mina González,73,114.0,47.0,Goal,0.057972074,Head,Normal,Open Play,1
+7571,Senegal,M'Baye Babacar Niang,76,113.0,52.0,Saved,0.11951581,Right Foot,Normal,Open Play,0
+7571,Senegal,Ismaïla Sarr,78,108.0,51.0,Off T,0.103540555,Right Foot,Volley,Open Play,0
+7568,Switzerland,Mario Gavranović,3,111.0,49.0,Blocked,0.10680521,Right Foot,Normal,Open Play,0
+7568,Costa Rica,Joel Nathaniel Campbell Samuels,5,99.0,54.0,Saved,0.026525779,Left Foot,Normal,Open Play,0
+7568,Costa Rica,Celso Borges Mora,5,111.0,40.0,Saved,0.17932418,Head,Normal,Open Play,0
+7568,Costa Rica,Cristian Gamboa Luna,5,98.0,50.0,Saved,0.033930067,Left Foot,Normal,Open Play,0
+7568,Costa Rica,Daniel Colindres Solera,6,98.0,31.0,Off T,0.036320034,Left Foot,Normal,Open Play,0
+7568,Costa Rica,Daniel Colindres Solera,9,103.0,18.0,Post,0.009091367,Right Foot,Normal,Open Play,0
+7568,Switzerland,Mario Gavranović,16,97.0,37.0,Off T,0.046386905,Right Foot,Normal,Open Play,0
+7568,Costa Rica,Bryan Oviedo,18,104.0,18.0,Saved,0.00674315,Left Foot,Normal,Open Play,0
+7568,Costa Rica,Daniel Colindres Solera,23,109.0,29.0,Blocked,0.07558924,Right Foot,Normal,Open Play,0
+7568,Switzerland,Blerim Džemaili,30,113.0,43.0,Goal,0.40283072,Right Foot,Half Volley,Open Play,1
+7568,Switzerland,Blerim Džemaili,32,105.0,42.0,Blocked,0.11053042,Right Foot,Normal,Open Play,0
+7568,Switzerland,Stephan Lichtsteiner,38,91.0,51.0,Blocked,0.018734163,Left Foot,Normal,Open Play,0
+7568,Switzerland,Blerim Džemaili,39,114.0,49.0,Wayward,0.06606949,Head,Normal,Open Play,0
+7568,Switzerland,Valon Behrami,45,87.0,40.0,Wayward,0.019102212,Left Foot,Normal,Open Play,0
+7568,Costa Rica,Joel Nathaniel Campbell Samuels,47,108.0,36.0,Off T,0.14703198,Left Foot,Volley,Open Play,0
+7568,Switzerland,Ricardo Iván Rodríguez Araya,48,91.0,21.0,Off T,0.0070291637,Left Foot,Half Volley,Open Play,0
+7568,Switzerland,Breel-Donald Embolo,51,111.0,39.0,Wayward,0.06456128,Head,Normal,Open Play,0
+7568,Switzerland,Breel-Donald Embolo,51,119.0,53.0,Saved,0.016501574,Right Foot,Normal,Open Play,0
+7568,Costa Rica,David Alberto Guzmán Pérez,53,97.0,28.0,Blocked,0.026267286,Right Foot,Normal,Open Play,0
+7568,Costa Rica,Bryan Oviedo,53,109.0,29.0,Off T,0.07032609,Left Foot,Overhead Kick,Open Play,0
+7568,Costa Rica,Kendall Jamaal Waston Manley,55,115.0,42.0,Goal,0.13123357,Head,Normal,Open Play,1
+7568,Costa Rica,Celso Borges Mora,63,87.0,31.0,Off T,0.013605404,Right Foot,Volley,Open Play,0
+7568,Switzerland,Josip Drmic,70,96.0,32.0,Blocked,0.02795779,Left Foot,Normal,Open Play,0
+7568,Switzerland,Josip Drmic,77,112.0,41.0,Post,0.2170768,Head,Normal,Open Play,0
+7568,Costa Rica,Celso Borges Mora,78,104.0,57.0,Saved,0.036724538,Right Foot,Normal,Open Play,0
+7568,Switzerland,Josip Drmic,87,106.0,34.0,Goal,0.116093524,Right Foot,Normal,Open Play,1
+7568,Costa Rica,Bryan Ruiz González,92,109.0,41.0,Post,0.7835,Left Foot,Normal,Penalty,0
+7530,France,Kylian Mbappé Lottin,1,114.0,56.0,Saved,0.011586021,Left Foot,Normal,Open Play,0
+7530,France,Paul Pogba,4,94.0,28.0,Saved,0.050655685,Right Foot,Normal,Free Kick,0
+7530,France,Antoine Griezmann,5,95.0,43.0,Saved,0.054453943,Right Foot,Half Volley,Open Play,0
+7530,France,Antoine Griezmann,7,109.0,31.0,Blocked,0.33887884,Head,Normal,Open Play,0
+7530,Australia,Mathew Leckie,11,110.0,34.0,Off T,0.06711661,Head,Normal,Open Play,0
+7530,Australia,Mathew Leckie,16,105.0,32.0,Saved,0.072877616,Head,Normal,Open Play,0
+7530,France,Lucas Hernández Pi,32,109.0,26.0,Blocked,0.064092785,Left Foot,Normal,Open Play,0
+7530,Australia,Aziz Eraltay Behich,44,101.0,21.0,Off T,0.012084869,Right Foot,Normal,Open Play,0
+7530,France,Antoine Griezmann,57,108.0,40.0,Goal,0.7835,Left Foot,Normal,Penalty,1
+7530,France,Antoine Griezmann,58,104.0,37.0,Blocked,0.09026888,Left Foot,Normal,Open Play,0
+7530,France,Antoine Griezmann,58,104.0,43.0,Off T,0.06915687,Right Foot,Normal,Open Play,0
+7530,Australia,Mile Jedinak,61,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7530,France,Samuel Yves Umtiti,68,86.0,30.0,Blocked,0.007040045,Left Foot,Normal,Open Play,0
+7530,France,Benjamin Pavard,71,95.0,42.0,Off T,0.030792372,Right Foot,Normal,Open Play,0
+7530,France,Lucas Hernández Pi,83,100.0,31.0,Off T,0.05179903,Right Foot,Normal,Open Play,0
+7530,France,Nabil Fekir,87,100.0,63.0,Blocked,0.009332593,Left Foot,Normal,Free Kick,0
+7530,Australia,Josh Risdon,93,97.0,47.0,Blocked,0.044451967,Left Foot,Normal,Open Play,0
+7558,Uruguay,Matías Vecino Falero,1,87.0,30.0,Off T,0.012783561,Right Foot,Normal,Open Play,0
+7558,Uruguay,Luis Alberto Suárez Díaz,9,101.0,36.0,Goal,0.12156405,Right Foot,Normal,Free Kick,1
+7558,Russia,Denis Cheryshev,11,103.0,32.0,Saved,0.08638874,Right Foot,Normal,Open Play,0
+7558,Uruguay,Diego Sebastián Laxalt Suárez,22,96.0,24.0,Blocked,0.018971423,Left Foot,Normal,Open Play,0
+7558,Uruguay,Rodrigo Bentancur Colmán,27,111.0,45.0,Saved,0.4325817,Right Foot,Normal,Open Play,0
+7558,Uruguay,Edinson Roberto Cavani Gómez,46,94.0,45.0,Blocked,0.06387195,Right Foot,Normal,Free Kick,0
+7558,Uruguay,Rodrigo Bentancur Colmán,58,111.0,57.0,Blocked,0.012746202,Left Foot,Normal,Open Play,0
+7558,Uruguay,Diego Roberto Godín Leal,67,59.0,32.0,Off T,0.0029846318,Right Foot,Volley,Open Play,0
+7558,Uruguay,Edinson Roberto Cavani Gómez,68,105.0,33.0,Off T,0.11581932,Right Foot,Normal,Open Play,0
+7558,Russia,Roman Zobnin,69,96.0,55.0,Blocked,0.022801261,Right Foot,Normal,Open Play,0
+7558,Russia,Artem Dzyuba,73,105.0,52.0,Off T,0.07099453,Left Foot,Normal,Open Play,0
+7558,Uruguay,Cristian Gabriel Rodríguez Barrotti,81,94.0,25.0,Saved,0.024995795,Left Foot,Normal,Open Play,0
+7558,Uruguay,José Martín Cáceres Silva,83,116.0,42.0,Wayward,0.25120863,Head,Normal,Open Play,0
+7558,Uruguay,Edinson Roberto Cavani Gómez,85,107.0,47.0,Blocked,0.09139254,Left Foot,Normal,Open Play,0
+7558,Uruguay,Cristian Gabriel Rodríguez Barrotti,89,101.0,22.0,Saved,0.024050621,Left Foot,Normal,Open Play,0
+7558,Uruguay,Diego Roberto Godín Leal,89,114.0,39.0,Saved,0.20552692,Head,Normal,Open Play,0
+7558,Uruguay,Edinson Roberto Cavani Gómez,89,119.0,39.0,Goal,0.7079995,Left Foot,Volley,Open Play,1
+7558,Uruguay,Giorgian Daniel De Arrascaeta Benedetti,94,113.0,44.0,Wayward,0.37006214,Left Foot,Normal,Open Play,0
+7558,Uruguay,Lucas Torreira Di Pascua,94,91.0,31.0,Blocked,0.026021946,Right Foot,Normal,Open Play,0
+7583,Mexico,Hirving Rodrigo Lozano Bahena,1,111.0,52.0,Blocked,0.05415287,Right Foot,Normal,Open Play,0
+7583,Brazil,Neymar da Silva Santos Junior,4,96.0,43.0,Saved,0.05178059,Right Foot,Normal,Open Play,0
+7583,Mexico,Carlos Joel Salcedo Hernández,8,107.0,43.0,Wayward,0.054524276,Head,Normal,Open Play,0
+7583,Mexico,Hirving Rodrigo Lozano Bahena,17,111.0,58.0,Blocked,0.013404567,Left Foot,Normal,Open Play,0
+7583,Mexico,Héctor Miguel Herrera López,21,105.0,41.0,Blocked,0.07629375,Left Foot,Normal,Open Play,0
+7583,Brazil,Neymar da Silva Santos Junior,24,116.0,30.0,Saved,0.08700961,Right Foot,Normal,Open Play,0
+7583,Brazil,Gabriel Fernando de Jesus,25,112.0,48.0,Blocked,0.1092268,Left Foot,Volley,Open Play,0
+7583,Brazil,Philippe Coutinho Correia,26,102.0,30.0,Off T,0.047103178,Right Foot,Normal,Open Play,0
+7583,Mexico,Carlos Alberto Vela Garrido,29,101.0,26.0,Off T,0.052823946,Left Foot,Normal,Open Play,0
+7583,Brazil,Gabriel Fernando de Jesus,32,111.0,30.0,Saved,0.09010969,Left Foot,Normal,Open Play,0
+7583,Brazil,Philippe Coutinho Correia,32,115.0,32.0,Wayward,0.23268503,Left Foot,Half Volley,Open Play,0
+7583,Brazil,Philippe Coutinho Correia,33,100.0,31.0,Blocked,0.051265694,Left Foot,Normal,Open Play,0
+7583,Brazil,Philippe Coutinho Correia,37,93.0,31.0,Blocked,0.030468581,Right Foot,Normal,Open Play,0
+7583,Brazil,Neymar da Silva Santos Junior,39,90.0,27.0,Off T,0.017940922,Right Foot,Normal,Free Kick,0
+7583,Brazil,Gabriel Fernando de Jesus,46,102.0,48.0,Blocked,0.039249714,Right Foot,Normal,Open Play,0
+7583,Brazil,Philippe Coutinho Correia,47,107.0,31.0,Saved,0.116319254,Right Foot,Normal,Open Play,0
+7583,Mexico,Jesús Daniel Gallardo Vasconcelos,49,95.0,33.0,Off T,0.03874606,Left Foot,Normal,Open Play,0
+7583,Brazil,Neymar da Silva Santos Junior,50,119.0,43.0,Goal,0.9257403,Right Foot,Normal,Open Play,1
+7583,Mexico,José Andrés Guardado Hernández,51,92.0,33.0,Blocked,0.037245482,Left Foot,Normal,Open Play,0
+7583,Mexico,Miguel Arturo Layún Prado,53,97.0,54.0,Blocked,0.024707977,Right Foot,Normal,Open Play,0
+7583,Brazil,Neymar da Silva Santos Junior,55,99.0,54.0,Off T,0.033213302,Right Foot,Normal,Open Play,0
+7583,Brazil,José Paulo Bezzera Maciel Júnior,58,107.0,43.0,Saved,0.12308221,Right Foot,Normal,Open Play,0
+7583,Mexico,Hirving Rodrigo Lozano Bahena,60,91.0,41.0,Blocked,0.03328007,Right Foot,Normal,Open Play,0
+7583,Mexico,Carlos Alberto Vela Garrido,60,100.0,56.0,Saved,0.038836006,Left Foot,Normal,Open Play,0
+7583,Brazil,Willian Borges da Silva,62,106.0,54.0,Saved,0.026730016,Right Foot,Normal,Open Play,0
+7583,Brazil,Neymar da Silva Santos Junior,67,104.0,40.0,Off T,0.10312629,Left Foot,Normal,Open Play,0
+7583,Mexico,José Andrés Guardado Hernández,69,93.0,41.0,Blocked,0.030940883,Left Foot,Normal,Open Play,0
+7583,Brazil,Willian Borges da Silva,74,97.0,55.0,Saved,0.025631027,Left Foot,Normal,Open Play,0
+7583,Mexico,Hugo Ayala Castro,86,109.0,29.0,Wayward,0.04604762,Right Foot,Overhead Kick,Open Play,0
+7583,Brazil,Neymar da Silva Santos Junior,87,112.0,33.0,Saved,0.28769356,Right Foot,Normal,Open Play,0
+7583,Brazil,Roberto Firmino Barbosa de Oliveira,87,119.0,43.0,Goal,0.9220455,Right Foot,Normal,Open Play,1
+7583,Mexico,Hirving Rodrigo Lozano Bahena,91,111.0,59.0,Off T,0.013872243,Right Foot,Normal,Open Play,0
+7583,Mexico,Raúl Alonso Jiménez Rodríguez,94,105.0,52.0,Blocked,0.06792407,Right Foot,Normal,Open Play,0
+7547,Denmark,Thomas Delaney,1,114.0,38.0,Off T,0.19775419,Head,Normal,Open Play,0
+7547,Australia,Tom Rogić,4,101.0,53.0,Blocked,0.024034739,Left Foot,Normal,Open Play,0
+7547,Australia,Mathew Leckie,4,113.0,42.0,Off T,0.13728113,Head,Normal,Open Play,0
+7547,Denmark,Christian Dannemann Eriksen,6,104.0,39.0,Goal,0.1393918,Left Foot,Normal,Open Play,1
+7547,Denmark,Pione Sisto Ifolo Emirmija,21,88.0,38.0,Saved,0.026401442,Left Foot,Normal,Open Play,0
+7547,Australia,Tom Rogić,22,93.0,33.0,Off T,0.029915893,Left Foot,Normal,Open Play,0
+7547,Denmark,Nicolai Jørgensen,23,113.0,42.0,Off T,0.22533564,Head,Normal,Open Play,0
+7547,Australia,Robbie Kruse,29,111.0,44.0,Blocked,0.09697945,Right Foot,Normal,Open Play,0
+7547,Australia,Aaron Mooy,29,92.0,40.0,Blocked,0.02370917,Left Foot,Volley,Open Play,0
+7547,Australia,Mathew Leckie,35,110.0,41.0,Blocked,0.06497701,Head,Normal,Open Play,0
+7547,Australia,Mile Jedinak,37,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7547,Denmark,Jens Stryger Larsen,42,108.0,32.0,Saved,0.085312515,Head,Normal,Open Play,0
+7547,Denmark,Pione Sisto Ifolo Emirmija,50,107.0,40.0,Blocked,0.09409239,Right Foot,Normal,Open Play,0
+7547,Australia,Aaron Mooy,70,94.0,26.0,Off T,0.021356815,Right Foot,Normal,Open Play,0
+7547,Australia,Tom Rogić,71,94.0,47.0,Saved,0.03067614,Left Foot,Normal,Open Play,0
+7547,Denmark,Pione Sisto Ifolo Emirmija,71,96.0,27.0,Off T,0.024973137,Right Foot,Normal,Open Play,0
+7547,Australia,Mathew Leckie,75,104.0,59.0,Saved,0.008275843,Left Foot,Normal,Open Play,0
+7547,Australia,Mathew Leckie,78,108.0,42.0,Wayward,0.10484656,Other,Normal,Open Play,0
+7547,Denmark,Andreas Evald Cornelius,82,106.0,34.0,Saved,0.14601058,Other,Normal,Open Play,0
+7547,Australia,Daniel Arzani,87,114.0,24.0,Saved,0.011980171,Right Foot,Normal,Open Play,0
+7547,Australia,Mathew Leckie,87,107.0,37.0,Saved,0.07465897,Left Foot,Normal,Open Play,0
+7547,Denmark,Christian Dannemann Eriksen,89,97.0,47.0,Off T,0.033656128,Right Foot,Volley,Open Play,0
+7547,Denmark,Martin Braithwaite Christensen,91,105.0,29.0,Saved,0.041516952,Left Foot,Normal,Open Play,0
+7535,Serbia,Aleksandar Mitrović,0,112.0,42.0,Blocked,0.07133871,Head,Normal,Open Play,0
+7535,Costa Rica,Marcos Danilo Ureña Porras,1,119.0,52.0,Saved,0.016208809,Right Foot,Normal,Open Play,0
+7535,Costa Rica,Giancarlo González Castro,2,112.0,45.0,Saved,0.12289206,Head,Normal,Open Play,0
+7535,Serbia,Aleksandar Kolarov,6,93.0,20.0,Off T,0.007944309,Left Foot,Normal,Open Play,0
+7535,Costa Rica,Giancarlo González Castro,11,116.0,48.0,Off T,0.08181386,Head,Normal,Open Play,0
+7535,Serbia,Aleksandar Mitrović,12,104.0,53.0,Blocked,0.07326472,Right Foot,Normal,Open Play,0
+7535,Serbia,Aleksandar Mitrović,15,116.0,32.0,Wayward,0.08929103,Head,Normal,Open Play,0
+7535,Costa Rica,Marcos Danilo Ureña Porras,38,96.0,42.0,Off T,0.050922204,Left Foot,Normal,Open Play,0
+7535,Costa Rica,Francisco Javier Calvo Quesada,41,101.0,29.0,Off T,0.056129273,Right Foot,Normal,Open Play,0
+7535,Serbia,Aleksandar Mitrović,49,109.0,39.0,Saved,0.37645623,Right Foot,Normal,Open Play,0
+7535,Serbia,Aleksandar Mitrović,53,114.0,41.0,Off T,0.18045738,Head,Normal,Open Play,0
+7535,Serbia,Aleksandar Kolarov,55,94.0,59.0,Goal,0.009479726,Left Foot,Normal,Free Kick,1
+7535,Serbia,Sergej Milinković-Savić,65,109.0,45.0,Off T,0.14211334,Head,Normal,Open Play,0
+7535,Serbia,Sergej Milinković-Savić,74,94.0,37.0,Off T,0.040321272,Right Foot,Normal,Open Play,0
+7535,Serbia,Filip Kostić,75,118.0,42.0,Wayward,0.89477885,Right Foot,Normal,Open Play,0
+7535,Serbia,Nemanja Matić,76,100.0,36.0,Blocked,0.07834383,Left Foot,Normal,Open Play,0
+7535,Costa Rica,Joel Nathaniel Campbell Samuels,78,102.0,57.0,Blocked,0.02729148,Left Foot,Normal,Open Play,0
+7535,Costa Rica,Celso Borges Mora,78,100.0,43.0,Blocked,0.068592064,Right Foot,Normal,Open Play,0
+7535,Serbia,Filip Kostić,89,101.0,30.0,Off T,0.028779607,Left Foot,Normal,Open Play,0
+7535,Costa Rica,Cristian Gamboa Luna,90,79.0,33.0,Saved,0.0066172387,Right Foot,Normal,Open Play,0
+7535,Costa Rica,Óscar Esau Duarte Gaitán,92,112.0,31.0,Blocked,0.059850305,Head,Normal,Open Play,0
+7535,Costa Rica,Bryan Ruiz González,94,106.0,42.0,Blocked,0.10570443,Left Foot,Half Volley,Open Play,0
+8649,Uruguay,Cristhian Ricardo Stuani Curbelo,4,112.0,56.0,Wayward,0.013982514,Right Foot,Normal,Open Play,0
+8649,France,Lucas Hernández Pi,6,91.0,22.0,Wayward,0.0074050077,Left Foot,Normal,Open Play,0
+8649,France,Raphaël Varane,10,112.0,48.0,Off T,0.052411623,Head,Normal,Open Play,0
+8649,France,N'Golo Kanté,11,96.0,45.0,Blocked,0.035039734,Right Foot,Normal,Open Play,0
+8649,Uruguay,José María Giménez de Vargas,13,109.0,32.0,Saved,0.07621632,Head,Normal,Open Play,0
+8649,France,Kylian Mbappé Lottin,14,115.0,48.0,Off T,0.15214236,Head,Lob,Open Play,0
+8649,France,Paul Pogba,18,84.0,45.0,Off T,0.006310853,Right Foot,Normal,Open Play,0
+8649,Uruguay,Matías Vecino Falero,34,108.0,50.0,Saved,0.16249157,Right Foot,Half Volley,Open Play,0
+8649,France,Raphaël Varane,39,109.0,44.0,Goal,0.13011009,Head,Normal,Open Play,1
+8649,Uruguay,Nahitan Michel Nández Acosta,41,89.0,30.0,Saved,0.015601887,Left Foot,Half Volley,Open Play,0
+8649,Uruguay,José Martín Cáceres Silva,43,108.0,38.0,Saved,0.07886938,Head,Normal,Open Play,0
+8649,Uruguay,Diego Roberto Godín Leal,43,118.0,34.0,Off T,0.20940804,Left Foot,Half Volley,Open Play,0
+8649,France,Benjamin Pavard,52,86.0,51.0,Off T,0.006393214,Right Foot,Volley,Open Play,0
+8649,Uruguay,Rodrigo Bentancur Colmán,55,101.0,54.0,Off T,0.030082064,Left Foot,Normal,Open Play,0
+8649,Uruguay,José Martín Cáceres Silva,58,104.0,62.0,Off T,0.007943283,Right Foot,Half Volley,Open Play,0
+8649,France,Antoine Griezmann,60,97.0,21.0,Goal,0.009682582,Left Foot,Normal,Open Play,1
+8649,Uruguay,Cristian Gabriel Rodríguez Barrotti,63,96.0,34.0,Blocked,0.032165024,Left Foot,Volley,Open Play,0
+8649,Uruguay,Cristian Gabriel Rodríguez Barrotti,63,99.0,35.0,Off T,0.066435196,Left Foot,Normal,Open Play,0
+8649,France,Corentin Tolisso,72,99.0,32.0,Off T,0.06060878,Right Foot,Normal,Open Play,0
+8649,France,Olivier Giroud,75,102.0,52.0,Off T,0.046135314,Left Foot,Half Volley,Open Play,0
+8649,France,Antoine Griezmann,88,90.0,44.0,Off T,0.0325434,Left Foot,Normal,Free Kick,0
+8658,Croatia,Domagoj Vida,20,112.0,49.0,Off T,0.12795697,Head,Normal,Open Play,0
+8658,Croatia,Ivan Rakitić,23,108.0,29.0,Off T,0.06950906,Left Foot,Volley,Open Play,0
+8658,Croatia,Ivan Perišić,27,105.0,32.0,Goal,0.08394905,Left Foot,Half Volley,Open Play,1
+8658,France,Antoine Griezmann,37,108.0,40.0,Goal,0.7835,Left Foot,Normal,Penalty,1
+8658,Croatia,Ante Rebić,39,108.0,41.0,Wayward,0.10217809,Left Foot,Half Volley,Open Play,0
+8658,Croatia,Ivan Perišić,42,117.0,34.0,Blocked,0.11224287,Head,Normal,Open Play,0
+8658,Croatia,Dejan Lovren,42,113.0,26.0,Blocked,0.046404753,Right Foot,Half Volley,Open Play,0
+8658,Croatia,Domagoj Vida,45,115.0,40.0,Off T,0.14083989,Head,Normal,Open Play,0
+8658,France,Antoine Griezmann,46,95.0,45.0,Saved,0.03339769,Left Foot,Normal,Open Play,0
+8658,Croatia,Ante Rebić,47,108.0,26.0,Saved,0.07285214,Left Foot,Normal,Open Play,0
+8658,Croatia,Dejan Lovren,47,110.0,33.0,Wayward,0.055352274,Head,Normal,Open Play,0
+8658,Croatia,Šime Vrsaljko,49,91.0,48.0,Off T,0.017269997,Right Foot,Volley,Open Play,0
+8658,France,Kylian Mbappé Lottin,51,115.0,55.0,Saved,0.01856424,Right Foot,Normal,Open Play,0
+8658,France,Paul Pogba,58,99.0,41.0,Blocked,0.052249614,Right Foot,Normal,Open Play,0
+8658,France,Paul Pogba,58,102.0,39.0,Goal,0.08626537,Left Foot,Normal,Open Play,1
+8658,France,Olivier Giroud,60,112.0,29.0,Wayward,0.06951273,Left Foot,Overhead Kick,Open Play,0
+8658,Croatia,Ante Rebić,63,96.0,29.0,Blocked,0.034007873,Right Foot,Normal,Open Play,0
+8658,France,Kylian Mbappé Lottin,64,94.0,40.0,Goal,0.04485787,Right Foot,Normal,Open Play,1
+8658,Croatia,Mario Mandžukić,68,114.0,43.0,Goal,0.5631902,Right Foot,Normal,Open Play,1
+8658,Croatia,Šime Vrsaljko,75,78.0,40.0,Off T,0.0050148317,Right Foot,Normal,Open Play,0
+8658,Croatia,Ivan Rakitić,77,101.0,30.0,Blocked,0.042465996,Left Foot,Normal,Open Play,0
+8658,France,Nabil Fekir,86,98.0,61.0,Saved,0.009616094,Left Foot,Normal,Open Play,0
+8658,Croatia,Ivan Rakitić,88,90.0,24.0,Off T,0.007053695,Right Foot,Normal,Open Play,0
+7582,Russia,Yuri Zhirkov,4,91.0,21.0,Blocked,0.006913921,Left Foot,Normal,Open Play,0
+7582,Russia,Roman Zobnin,13,96.0,52.0,Off T,0.023523824,Right Foot,Normal,Open Play,0
+7582,Russia,Aleksandr Golovin,35,104.0,31.0,Off T,0.13442212,Right Foot,Normal,Open Play,0
+7582,Russia,Artem Dzyuba,39,110.0,33.0,Blocked,0.062742114,Head,Normal,Open Play,0
+7582,Russia,Artem Dzyuba,40,108.0,40.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7582,Spain,Francisco Román Alarcón Suárez,44,100.0,27.0,Blocked,0.03204402,Right Foot,Normal,Open Play,0
+7582,Spain,Diego da Silva Costa,45,117.0,51.0,Saved,0.0372205,Right Foot,Normal,Open Play,0
+7582,Spain,Diego da Silva Costa,45,113.0,47.0,Saved,0.05935931,Head,Normal,Open Play,0
+7582,Spain,Marco Asensio Willemsen,46,111.0,47.0,Wayward,0.10353613,Right Foot,Normal,Open Play,0
+7582,Spain,Jordi Alba Ramos,46,110.0,34.0,Saved,0.100053154,Other,Normal,Open Play,0
+7582,Spain,Diego da Silva Costa,50,109.0,34.0,Off T,0.05231667,Head,Normal,Open Play,0
+7582,Spain,Sergio Busquets i Burgos,52,97.0,33.0,Wayward,0.02997144,Left Foot,Volley,Open Play,0
+7582,Spain,David Josué Jiménez Silva,59,111.0,46.0,Off T,0.16787043,Head,Normal,Open Play,0
+7582,Spain,Sergio Busquets i Burgos,81,109.0,41.0,Blocked,0.065492,Right Foot,Volley,Open Play,0
+7582,Spain,Andrés Iniesta Luján,84,99.0,34.0,Saved,0.042886272,Right Foot,Volley,Open Play,0
+7582,Spain,Iago Aspas Juncal,84,115.0,26.0,Saved,0.023757927,Left Foot,Normal,Open Play,0
+7582,Spain,Gerard Piqué Bernabéu,88,112.0,35.0,Off T,0.06795463,Head,Normal,Open Play,0
+7582,Spain,Sergio Ramos García,89,112.0,42.0,Off T,0.072778836,Head,Normal,Open Play,0
+7582,Russia,Fyodor Smolov,92,104.0,24.0,Blocked,0.03283686,Right Foot,Normal,Open Play,0
+7582,Russia,Denis Cheryshev,92,112.0,39.0,Off T,0.22104914,Head,Normal,Open Play,0
+7582,Spain,Jordi Alba Ramos,92,95.0,26.0,Blocked,0.025320211,Left Foot,Normal,Open Play,0
+7582,Spain,Jorge Resurrección Merodio,96,84.0,40.0,Off T,0.011966425,Right Foot,Normal,Open Play,0
+7582,Spain,Marco Asensio Willemsen,99,97.0,32.0,Saved,0.05032709,Left Foot,Normal,Open Play,0
+7582,Spain,Iago Aspas Juncal,101,106.0,27.0,Blocked,0.03584248,Left Foot,Normal,Open Play,0
+7582,Spain,Gerard Piqué Bernabéu,105,108.0,40.0,Saved,0.074555546,Head,Normal,Open Play,0
+7582,Spain,Andrés Iniesta Luján,106,99.0,33.0,Blocked,0.06631583,Left Foot,Normal,Open Play,0
+7582,Spain,Rodrigo Moreno Machado,108,114.0,54.0,Saved,0.039532,Right Foot,Normal,Open Play,0
+7582,Spain,Daniel Carvajal Ramos,108,108.0,42.0,Blocked,0.08271377,Left Foot,Volley,Open Play,0
+7582,Spain,Rodrigo Moreno Machado,108,101.0,44.0,Off T,0.10102061,Left Foot,Volley,Open Play,0
+7582,Spain,Gerard Piqué Bernabéu,111,108.0,59.0,Blocked,0.013007193,Left Foot,Normal,Open Play,0
+7582,Russia,Aleksandr Erokhin,116,113.0,45.0,Blocked,0.14143883,Head,Normal,Open Play,0
+7582,Spain,Rodrigo Moreno Machado,120,99.0,35.0,Saved,0.08526068,Left Foot,Normal,Open Play,0
+7582,Spain,Andrés Iniesta Luján,120,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7582,Russia,Fyodor Smolov,120,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7582,Spain,Gerard Piqué Bernabéu,121,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7582,Russia,Sergei Ignashevich,122,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7582,Spain,Jorge Resurrección Merodio,122,109.0,41.0,Saved,0.7835,Right Foot,Normal,Penalty,0
+7582,Russia,Aleksandr Golovin,123,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7582,Spain,Sergio Ramos García,124,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7582,Russia,Denis Cheryshev,124,109.0,41.0,Goal,0.7835,Left Foot,Normal,Penalty,1
+7582,Spain,Iago Aspas Juncal,125,109.0,41.0,Saved,0.7835,Left Foot,Normal,Penalty,0
+7552,Belgium,Thomas Meunier,2,100.0,51.0,Saved,0.042935207,Left Foot,Normal,Open Play,0
+7552,Belgium,Eden Hazard,6,108.0,40.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7552,Belgium,Axel Witsel,11,109.0,24.0,Blocked,0.04323456,Right Foot,Normal,Open Play,0
+7552,Belgium,Eden Hazard,12,110.0,44.0,Saved,0.23471555,Right Foot,Normal,Open Play,0
+7552,Belgium,Yannick Ferreira Carrasco,14,101.0,21.0,Saved,0.009488142,Right Foot,Normal,Open Play,0
+7552,Belgium,Romelu Lukaku Menama,15,104.0,33.0,Goal,0.13771419,Left Foot,Normal,Open Play,1
+7552,Tunisia,Dylan Daniel Mahmoud Bronn,17,112.0,41.0,Goal,0.15909006,Head,Normal,Open Play,1
+7552,Belgium,Yannick Ferreira Carrasco,18,107.0,33.0,Saved,0.09656626,Right Foot,Volley,Open Play,0
+7552,Belgium,Toby Alderweireld,20,102.0,56.0,Off T,0.042542275,Right Foot,Normal,Open Play,0
+7552,Belgium,Axel Witsel,27,100.0,34.0,Blocked,0.070710085,Left Foot,Normal,Open Play,0
+7552,Tunisia,Wahbi Khazri,29,106.0,69.0,Off T,0.0056386488,Right Foot,Normal,Open Play,0
+7552,Tunisia,Ferjani Sassi,30,101.0,45.0,Off T,0.06670337,Left Foot,Normal,Open Play,0
+7552,Tunisia,Wahbi Khazri,32,88.0,26.0,Saved,0.009165923,Right Foot,Normal,Open Play,0
+7552,Tunisia,Fakhreddine Ben Youssef,38,96.0,37.0,Off T,0.04770442,Right Foot,Normal,Open Play,0
+7552,Tunisia,Saîf-Eddine Khaoui,41,117.0,27.0,Blocked,0.011201895,Left Foot,Normal,Open Play,0
+7552,Belgium,Romelu Lukaku Menama,47,112.0,45.0,Goal,0.39485714,Right Foot,Normal,Open Play,1
+7552,Belgium,Toby Alderweireld,46,115.0,48.0,Off T,0.07915054,Right Foot,Normal,Open Play,0
+7552,Tunisia,Wahbi Khazri,49,113.0,44.0,Wayward,0.20639732,Right Foot,Volley,Open Play,0
+7552,Tunisia,Anice Badri,49,99.0,24.0,Saved,0.025972955,Left Foot,Normal,Open Play,0
+7552,Belgium,Eden Hazard,50,109.0,38.0,Goal,0.9790341,Left Foot,Normal,Open Play,1
+7552,Tunisia,Fakhreddine Ben Youssef,53,112.0,37.0,Wayward,0.10399019,Head,Normal,Open Play,0
+7552,Tunisia,Ferjani Sassi,55,94.0,55.0,Off T,0.022166368,Right Foot,Normal,Open Play,0
+7552,Tunisia,Anice Badri,60,109.0,42.0,Wayward,0.07002908,Right Foot,Normal,Open Play,0
+7552,Belgium,Yannick Ferreira Carrasco,60,102.0,29.0,Off T,0.09572776,Right Foot,Normal,Open Play,0
+7552,Belgium,Eden Hazard,63,97.0,30.0,Off T,0.043140188,Right Foot,Normal,Open Play,0
+7552,Tunisia,Wahbi Khazri,65,101.0,16.0,Blocked,0.0072267335,Right Foot,Normal,Open Play,0
+7552,Tunisia,Naïm Sliti,65,101.0,45.0,Blocked,0.07565807,Right Foot,Normal,Open Play,0
+7552,Tunisia,Anice Badri,66,100.0,30.0,Saved,0.07457654,Left Foot,Normal,Open Play,0
+7552,Tunisia,Saîf-Eddine Khaoui,69,93.0,41.0,Wayward,0.023171796,Left Foot,Volley,Open Play,0
+7552,Belgium,Michy Batshuayi Tunga,75,114.0,29.0,Blocked,0.46811458,Left Foot,Normal,Open Play,0
+7552,Belgium,Yannick Ferreira Carrasco,78,104.0,23.0,Saved,0.03480479,Right Foot,Normal,Open Play,0
+7552,Belgium,Michy Batshuayi Tunga,79,114.0,39.0,Post,0.61046416,Left Foot,Normal,Open Play,0
+7552,Belgium,Thomas Meunier,79,108.0,58.0,Off T,0.012196873,Right Foot,Normal,Open Play,0
+7552,Belgium,Michy Batshuayi Tunga,80,113.0,39.0,Saved,0.2990258,Left Foot,Volley,Open Play,0
+7552,Belgium,Michy Batshuayi Tunga,80,113.0,54.0,Blocked,0.050583683,Left Foot,Normal,Open Play,0
+7552,Belgium,Axel Witsel,81,94.0,56.0,Off T,0.015557862,Right Foot,Normal,Open Play,0
+7552,Belgium,Michy Batshuayi Tunga,89,113.0,35.0,Goal,0.4673073,Left Foot,Half Volley,Open Play,1
+7552,Tunisia,Wahbi Khazri,90,63.0,42.0,Off T,0.0044252533,Right Foot,Normal,Open Play,0
+7552,Belgium,Michy Batshuayi Tunga,91,103.0,37.0,Off T,0.32505116,Left Foot,Normal,Open Play,0
+7552,Tunisia,Wahbi Khazri,92,111.0,44.0,Goal,0.27505946,Right Foot,Normal,Open Play,1
+7532,Peru,Luis Jan Piers Advíncula Castrillón,4,87.0,57.0,Off T,0.0069104647,Right Foot,Half Volley,Open Play,0
+7532,Peru,Víctor Yoshimar Yotún Flores,7,84.0,24.0,Saved,0.005467236,Left Foot,Normal,Open Play,0
+7532,Peru,Édison Michael Flores Peralta,10,87.0,41.0,Off T,0.022084096,Left Foot,Normal,Open Play,0
+7532,Peru,André Martín Carrillo Díaz,12,103.0,58.0,Saved,0.02998372,Left Foot,Normal,Open Play,0
+7532,Peru,Renato Fabrizio Tapia Cortijo,13,86.0,43.0,Blocked,0.016538767,Right Foot,Normal,Open Play,0
+7532,Peru,Alberto Junior Rodríguez Valdelomar,14,107.0,37.0,Wayward,0.059586205,Head,Normal,Open Play,0
+7532,Denmark,Pione Sisto Ifolo Emirmija,19,113.0,26.0,Blocked,0.055096734,Left Foot,Normal,Open Play,0
+7532,Denmark,Thomas Delaney,26,88.0,36.0,Off T,0.037667256,Left Foot,Normal,Open Play,0
+7532,Peru,Jefferson Agustín Farfán Guadalupe,28,108.0,51.0,Blocked,0.10626122,Right Foot,Normal,Open Play,0
+7532,Denmark,Christian Dannemann Eriksen,38,100.0,52.0,Blocked,0.07605611,Right Foot,Normal,Free Kick,0
+7532,Denmark,Lasse Schöne,38,94.0,43.0,Saved,0.024234127,Right Foot,Half Volley,Open Play,0
+7532,Denmark,Thomas Delaney,40,102.0,24.0,Off T,0.032256115,Left Foot,Half Volley,Open Play,0
+7532,Peru,Christian Alberto Cueva Bravo,45,108.0,40.0,Off T,0.7835,Right Foot,Normal,Penalty,0
+7532,Denmark,Yussuf Yurary Poulsen,46,115.0,45.0,Off T,0.09912568,Head,Normal,Open Play,0
+7532,Peru,Jefferson Agustín Farfán Guadalupe,49,110.0,60.0,Blocked,0.0068373373,Right Foot,Normal,Open Play,0
+7532,Denmark,Jens Stryger Larsen,50,90.0,36.0,Off T,0.019323658,Right Foot,Normal,Open Play,0
+7532,Denmark,Christian Dannemann Eriksen,52,103.0,59.0,Off T,0.009715938,Left Foot,Half Volley,Open Play,0
+7532,Peru,Édison Michael Flores Peralta,56,114.0,50.0,Off T,0.077727586,Left Foot,Normal,Open Play,0
+7532,Denmark,Yussuf Yurary Poulsen,58,108.0,28.0,Goal,0.24699534,Left Foot,Normal,Open Play,1
+7532,Peru,Édison Michael Flores Peralta,60,108.0,29.0,Saved,0.12293178,Left Foot,Normal,Open Play,0
+7532,Peru,José Paolo Guerrero Gonzáles,63,113.0,41.0,Saved,0.17922288,Head,Normal,Open Play,0
+7532,Peru,Alberto Junior Rodríguez Valdelomar,68,113.0,50.0,Off T,0.072114944,Head,Normal,Open Play,0
+7532,Peru,Luis Jan Piers Advíncula Castrillón,72,109.0,59.0,Saved,0.010184116,Left Foot,Normal,Open Play,0
+7532,Peru,José Paolo Guerrero Gonzáles,78,112.0,40.0,Off T,0.13312599,Right Foot,Backheel,Open Play,0
+7532,Denmark,Nicolai Jørgensen,81,104.0,49.0,Blocked,0.11509085,Left Foot,Normal,Open Play,0
+7532,Peru,Jefferson Agustín Farfán Guadalupe,83,108.0,43.0,Saved,0.1773644,Right Foot,Normal,Open Play,0
+7532,Denmark,Christian Dannemann Eriksen,85,105.0,32.0,Saved,0.40600583,Left Foot,Normal,Open Play,0
+7532,Peru,José Paolo Guerrero Gonzáles,94,112.0,41.0,Wayward,0.11653745,Head,Normal,Open Play,0
+7560,Morocco,Khalid Boutaïb,13,107.0,45.0,Goal,0.42943794,Left Foot,Normal,Open Play,1
+7560,Spain,Andrés Iniesta Luján,17,97.0,27.0,Off T,0.03164082,Left Foot,Normal,Open Play,0
+7560,Spain,Francisco Román Alarcón Suárez,18,114.0,38.0,Goal,0.3899508,Right Foot,Normal,Open Play,1
+7560,Spain,Gerard Piqué Bernabéu,22,112.0,45.0,Saved,0.060181323,Head,Normal,Open Play,0
+7560,Spain,Andrés Iniesta Luján,23,102.0,34.0,Blocked,0.11654905,Right Foot,Normal,Open Play,0
+7560,Morocco,Khalid Boutaïb,24,114.0,34.0,Saved,0.2923044,Left Foot,Normal,Open Play,0
+7560,Spain,Diego da Silva Costa,26,106.0,31.0,Wayward,0.15321249,Left Foot,Normal,Open Play,0
+7560,Spain,Sergio Busquets i Burgos,36,112.0,38.0,Off T,0.092447676,Head,Normal,Open Play,0
+7560,Morocco,Hakim Ziyech,42,94.0,30.0,Off T,0.035891,Left Foot,Normal,Open Play,0
+7560,Spain,Diego da Silva Costa,46,116.0,37.0,Wayward,0.47844365,Right Foot,Normal,Open Play,0
+7560,Morocco,Mbark Boussoufa,46,117.0,50.0,Off T,0.0452215,Head,Normal,Open Play,0
+7560,Spain,Francisco Román Alarcón Suárez,51,99.0,43.0,Wayward,0.05123204,Right Foot,Normal,Open Play,0
+7560,Morocco,Nordin Amrabat,54,97.0,60.0,Post,0.010095489,Right Foot,Normal,Open Play,0
+7560,Spain,Gerard Piqué Bernabéu,55,87.0,53.0,Off T,0.005666844,Right Foot,Normal,Open Play,0
+7560,Morocco,Nabil Dirar,56,110.0,52.0,Wayward,0.10190532,Right Foot,Volley,Open Play,0
+7560,Spain,Thiago Alcântara do Nascimento,58,106.0,51.0,Wayward,0.08270539,Left Foot,Volley,Open Play,0
+7560,Spain,Francisco Román Alarcón Suárez,61,115.0,37.0,Blocked,0.17241496,Head,Normal,Open Play,0
+7560,Spain,Gerard Piqué Bernabéu,62,111.0,40.0,Off T,0.07709874,Head,Normal,Open Play,0
+7560,Spain,David Josué Jiménez Silva,66,110.0,52.0,Wayward,0.124626815,Left Foot,Normal,Open Play,0
+7560,Spain,Thiago Alcântara do Nascimento,68,101.0,31.0,Off T,0.04259523,Right Foot,Normal,Open Play,0
+7560,Spain,Sergio Ramos García,77,88.0,27.0,Off T,0.006282342,Right Foot,Normal,Open Play,0
+7560,Morocco,Hakim Ziyech,79,112.0,50.0,Blocked,0.09008012,Left Foot,Normal,Open Play,0
+7560,Morocco,Youssef En-Nesyri,80,110.0,40.0,Goal,0.066824906,Head,Normal,Open Play,1
+7560,Spain,Rodrigo Moreno Machado,85,113.0,41.0,Wayward,0.113147,Head,Normal,Open Play,0
+7560,Spain,Marco Asensio Willemsen,86,114.0,34.0,Off T,0.1921803,Head,Normal,Open Play,0
+7560,Spain,Iago Aspas Juncal,90,116.0,44.0,Goal,0.41411763,Right Foot,Backheel,Open Play,1
+7533,Switzerland,Blerim Džemaili,2,109.0,44.0,Off T,0.13300222,Right Foot,Half Volley,Open Play,0
+7533,Brazil,José Paulo Bezzera Maciel Júnior,10,115.0,36.0,Off T,0.5253904,Left Foot,Normal,Open Play,0
+7533,Brazil,Neymar da Silva Santos Junior,15,91.0,35.0,Blocked,0.04032603,Right Foot,Normal,Free Kick,0
+7533,Brazil,Philippe Coutinho Correia,19,99.0,21.0,Goal,0.010917373,Right Foot,Normal,Open Play,1
+7533,Switzerland,Stephan Lichtsteiner,27,115.0,57.0,Wayward,0.008365875,Head,Normal,Open Play,0
+7533,Brazil,Gabriel Fernando de Jesus,32,116.0,44.0,Wayward,0.17634274,Head,Normal,Open Play,0
+7533,Switzerland,Steven Zuber,39,105.0,26.0,Blocked,0.06642043,Right Foot,Normal,Open Play,0
+7533,Brazil,Thiago Emiliano da Silva,46,116.0,32.0,Off T,0.08788804,Head,Normal,Open Play,0
+7533,Switzerland,Blerim Džemaili,45,88.0,23.0,Off T,0.0074377093,Right Foot,Normal,Open Play,0
+7533,Switzerland,Steven Zuber,49,116.0,41.0,Goal,0.16874993,Head,Normal,Open Play,1
+7533,Brazil,Philippe Coutinho Correia,56,97.0,33.0,Blocked,0.03833949,Right Foot,Normal,Open Play,0
+7533,Brazil,Philippe Coutinho Correia,56,104.0,36.0,Blocked,0.07456492,Right Foot,Normal,Open Play,0
+7533,Brazil,Neymar da Silva Santos Junior,56,116.0,30.0,Blocked,0.07011941,Right Foot,Normal,Open Play,0
+7533,Brazil,Thiago Emiliano da Silva,58,110.0,43.0,Wayward,0.10740602,Head,Normal,Open Play,0
+7533,Brazil,Carlos Henrique Casimiro,58,89.0,36.0,Off T,0.027605115,Right Foot,Normal,Open Play,0
+7533,Brazil,Fernando Luiz Roza,65,94.0,41.0,Blocked,0.026265554,Right Foot,Half Volley,Open Play,0
+7533,Brazil,Willian Borges da Silva,66,101.0,51.0,Blocked,0.032883782,Right Foot,Normal,Open Play,0
+7533,Brazil,Willian Borges da Silva,66,100.0,57.0,Off T,0.024012115,Left Foot,Normal,Open Play,0
+7533,Brazil,Philippe Coutinho Correia,69,108.0,32.0,Off T,0.090432055,Right Foot,Half Volley,Open Play,0
+7533,Switzerland,Blerim Džemaili,72,100.0,42.0,Saved,0.058959655,Left Foot,Normal,Open Play,0
+7533,Brazil,Fernando Luiz Roza,76,92.0,52.0,Off T,0.022279786,Right Foot,Normal,Open Play,0
+7533,Brazil,Neymar da Silva Santos Junior,77,96.0,21.0,Saved,0.009771554,Right Foot,Normal,Open Play,0
+7533,Brazil,Roberto Firmino Barbosa de Oliveira,81,114.0,54.0,Off T,0.02486829,Right Foot,Half Volley,Open Play,0
+7533,Brazil,Neymar da Silva Santos Junior,87,109.0,38.0,Saved,0.14345361,Head,Normal,Open Play,0
+7533,Switzerland,Xherdan Shaqiri,88,99.0,51.0,Off T,0.029170832,Left Foot,Half Volley,Open Play,0
+7533,Brazil,Roberto Firmino Barbosa de Oliveira,89,112.0,40.0,Saved,0.1586349,Head,Normal,Open Play,0
+7533,Brazil,João Miranda de Souza Filho,90,105.0,40.0,Off T,0.05075771,Right Foot,Half Volley,Open Play,0
+7533,Brazil,Renato Soares de Oliveira Augusto,95,115.0,32.0,Blocked,0.1243309,Left Foot,Volley,Open Play,0
+7564,Nigeria,Oghenekaro Etebo,6,98.0,38.0,Blocked,0.06383541,Right Foot,Normal,Open Play,0
+7564,Argentina,Nicolás Alejandro Tagliafico,7,105.0,28.0,Off T,0.103297286,Left Foot,Normal,Open Play,0
+7564,Nigeria,Ahmed Musa,8,97.0,24.0,Off T,0.023638628,Right Foot,Normal,Open Play,0
+7564,Argentina,Lionel Andrés Messi Cuccittini,13,112.0,50.0,Goal,0.20670193,Right Foot,Normal,Open Play,1
+7564,Argentina,Gonzalo Gerardo Higuaín,26,112.0,52.0,Saved,0.13524082,Right Foot,Lob,Open Play,0
+7564,Argentina,Lionel Andrés Messi Cuccittini,33,100.0,29.0,Post,0.091842376,Left Foot,Normal,Free Kick,0
+7564,Argentina,Ángel Fabián Di María Hernández,38,111.0,26.0,Blocked,0.069989234,Left Foot,Normal,Open Play,0
+7564,Nigeria,Oghenekaro Etebo,40,93.0,49.0,Wayward,0.023919689,Right Foot,Normal,Open Play,0
+7564,Nigeria,Leon Aderemi Balogun,47,103.0,48.0,Saved,0.09839518,Head,Normal,Open Play,0
+7564,Nigeria,Victor Moses,50,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7564,Nigeria,Onyinye Wilfred Ndidi,70,93.0,40.0,Off T,0.0398082,Right Foot,Normal,Open Play,0
+7564,Nigeria,Odion Jude Ighalo,74,108.0,47.0,Off T,0.13220388,Right Foot,Volley,Open Play,0
+7564,Argentina,Nicolás Alejandro Tagliafico,78,105.0,23.0,Wayward,0.028244063,Left Foot,Normal,Open Play,0
+7564,Argentina,Gonzalo Gerardo Higuaín,79,108.0,36.0,Off T,0.12803131,Left Foot,Normal,Open Play,0
+7564,Nigeria,Odion Jude Ighalo,82,116.0,29.0,Saved,0.09381688,Right Foot,Normal,Open Play,0
+7564,Nigeria,Oghenekaro Etebo,83,94.0,53.0,Off T,0.046227314,Right Foot,Normal,Free Kick,0
+7564,Argentina,Faustino Marcos Alberto Rojo,85,107.0,37.0,Goal,0.08721284,Right Foot,Volley,Open Play,1
+7579,Portugal,Bernardo Mota Veiga de Carvalho e Silva,1,115.0,50.0,Off T,0.05975101,Head,Normal,Open Play,0
+7579,Portugal,Cristiano Ronaldo dos Santos Aveiro,5,97.0,50.0,Saved,0.030363295,Right Foot,Normal,Open Play,0
+7579,Uruguay,Edinson Roberto Cavani Gómez,6,114.0,46.0,Goal,0.17684262,Head,Normal,Open Play,1
+7579,Portugal,José Miguel da Rocha Fonte,10,115.0,34.0,Off T,0.13387658,Head,Normal,Open Play,0
+7579,Portugal,Cristiano Ronaldo dos Santos Aveiro,11,95.0,20.0,Blocked,0.008421112,Right Foot,Normal,Open Play,0
+7579,Uruguay,Luis Alberto Suárez Díaz,13,110.0,57.0,Blocked,0.013191463,Right Foot,Normal,Open Play,0
+7579,Portugal,Gonçalo Manuel Ganchinho Guedes,15,97.0,47.0,Blocked,0.036250863,Left Foot,Normal,Open Play,0
+7579,Portugal,William Silva de Carvalho,15,92.0,38.0,Blocked,0.024766764,Right Foot,Normal,Open Play,0
+7579,Uruguay,Luis Alberto Suárez Díaz,21,91.0,41.0,Saved,0.043902274,Right Foot,Normal,Free Kick,0
+7579,Uruguay,Luis Alberto Suárez Díaz,21,101.0,62.0,Off T,0.00845468,Right Foot,Half Volley,Open Play,0
+7579,Portugal,Cristiano Ronaldo dos Santos Aveiro,31,95.0,33.0,Blocked,0.0663582,Right Foot,Normal,Free Kick,0
+7579,Uruguay,Matías Vecino Falero,34,111.0,37.0,Wayward,0.15864636,Head,Normal,Open Play,0
+7579,Portugal,Gonçalo Manuel Ganchinho Guedes,37,110.0,46.0,Wayward,0.059729163,Head,Normal,Open Play,0
+7579,Uruguay,Edinson Roberto Cavani Gómez,46,113.0,25.0,Off T,0.014627576,Right Foot,Half Volley,Open Play,0
+7579,Portugal,Raphaël Adelino José Guerreiro,51,96.0,27.0,Off T,0.020954607,Left Foot,Normal,Open Play,0
+7579,Portugal,Adrien Sebastian Perruchet Silva,53,100.0,44.0,Blocked,0.06765104,Right Foot,Normal,Open Play,0
+7579,Portugal,Kléper Laveran Lima Ferreira,54,112.0,43.0,Goal,0.15867314,Head,Normal,Open Play,1
+7579,Portugal,Gonçalo Manuel Ganchinho Guedes,59,96.0,26.0,Blocked,0.018775055,Right Foot,Normal,Open Play,0
+7579,Uruguay,Edinson Roberto Cavani Gómez,61,103.0,26.0,Goal,0.060342968,Right Foot,Normal,Open Play,1
+7579,Portugal,Bernardo Mota Veiga de Carvalho e Silva,69,103.0,40.0,Off T,0.10598899,Right Foot,Normal,Open Play,0
+7579,Portugal,Cristiano Ronaldo dos Santos Aveiro,72,96.0,24.0,Blocked,0.015912395,Right Foot,Normal,Open Play,0
+7579,Portugal,Raphaël Adelino José Guerreiro,76,100.0,23.0,Off T,0.019748691,Left Foot,Normal,Open Play,0
+7579,Portugal,Cristiano Ronaldo dos Santos Aveiro,77,87.0,30.0,Blocked,0.011308506,Right Foot,Normal,Open Play,0
+7579,Portugal,Manuel Henrique Tavares Fernandes,84,93.0,52.0,Saved,0.025566515,Right Foot,Normal,Open Play,0
+7579,Portugal,Manuel Henrique Tavares Fernandes,86,90.0,19.0,Off T,0.0060694856,Right Foot,Normal,Open Play,0
+7579,Portugal,Cristiano Ronaldo dos Santos Aveiro,90,91.0,22.0,Off T,0.0066069625,Right Foot,Normal,Open Play,0
+7579,Portugal,Ricardo Andrade Quaresma Bernardo,94,110.0,54.0,Saved,0.04317439,Right Foot,Normal,Open Play,0
+7579,Portugal,Rui Pedro dos Santos Patrício,94,109.0,39.0,Wayward,0.075629964,Head,Normal,Open Play,0
+7577,Morocco,Amine Harit,1,103.0,30.0,Off T,0.06519894,Right Foot,Volley,Open Play,0
+7577,Morocco,Younès Belhanda,3,115.0,52.0,Off T,0.08541261,Head,Normal,Open Play,0
+7577,Morocco,Ayoub El Kaabi,7,102.0,42.0,Off T,0.09036858,Left Foot,Normal,Open Play,0
+7577,Morocco,Hakim Ziyech,18,111.0,27.0,Blocked,0.058583494,Left Foot,Half Volley,Open Play,0
+7577,Morocco,Younès Belhanda,18,113.0,46.0,Blocked,0.23379569,Left Foot,Normal,Open Play,0
+7577,Morocco,Medhi Amine El Mouttaqi Benatia,18,110.0,44.0,Saved,0.086651765,Left Foot,Normal,Open Play,0
+7577,Iran,Sardar Azmoun,24,113.0,34.0,Wayward,0.20666395,Right Foot,Half Volley,Open Play,0
+7577,Morocco,Achraf Hakimi Mouh,25,104.0,23.0,Blocked,0.02902798,Right Foot,Normal,Open Play,0
+7577,Morocco,Younès Belhanda,25,92.0,41.0,Blocked,0.025924886,Right Foot,Normal,Open Play,0
+7577,Morocco,Amine Harit,29,110.0,24.0,Saved,0.03535338,Right Foot,Normal,Open Play,0
+7577,Iran,Roozbeh Cheshmi,31,114.0,53.0,Off T,0.04428437,Right Foot,Normal,Open Play,0
+7577,Iran,Alireza Jahanbakhsh,34,84.0,47.0,Off T,0.008141037,Right Foot,Normal,Free Kick,0
+7577,Iran,Omid Ebrahimi,40,98.0,52.0,Blocked,0.030170556,Right Foot,Normal,Open Play,0
+7577,Iran,Sardar Azmoun,42,109.0,51.0,Saved,0.28293425,Right Foot,Normal,Open Play,0
+7577,Iran,Alireza Jahanbakhsh,42,108.0,52.0,Saved,0.0775573,Right Foot,Volley,Open Play,0
+7577,Iran,Ehsan Hajsafi,43,98.0,35.0,Blocked,0.04090494,Right Foot,Normal,Open Play,0
+7577,Iran,Ehsan Hajsafi,44,82.0,42.0,Off T,0.0068994747,Left Foot,Normal,Free Kick,0
+7577,Morocco,Amine Harit,48,112.0,30.0,Wayward,0.10310785,Right Foot,Volley,Open Play,0
+7577,Morocco,Hakim Ziyech,79,99.0,34.0,Saved,0.07760219,Left Foot,Half Volley,Open Play,0
+7577,Morocco,Romain Saïss,80,114.0,41.0,Off T,0.12999704,Head,Normal,Open Play,0
+7577,Morocco,Hakim Ziyech,86,97.0,50.0,Blocked,0.032190975,Left Foot,Half Volley,Open Play,0
+7577,Morocco,Manuel Marouan da Costa Trinidade,90,82.0,51.0,Wayward,0.0059796465,Right Foot,Normal,Open Play,0
+7525,Saudi Arabia,Yasir Gharsan Al Shahrani,5,103.0,21.0,Blocked,0.011306748,Right Foot,Normal,Open Play,0
+7525,Russia,Aleksandr Samedov,6,111.0,52.0,Blocked,0.047829717,Right Foot,Normal,Open Play,0
+7525,Russia,Yuri Zhirkov,8,107.0,26.0,Blocked,0.02564916,Left Foot,Normal,Open Play,0
+7525,Russia,Alan Dzagoev,10,106.0,49.0,Blocked,0.07510638,Right Foot,Normal,Open Play,0
+7525,Russia,Yury Gazinskiy,11,112.0,47.0,Goal,0.14645855,Head,Normal,Open Play,1
+7525,Saudi Arabia,Mohammad Ibrahim Al Sahlawi,21,103.0,29.0,Blocked,0.055627532,Left Foot,Normal,Open Play,0
+7525,Saudi Arabia,Salem Mohammed Al Dawsari,27,92.0,39.0,Off T,0.03360385,Right Foot,Normal,Open Play,0
+7525,Saudi Arabia,Yasir Gharsan Al Shahrani,30,110.0,42.0,Off T,0.09728895,Head,Normal,Open Play,0
+7525,Russia,Denis Cheryshev,42,110.0,34.0,Goal,0.24924015,Left Foot,Normal,Open Play,1
+7525,Russia,Aleksandr Samedov,51,97.0,50.0,Off T,0.032339387,Right Foot,Normal,Open Play,0
+7525,Russia,Denis Cheryshev,62,108.0,24.0,Blocked,0.026239585,Left Foot,Normal,Open Play,0
+7525,Russia,Denis Cheryshev,64,107.0,39.0,Saved,0.12617204,Head,Normal,Open Play,0
+7525,Russia,Roman Zobnin,67,104.0,56.0,Saved,0.030546982,Right Foot,Normal,Open Play,0
+7525,Russia,Artem Dzyuba,70,115.0,37.0,Goal,0.29249918,Head,Normal,Open Play,1
+7525,Saudi Arabia,Salem Mohammed Al Dawsari,72,97.0,25.0,Off T,0.025765538,Right Foot,Normal,Open Play,0
+7525,Russia,Roman Zobnin,76,110.0,42.0,Off T,0.089740254,Head,Normal,Open Play,0
+7525,Saudi Arabia,Hattan Babhir,81,104.0,57.0,Blocked,0.025213882,Left Foot,Normal,Open Play,0
+7525,Russia,Daler Kuzyaev,83,86.0,38.0,Off T,0.02450558,Right Foot,Normal,Open Play,0
+7525,Russia,Denis Cheryshev,90,104.0,23.0,Goal,0.040819477,Left Foot,Normal,Open Play,1
+7525,Russia,Aleksandr Golovin,93,99.0,52.0,Goal,0.0744545,Right Foot,Normal,Free Kick,1
+7566,Sweden,Emil Peter Forsberg,4,114.0,17.0,Saved,0.007870639,Right Foot,Normal,Free Kick,0
+7566,Mexico,Miguel Arturo Layún Prado,9,92.0,58.0,Off T,0.006126076,Left Foot,Normal,Open Play,0
+7566,Sweden,Andreas Granqvist,11,112.0,36.0,Wayward,0.078457825,Head,Normal,Open Play,0
+7566,Sweden,Marcus Berg,11,116.0,36.0,Off T,0.31651607,Right Foot,Overhead Kick,Open Play,0
+7566,Sweden,Emil Peter Forsberg,14,96.0,56.0,Off T,0.019455789,Right Foot,Volley,Open Play,0
+7566,Mexico,Carlos Alberto Vela Garrido,16,104.0,46.0,Off T,0.08026171,Left Foot,Normal,Open Play,0
+7566,Sweden,Emil Peter Forsberg,17,110.0,38.0,Off T,0.18495595,Right Foot,Volley,Open Play,0
+7566,Mexico,Carlos Alberto Vela Garrido,21,99.0,63.0,Blocked,0.0071684807,Left Foot,Normal,Open Play,0
+7566,Mexico,José Andrés Guardado Hernández,22,116.0,40.0,Wayward,0.20374292,Head,Normal,Open Play,0
+7566,Mexico,Héctor Miguel Herrera López,22,117.0,22.0,Blocked,0.010197213,Right Foot,Normal,Open Play,0
+7566,Mexico,José Andrés Guardado Hernández,22,93.0,34.0,Off T,0.03579779,Left Foot,Normal,Open Play,0
+7566,Sweden,Emil Peter Forsberg,27,101.0,34.0,Blocked,0.077959776,Right Foot,Normal,Open Play,0
+7566,Sweden,Marcus Berg,30,115.0,42.0,Saved,0.32448578,Right Foot,Volley,Open Play,0
+7566,Sweden,Emil Peter Forsberg,32,105.0,30.0,Off T,0.08406631,Right Foot,Volley,Open Play,0
+7566,Mexico,Hirving Rodrigo Lozano Bahena,35,99.0,28.0,Blocked,0.04393479,Right Foot,Normal,Open Play,0
+7566,Mexico,Carlos Alberto Vela Garrido,38,106.0,54.0,Off T,0.03696837,Left Foot,Normal,Open Play,0
+7566,Mexico,Carlos Joel Salcedo Hernández,39,104.0,28.0,Blocked,0.036778748,Right Foot,Volley,Open Play,0
+7566,Mexico,Miguel Arturo Layún Prado,44,105.0,61.0,Saved,0.009557878,Right Foot,Normal,Open Play,0
+7566,Sweden,Marcus Berg,46,109.0,28.0,Off T,0.10989964,Left Foot,Normal,Open Play,0
+7566,Sweden,Viktor Claesson,49,109.0,41.0,Wayward,0.33955482,Right Foot,Normal,Open Play,0
+7566,Sweden,Ludwig Augustinsson,49,116.0,32.0,Goal,0.23465483,Left Foot,Normal,Open Play,1
+7566,Sweden,Emil Peter Forsberg,51,103.0,36.0,Off T,0.08776431,Left Foot,Normal,Open Play,0
+7566,Mexico,José Andrés Guardado Hernández,52,115.0,19.0,Off T,0.008584143,Left Foot,Normal,Open Play,0
+7566,Sweden,Ludwig Augustinsson,53,106.0,25.0,Off T,0.043391652,Right Foot,Normal,Open Play,0
+7566,Sweden,Marcus Berg,58,108.0,29.0,Saved,0.097953424,Head,Normal,Open Play,0
+7566,Sweden,Andreas Granqvist,61,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7566,Mexico,Carlos Joel Salcedo Hernández,63,80.0,54.0,Blocked,0.005298881,Right Foot,Normal,Open Play,0
+7566,Mexico,Marco Jhonfai Fabián De La Mora,65,90.0,48.0,Blocked,0.022069821,Right Foot,Normal,Open Play,0
+7566,Mexico,Carlos Joel Salcedo Hernández,67,111.0,31.0,Off T,0.06593669,Head,Normal,Open Play,0
+7566,Mexico,Javier Hernández Balcázar,69,106.0,40.0,Off T,0.111651056,Head,Diving Header,Open Play,0
+7566,Mexico,Héctor Alfredo Moreno Herrera,75,111.0,42.0,Blocked,0.06666666,Head,Normal,Open Play,0
+7566,Mexico,Carlos Alberto Vela Garrido,80,96.0,54.0,Blocked,0.03963313,Left Foot,Normal,Free Kick,0
+7566,Mexico,Javier Hernández Balcázar,80,116.0,29.0,Blocked,0.03585116,Right Foot,Half Volley,Open Play,0
+7566,Mexico,Carlos Alberto Vela Garrido,80,117.0,42.0,Off T,0.7177226,Head,Normal,Open Play,0
+7566,Mexico,Hirving Rodrigo Lozano Bahena,88,98.0,51.0,Off T,0.033147816,Right Foot,Normal,Open Play,0
+7566,Mexico,Héctor Miguel Herrera López,92,91.0,48.0,Saved,0.021690294,Left Foot,Normal,Open Play,0
+7566,Mexico,Hirving Rodrigo Lozano Bahena,92,102.0,21.0,Saved,0.011917301,Right Foot,Normal,Open Play,0
+8651,Sweden,Viktor Claesson,11,86.0,43.0,Off T,0.018292004,Right Foot,Normal,Open Play,0
+8651,England,Harry Kane,18,97.0,46.0,Off T,0.057993297,Right Foot,Normal,Open Play,0
+8651,England,Harry Maguire,29,110.0,44.0,Goal,0.061832782,Head,Normal,Open Play,1
+8651,England,Jordan Brian Henderson,34,94.0,58.0,Off T,0.008420511,Right Foot,Half Volley,Open Play,0
+8651,England,Raheem Sterling,44,111.0,51.0,Blocked,0.11924116,Right Foot,Normal,Open Play,0
+8651,Sweden,Marcus Berg,46,113.0,48.0,Saved,0.1108226,Head,Normal,Open Play,0
+8651,Sweden,Emil Peter Forsberg,51,97.0,13.0,Off T,0.006110725,Right Foot,Normal,Open Play,0
+8651,England,Raheem Sterling,53,115.0,32.0,Blocked,0.08364045,Right Foot,Overhead Kick,Open Play,0
+8651,England,Jesse Lingard,56,95.0,23.0,Blocked,0.014800565,Right Foot,Normal,Open Play,0
+8651,England,Jesse Lingard,57,98.0,48.0,Blocked,0.040688924,Right Foot,Normal,Open Play,0
+8651,England,Bamidele Alli,58,116.0,32.0,Goal,0.14410557,Head,Normal,Open Play,1
+8651,Sweden,Viktor Claesson,61,106.0,43.0,Saved,0.13745673,Right Foot,Normal,Open Play,0
+8651,Sweden,Viktor Claesson,61,113.0,36.0,Blocked,0.24123907,Left Foot,Normal,Open Play,0
+8651,Sweden,Ola Toivonen,61,105.0,47.0,Off T,0.0686475,Head,Normal,Open Play,0
+8651,England,Harry Maguire,65,111.0,30.0,Off T,0.08273663,Left Foot,Half Volley,Open Play,0
+8651,England,Bamidele Alli,67,102.0,29.0,Blocked,0.053019132,Left Foot,Half Volley,Open Play,0
+8651,England,Bamidele Alli,68,107.0,20.0,Blocked,0.011284669,Right Foot,Normal,Open Play,0
+8651,Sweden,Marcus Berg,70,110.0,42.0,Saved,0.16984412,Left Foot,Normal,Open Play,0
+8651,England,Jesse Lingard,81,98.0,43.0,Blocked,0.0804723,Left Foot,Normal,Open Play,0
+8651,Sweden,Ludwig Augustinsson,89,100.0,50.0,Off T,0.08177389,Left Foot,Normal,Free Kick,0
+7567,Germany,Marco Reus,5,113.0,22.0,Off T,0.012952975,Right Foot,Volley,Open Play,0
+7567,Germany,Sami Khedira,13,111.0,42.0,Saved,0.060433608,Head,Normal,Open Play,0
+7567,South Korea,Woo-Young Jung,18,87.0,49.0,Saved,0.019010931,Right Foot,Normal,Free Kick,0
+7567,South Korea,Yong Lee,19,91.0,50.0,Off T,0.018683761,Right Foot,Volley,Open Play,0
+7567,South Korea,Heung-Min Son,24,108.0,51.0,Off T,0.057621818,Right Foot,Volley,Open Play,0
+7567,Germany,Marco Reus,32,97.0,42.0,Blocked,0.06146504,Left Foot,Normal,Open Play,0
+7567,Germany,Timo Werner,38,108.0,51.0,Blocked,0.05455867,Right Foot,Normal,Open Play,0
+7567,Germany,Leon Goretzka,38,112.0,43.0,Wayward,0.07476272,Head,Normal,Open Play,0
+7567,Germany,Mats Hummels,38,116.0,37.0,Saved,0.3347433,Right Foot,Normal,Open Play,0
+7567,Germany,Mesut Özil,46,105.0,60.0,Blocked,0.010117099,Left Foot,Normal,Open Play,0
+7567,South Korea,Heung-Min Son,47,99.0,53.0,Off T,0.033090822,Right Foot,Normal,Open Play,0
+7567,South Korea,Woo-Young Jung,45,89.0,38.0,Saved,0.029391896,Right Foot,Normal,Open Play,0
+7567,Germany,Leon Goretzka,47,111.0,39.0,Saved,0.20739396,Head,Normal,Open Play,0
+7567,Germany,Toni Kroos,48,85.0,38.0,Off T,0.016595932,Right Foot,Normal,Open Play,0
+7567,Germany,Timo Werner,50,108.0,37.0,Off T,0.09489199,Right Foot,Volley,Open Play,0
+7567,South Korea,Heung-Min Son,51,119.0,31.0,Off T,0.049363878,Right Foot,Normal,Open Play,0
+7567,Germany,Joshua Kimmich,53,103.0,56.0,Blocked,0.033191342,Left Foot,Normal,Open Play,0
+7567,Germany,Sami Khedira,53,94.0,52.0,Blocked,0.022136997,Right Foot,Normal,Open Play,0
+7567,Germany,Toni Kroos,60,104.0,31.0,Blocked,0.10291238,Left Foot,Normal,Open Play,0
+7567,South Korea,Heung-Min Son,62,96.0,42.0,Off T,0.04893264,Right Foot,Normal,Open Play,0
+7567,Germany,Timo Werner,63,112.0,28.0,Off T,0.046130143,Right Foot,Normal,Open Play,0
+7567,Germany,Mario Gómez García,67,113.0,39.0,Saved,0.21808246,Head,Normal,Open Play,0
+7567,Germany,Toni Kroos,69,94.0,39.0,Off T,0.038651053,Left Foot,Normal,Open Play,0
+7567,Germany,Mario Gómez García,70,115.0,43.0,Blocked,0.18822618,Left Foot,Normal,Open Play,0
+7567,South Korea,Heung-Min Son,77,102.0,29.0,Off T,0.06689221,Right Foot,Normal,Open Play,0
+7567,Germany,Thomas Müller,81,112.0,44.0,Off T,0.1887936,Head,Normal,Open Play,0
+7567,Germany,Marco Reus,82,97.0,54.0,Off T,0.026506644,Right Foot,Normal,Open Play,0
+7567,Germany,Julian Brandt,83,109.0,29.0,Blocked,0.13213639,Right Foot,Normal,Open Play,0
+7567,Germany,Toni Kroos,83,95.0,33.0,Off T,0.027463825,Right Foot,Normal,Open Play,0
+7567,Germany,Mats Hummels,86,112.0,39.0,Off T,0.17120185,Other,Normal,Open Play,0
+7567,Germany,Toni Kroos,87,98.0,41.0,Saved,0.045900352,Right Foot,Normal,Open Play,0
+7567,South Korea,Woo-Young Jung,88,86.0,39.0,Saved,0.01863953,Right Foot,Normal,Open Play,0
+7567,South Korea,Jae-Sung Lee,89,98.0,42.0,Blocked,0.037488606,Left Foot,Normal,Open Play,0
+7567,South Korea,Young-Gwon Kim,91,115.0,42.0,Goal,0.47288835,Left Foot,Normal,Open Play,1
+7567,Germany,Thomas Müller,94,108.0,36.0,Wayward,0.11065246,Head,Normal,Open Play,0
+7567,Germany,Mats Hummels,94,115.0,47.0,Off T,0.08714318,Head,Normal,Open Play,0
+7567,South Korea,Heung-Min Son,95,116.0,32.0,Goal,0.92262584,Left Foot,Normal,Open Play,1
+7567,Germany,Thomas Müller,97,99.0,35.0,Blocked,0.041539717,Right Foot,Normal,Open Play,0
+7567,Germany,Julian Brandt,97,102.0,49.0,Saved,0.08329194,Right Foot,Normal,Open Play,0
+7567,Germany,Mats Hummels,98,106.0,35.0,Blocked,0.070449255,Left Foot,Normal,Open Play,0
+7567,Germany,Mats Hummels,98,113.0,39.0,Off T,0.1440755,Head,Normal,Open Play,0
+7541,Japan,Yūya Ōsako,2,104.0,48.0,Saved,0.3376846,Left Foot,Normal,Open Play,0
+7541,Japan,Shinji Kagawa,2,103.0,39.0,Blocked,0.23730883,Left Foot,Half Volley,Open Play,0
+7541,Japan,Shinji Kagawa,5,108.0,40.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7541,Colombia,Radamel Falcao García Zárate,11,112.0,43.0,Saved,0.24035126,Left Foot,Volley,Open Play,0
+7541,Japan,Takashi Inui,14,108.0,30.0,Off T,0.14577667,Right Foot,Normal,Open Play,0
+7541,Colombia,Juan Fernando Quintero Paniagua,15,93.0,49.0,Blocked,0.022535361,Left Foot,Normal,Open Play,0
+7541,Colombia,Oscar Fabián Murillo Murillo,25,110.0,34.0,Wayward,0.10747917,Head,Normal,Open Play,0
+7541,Colombia,Juan Guillermo Cuadrado Bello,25,101.0,60.0,Blocked,0.008843584,Right Foot,Normal,Open Play,0
+7541,Japan,Yūya Ōsako,31,112.0,26.0,Wayward,0.06617878,Right Foot,Normal,Open Play,0
+7541,Colombia,Radamel Falcao García Zárate,33,109.0,45.0,Saved,0.14382575,Right Foot,Volley,Open Play,0
+7541,Colombia,Juan Fernando Quintero Paniagua,38,100.0,60.0,Goal,0.010644076,Left Foot,Normal,Free Kick,1
+7541,Japan,Yūya Ōsako,53,117.0,30.0,Saved,0.083701745,Left Foot,Normal,Open Play,0
+7541,Japan,Takashi Inui,56,106.0,28.0,Saved,0.060330503,Right Foot,Normal,Open Play,0
+7541,Japan,Maya Yoshida,58,113.0,39.0,Off T,0.120759696,Head,Normal,Open Play,0
+7541,Japan,Hiroki Sakai,60,110.0,57.0,Off T,0.012992266,Right Foot,Half Volley,Open Play,0
+7541,Japan,Takashi Inui,65,105.0,25.0,Blocked,0.050535332,Right Foot,Normal,Open Play,0
+7541,Japan,Keisuke Honda,70,96.0,60.0,Saved,0.008464088,Left Foot,Normal,Open Play,0
+7541,Japan,Hiroki Sakai,72,114.0,49.0,Blocked,0.09609399,Right Foot,Normal,Open Play,0
+7541,Japan,Yūya Ōsako,72,117.0,39.0,Goal,0.1866343,Head,Normal,Open Play,1
+7541,Colombia,James David Rodríguez Rubio,77,112.0,54.0,Blocked,0.060488213,Left Foot,Normal,Open Play,0
+7541,Colombia,Jefferson Andrés Lerma Solís,77,113.0,47.0,Wayward,0.056293465,Other,Normal,Open Play,0
+7541,Colombia,Carlos Arturo Bacca Ahumada,77,109.0,31.0,Blocked,0.07248526,Right Foot,Normal,Open Play,0
+7541,Colombia,Oscar Fabián Murillo Murillo,77,111.0,42.0,Wayward,0.08330989,Head,Normal,Open Play,0
+7541,Japan,Yūya Ōsako,81,108.0,43.0,Wayward,0.13071316,Head,Normal,Open Play,0
+8655,Belgium,Eden Hazard,14,109.0,23.0,Off T,0.02582844,Left Foot,Normal,Open Play,0
+8655,France,Blaise Matuidi,17,92.0,38.0,Saved,0.024187952,Left Foot,Half Volley,Open Play,0
+8655,Belgium,Eden Hazard,18,107.0,21.0,Blocked,0.012269703,Right Foot,Normal,Open Play,0
+8655,Belgium,Toby Alderweireld,21,105.0,41.0,Saved,0.103834964,Left Foot,Normal,Open Play,0
+8655,France,Olivier Giroud,22,103.0,48.0,Off T,0.27923512,Left Foot,Normal,Open Play,0
+8655,France,Olivier Giroud,30,108.0,44.0,Off T,0.08539717,Head,Normal,Open Play,0
+8655,France,Olivier Giroud,31,107.0,32.0,Wayward,0.13975486,Left Foot,Normal,Open Play,0
+8655,France,Antoine Griezmann,32,98.0,30.0,Off T,0.039881397,Right Foot,Normal,Open Play,0
+8655,France,Olivier Giroud,33,109.0,36.0,Off T,0.16416734,Left Foot,Normal,Open Play,0
+8655,France,Antoine Griezmann,36,91.0,32.0,Off T,0.026532186,Left Foot,Normal,Open Play,0
+8655,France,Antoine Griezmann,38,96.0,50.0,Blocked,0.028874304,Left Foot,Normal,Open Play,0
+8655,France,Benjamin Pavard,38,114.0,53.0,Saved,0.07446188,Right Foot,Normal,Open Play,0
+8655,France,Blaise Matuidi,41,105.0,30.0,Wayward,0.10427744,Head,Normal,Open Play,0
+8655,France,Antoine Griezmann,44,96.0,57.0,Blocked,0.028889349,Left Foot,Normal,Free Kick,0
+8655,Belgium,Romelu Lukaku Menama,47,111.0,40.0,Off T,0.1676629,Head,Normal,Open Play,0
+8655,France,Olivier Giroud,50,107.0,31.0,Blocked,0.09775021,Right Foot,Normal,Open Play,0
+8655,France,Samuel Yves Umtiti,50,118.0,47.0,Goal,0.0802673,Head,Normal,Open Play,1
+8655,France,Blaise Matuidi,55,99.0,30.0,Blocked,0.05599482,Left Foot,Normal,Open Play,0
+8655,France,Olivier Giroud,55,112.0,34.0,Blocked,0.10079972,Left Foot,Normal,Open Play,0
+8655,Belgium,Toby Alderweireld,57,93.0,60.0,Off T,0.006324989,Right Foot,Normal,Open Play,0
+8655,Belgium,Kevin De Bruyne,60,107.0,38.0,Wayward,0.07526151,Right Foot,Volley,Open Play,0
+8655,Belgium,Marouane Fellaini-Bakkioui,64,108.0,40.0,Off T,0.12076645,Head,Normal,Open Play,0
+8655,France,Olivier Giroud,66,100.0,32.0,Off T,0.047261972,Left Foot,Normal,Open Play,0
+8655,Belgium,Kevin De Bruyne,75,95.0,34.0,Off T,0.037019253,Left Foot,Normal,Open Play,0
+8655,France,Paul Pogba,78,108.0,42.0,Off T,0.06375324,Head,Normal,Open Play,0
+8655,Belgium,Axel Witsel,80,91.0,27.0,Saved,0.017900085,Right Foot,Normal,Open Play,0
+8655,France,Antoine Griezmann,92,103.0,46.0,Saved,0.084246874,Right Foot,Normal,Open Play,0
+8655,France,Corentin Tolisso,95,107.0,31.0,Saved,0.15595363,Left Foot,Normal,Open Play,0
+8657,Belgium,Thomas Meunier,3,113.0,41.0,Goal,0.31685346,Right Foot,Volley,Open Play,1
+8657,England,Raheem Sterling,11,100.0,53.0,Blocked,0.044181537,Left Foot,Normal,Open Play,0
+8657,Belgium,Kevin De Bruyne,11,108.0,29.0,Saved,0.05882345,Right Foot,Normal,Open Play,0
+8657,England,Fabian Delph,13,91.0,31.0,Saved,0.036182866,Right Foot,Normal,Open Play,0
+8657,England,Ruben Loftus-Cheek,14,108.0,45.0,Saved,0.15455301,Head,Normal,Open Play,0
+8657,England,Harry Maguire,19,108.0,37.0,Saved,0.057117913,Head,Normal,Open Play,0
+8657,England,Harry Kane,22,104.0,41.0,Off T,0.09063098,Right Foot,Normal,Open Play,0
+8657,England,Raheem Sterling,23,97.0,29.0,Off T,0.03685726,Right Foot,Normal,Open Play,0
+8657,Belgium,Youri Tielemans,29,97.0,40.0,Blocked,0.04268021,Right Foot,Normal,Open Play,0
+8657,Belgium,Eden Hazard,33,106.0,51.0,Blocked,0.081707664,Right Foot,Normal,Open Play,0
+8657,Belgium,Youri Tielemans,34,96.0,43.0,Wayward,0.033672128,Right Foot,Half Volley,Open Play,0
+8657,Belgium,Toby Alderweireld,34,110.0,34.0,Off T,0.12817407,Right Foot,Volley,Open Play,0
+8657,Belgium,Kevin De Bruyne,44,104.0,52.0,Blocked,0.052199118,Right Foot,Normal,Open Play,0
+8657,Belgium,Romelu Lukaku Menama,46,104.0,30.0,Blocked,0.08785192,Left Foot,Normal,Open Play,0
+8657,England,Jesse Lingard,53,109.0,54.0,Off T,0.051518958,Right Foot,Half Volley,Open Play,0
+8657,England,Jesse Lingard,55,107.0,58.0,Blocked,0.010714026,Right Foot,Normal,Open Play,0
+8657,England,Harry Kane,65,100.0,48.0,Wayward,0.03272615,Right Foot,Volley,Open Play,0
+8657,England,Eric Dier,68,94.0,50.0,Saved,0.033268016,Right Foot,Normal,Open Play,0
+8657,England,Eric Dier,69,112.0,50.0,Blocked,0.44786552,Right Foot,Lob,Open Play,0
+8657,England,Harry Maguire,69,110.0,40.0,Off T,0.09484852,Head,Normal,Open Play,0
+8657,England,Eric Dier,72,109.0,43.0,Off T,0.10776293,Head,Normal,Open Play,0
+8657,England,Harry Maguire,73,111.0,33.0,Off T,0.11155334,Head,Normal,Open Play,0
+8657,Belgium,Dries Mertens,75,104.0,30.0,Off T,0.10808491,Right Foot,Normal,Open Play,0
+8657,Belgium,Thomas Meunier,79,109.0,55.0,Saved,0.05185313,Right Foot,Volley,Open Play,0
+8657,England,Marcus Rashford,79,99.0,23.0,Saved,0.025575599,Right Foot,Normal,Open Play,0
+8657,Belgium,Eden Hazard,81,112.0,35.0,Goal,0.3587584,Right Foot,Normal,Open Play,1
+8652,Russia,Denis Cheryshev,1,109.0,56.0,Blocked,0.05210773,Right Foot,Normal,Open Play,0
+8652,Russia,Artem Dzyuba,4,110.0,52.0,Blocked,0.059003275,Right Foot,Volley,Open Play,0
+8652,Croatia,Ante Rebić,6,113.0,42.0,Off T,0.26405528,Head,Normal,Open Play,0
+8652,Croatia,Mario Mandžukić,10,109.0,43.0,Wayward,0.13234654,Right Foot,Normal,Open Play,0
+8652,Croatia,Ivan Rakitić,15,98.0,23.0,Off T,0.045481052,Right Foot,Normal,Free Kick,0
+8652,Croatia,Ivan Perišić,27,109.0,50.0,Off T,0.08096986,Head,Normal,Open Play,0
+8652,Russia,Denis Cheryshev,30,94.0,34.0,Goal,0.054310873,Left Foot,Normal,Open Play,1
+8652,Croatia,Ante Rebić,32,94.0,30.0,Blocked,0.028538551,Right Foot,Normal,Open Play,0
+8652,Croatia,Ivan Perišić,33,115.0,37.0,Wayward,0.19544125,Head,Normal,Open Play,0
+8652,Russia,Sergei Ignashevich,36,118.0,27.0,Off T,0.013760027,Right Foot,Volley,Open Play,0
+8652,Russia,Denis Cheryshev,38,115.0,29.0,Off T,0.07732279,Left Foot,Normal,Open Play,0
+8652,Croatia,Andrej Kramarić,38,113.0,38.0,Goal,0.27280724,Head,Normal,Open Play,1
+8652,Croatia,Luka Modrić,49,88.0,53.0,Off T,0.007953062,Right Foot,Normal,Open Play,0
+8652,Croatia,Andrej Kramarić,51,105.0,40.0,Saved,0.087689966,Right Foot,Overhead Kick,Open Play,0
+8652,Croatia,Ante Rebić,57,97.0,20.0,Off T,0.010444446,Right Foot,Normal,Open Play,0
+8652,Croatia,Ivan Perišić,59,112.0,44.0,Post,0.15534396,Right Foot,Normal,Open Play,0
+8652,Russia,Artem Dzyuba,61,110.0,40.0,Saved,0.053181816,Head,Normal,Open Play,0
+8652,Croatia,Andrej Kramarić,62,90.0,31.0,Blocked,0.01865522,Right Foot,Normal,Open Play,0
+8652,Russia,Aleksandr Erokhin,71,113.0,44.0,Off T,0.18855411,Head,Normal,Open Play,0
+8652,Croatia,Luka Modrić,75,105.0,39.0,Blocked,0.10036894,Left Foot,Half Volley,Open Play,0
+8652,Croatia,Šime Vrsaljko,75,114.0,57.0,Blocked,0.015816402,Right Foot,Half Volley,Open Play,0
+8652,Croatia,Mario Mandžukić,76,111.0,39.0,Off T,0.10643736,Head,Normal,Open Play,0
+8652,Russia,Fyodor Smolov,93,117.0,64.0,Saved,0.005061581,Right Foot,Normal,Open Play,0
+8652,Croatia,Domagoj Vida,100,110.0,40.0,Goal,0.10867819,Head,Normal,Open Play,1
+8652,Russia,Ilya Kutepov,103,115.0,37.0,Wayward,0.16742577,Head,Normal,Open Play,0
+8652,Russia,Aleksandr Erokhin,104,114.0,35.0,Off T,0.093245715,Head,Normal,Open Play,0
+8652,Croatia,Dejan Lovren,109,101.0,20.0,Saved,0.00991792,Right Foot,Normal,Open Play,0
+8652,Russia,Daler Kuzyaev,111,103.0,52.0,Saved,0.036457207,Right Foot,Volley,Open Play,0
+8652,Russia,Mário Figueira Fernandes,114,114.0,41.0,Goal,0.24134423,Head,Normal,Open Play,1
+8652,Croatia,Luka Modrić,116,99.0,20.0,Off T,0.009529337,Right Foot,Normal,Open Play,0
+8652,Russia,Roman Zobnin,118,94.0,32.0,Saved,0.029163998,Right Foot,Normal,Open Play,0
+8652,Russia,Fyodor Smolov,121,109.0,41.0,Saved,0.7835,Right Foot,Normal,Penalty,0
+8652,Croatia,Marcelo Brozović,121,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+8652,Russia,Alan Dzagoev,122,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+8652,Croatia,Mateo Kovačić,123,109.0,41.0,Saved,0.7835,Right Foot,Normal,Penalty,0
+8652,Russia,Mário Figueira Fernandes,124,109.0,41.0,Off T,0.7835,Right Foot,Normal,Penalty,0
+8652,Croatia,Luka Modrić,125,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+8652,Russia,Sergei Ignashevich,125,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+8652,Croatia,Domagoj Vida,126,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+8652,Russia,Daler Kuzyaev,127,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+8652,Croatia,Ivan Rakitić,127,109.0,41.0,Goal,0.7835,Right Foot,Normal,Penalty,1
+7563,France,Olivier Giroud,14,106.0,28.0,Saved,0.08902341,Left Foot,Normal,Open Play,0
+7563,France,Raphaël Varane,15,112.0,42.0,Off T,0.07222413,Head,Normal,Open Play,0
+7563,France,Ousmane Dembélé,32,99.0,60.0,Off T,0.009843999,Right Foot,Normal,Open Play,0
+7563,France,Antoine Griezmann,38,101.0,60.0,Saved,0.010871868,Left Foot,Normal,Open Play,0
+7563,France,Ousmane Dembélé,44,96.0,59.0,Off T,0.009946421,Left Foot,Normal,Open Play,0
+7563,Denmark,Christian Dannemann Eriksen,46,95.0,51.0,Blocked,0.019755723,Right Foot,Normal,Open Play,0
+7563,France,Antoine Griezmann,50,92.0,53.0,Saved,0.021117477,Left Foot,Normal,Open Play,0
+7563,Denmark,Christian Dannemann Eriksen,53,81.0,44.0,Saved,0.008512876,Right Foot,Normal,Free Kick,0
+7563,France,Thomas Lemar,54,92.0,40.0,Blocked,0.026648624,Left Foot,Normal,Open Play,0
+7563,Denmark,Christian Dannemann Eriksen,58,101.0,37.0,Off T,0.07888575,Right Foot,Half Volley,Open Play,0
+7563,Denmark,Viktor Fischer,62,91.0,33.0,Blocked,0.026548343,Left Foot,Normal,Open Play,0
+7563,Denmark,Henrik Dalsgaard,65,104.0,66.0,Blocked,0.0052553928,Left Foot,Normal,Open Play,0
+7563,France,Nabil Fekir,69,101.0,19.0,Off T,0.009661348,Left Foot,Normal,Open Play,0
+7563,France,Olivier Giroud,73,108.0,33.0,Off T,0.09807604,Head,Normal,Open Play,0
+7563,France,Olivier Giroud,78,102.0,54.0,Off T,0.03951678,Left Foot,Half Volley,Open Play,0
+7563,France,Nabil Fekir,81,96.0,49.0,Saved,0.031210398,Left Foot,Normal,Open Play,0
+7556,Senegal,Youssouf Sabaly,5,87.0,40.0,Off T,0.018103616,Right Foot,Normal,Open Play,0
+7556,Senegal,Youssouf Sabaly,10,110.0,23.0,Saved,0.018439204,Right Foot,Normal,Open Play,0
+7556,Senegal,Sadio Mané,10,116.0,38.0,Goal,0.57378894,Other,Normal,Open Play,1
+7556,Senegal,M'Baye Babacar Niang,13,116.0,63.0,Saved,0.00702754,Right Foot,Half Volley,Open Play,0
+7556,Japan,Makoto Hasebe,15,95.0,34.0,Blocked,0.030451886,Right Foot,Normal,Open Play,0
+7556,Senegal,Ismaïla Sarr,21,108.0,43.0,Saved,0.13404049,Right Foot,Volley,Open Play,0
+7556,Senegal,Alfred John Momar N'Diaye,26,112.0,42.0,Wayward,0.11174557,Head,Normal,Open Play,0
+7556,Japan,Takashi Inui,33,108.0,29.0,Goal,0.03935943,Right Foot,Normal,Open Play,1
+7556,Senegal,M'Baye Babacar Niang,38,102.0,53.0,Saved,0.090780556,Left Foot,Half Volley,Open Play,0
+7556,Japan,Genki Haraguchi,39,101.0,57.0,Off T,0.02924008,Left Foot,Normal,Open Play,0
+7556,Japan,Yūya Ōsako,48,112.0,37.0,Saved,0.259631,Head,Normal,Open Play,0
+7556,Senegal,M'Baye Babacar Niang,49,104.0,54.0,Off T,0.064981826,Right Foot,Half Volley,Open Play,0
+7556,Senegal,Papa Alioune N'Diaye,50,99.0,37.0,Off T,0.08816641,Right Foot,Normal,Open Play,0
+7556,Senegal,M'Baye Babacar Niang,54,96.0,50.0,Saved,0.023896396,Left Foot,Normal,Open Play,0
+7556,Japan,Takashi Inui,63,108.0,23.0,Post,0.039034985,Right Foot,Normal,Open Play,0
+7556,Senegal,M'Baye Babacar Niang,70,115.0,36.0,Wayward,0.40785682,Left Foot,Backheel,Open Play,0
+7556,Senegal,Moussa Wagué,70,114.0,52.0,Goal,0.075420834,Right Foot,Normal,Open Play,1
+7556,Japan,Yūya Ōsako,74,111.0,43.0,Blocked,0.095532015,Left Foot,Normal,Open Play,0
+7556,Japan,Keisuke Honda,77,113.0,43.0,Goal,0.4889436,Left Foot,Normal,Open Play,1
+7556,Senegal,Cheikh N'Doye,83,115.0,43.0,Off T,0.13177194,Head,Normal,Open Play,0
+7556,Senegal,Salif Sané,91,102.0,41.0,Blocked,0.052775476,Head,Normal,Open Play,0
+7556,Senegal,Mame Biram Diouf,93,112.0,45.0,Off T,0.079468675,Left Foot,Overhead Kick,Open Play,0
+7559,Saudi Arabia,Hussain Al Mogahwi,2,98.0,56.0,Off T,0.026144106,Right Foot,Normal,Open Play,0
+7559,Saudi Arabia,Salem Mohammed Al Dawsari,11,94.0,26.0,Off T,0.018380644,Right Foot,Normal,Open Play,0
+7559,Egypt,Marwan Mohsen,12,102.0,23.0,Wayward,0.021711508,Left Foot,Normal,Open Play,0
+7559,Saudi Arabia,Salem Mohammed Al Dawsari,14,99.0,44.0,Off T,0.06795994,Right Foot,Normal,Open Play,0
+7559,Egypt,Mohamed Salah,21,101.0,48.0,Goal,0.10416558,Left Foot,Lob,Open Play,1
+7559,Egypt,Mohamed Salah,23,107.0,38.0,Off T,0.4475475,Left Foot,Lob,Open Play,0
+7559,Saudi Arabia,Hattan Babhir,24,86.0,36.0,Saved,0.015093114,Left Foot,Normal,Open Play,0
+7559,Saudi Arabia,Yasir Gharsan Al Shahrani,29,100.0,22.0,Off T,0.026268508,Right Foot,Normal,Open Play,0
+7559,Saudi Arabia,Mohammed Al Burayk,31,95.0,60.0,Off T,0.009558939,Right Foot,Normal,Open Play,0
+7559,Egypt,Mahmoud Ibrahim Hassan,32,105.0,30.0,Off T,0.12628312,Right Foot,Half Volley,Open Play,0
+7559,Egypt,Mahmoud Ibrahim Hassan,33,101.0,29.0,Off T,0.054578535,Right Foot,Normal,Open Play,0
+7559,Saudi Arabia,Salman Mohammed Al Faraj,36,103.0,45.0,Blocked,0.15514064,Left Foot,Normal,Open Play,0
+7559,Saudi Arabia,Fahad Mosaed Al Muwallad Al Harbi,40,108.0,40.0,Saved,0.7835,Right Foot,Normal,Penalty,0
+7559,Saudi Arabia,Abdullah Ibrahim Otayf,40,104.0,45.0,Blocked,0.11193772,Right Foot,Volley,Open Play,0
+7559,Saudi Arabia,Salman Mohammed Al Faraj,50,108.0,40.0,Goal,0.7835,Left Foot,Normal,Penalty,1
+7559,Saudi Arabia,Hattan Babhir,53,112.0,54.0,Off T,0.047208663,Right Foot,Volley,Open Play,0
+7559,Egypt,Mahmoud Ibrahim Hassan,56,108.0,40.0,Off T,0.10016992,Head,Normal,Open Play,0
+7559,Saudi Arabia,Hussain Al Mogahwi,57,100.0,61.0,Blocked,0.010199119,Right Foot,Normal,Open Play,0
+7559,Saudi Arabia,Hattan Babhir,59,90.0,49.0,Off T,0.022161836,Right Foot,Normal,Open Play,0
+7559,Saudi Arabia,Hussain Al Mogahwi,62,96.0,41.0,Off T,0.03571275,Right Foot,Volley,Open Play,0
+7559,Saudi Arabia,Hussain Al Mogahwi,68,110.0,49.0,Saved,0.09736647,Head,Normal,Open Play,0
+7559,Saudi Arabia,Mohanad Aseri Abu Radiah,69,115.0,49.0,Saved,0.10910001,Head,Normal,Open Play,0
+7559,Egypt,Mohamed Naser Elsayed Elneny,70,98.0,51.0,Off T,0.040299565,Right Foot,Normal,Open Play,0
+7559,Saudi Arabia,Salman Mohammed Al Faraj,73,88.0,43.0,Off T,0.03069722,Left Foot,Normal,Free Kick,0
+7559,Egypt,Amr Medhat Warda,76,102.0,22.0,Blocked,0.028970212,Right Foot,Normal,Open Play,0
+7559,Saudi Arabia,Mohammed Al Burayk,80,95.0,30.0,Blocked,0.06562346,Right Foot,Normal,Free Kick,0
+7559,Saudi Arabia,Salem Mohammed Al Dawsari,80,116.0,30.0,Saved,0.08890756,Right Foot,Volley,Open Play,0
+7559,Saudi Arabia,Abdullah Ibrahim Otayf,90,101.0,58.0,Blocked,0.020325344,Right Foot,Normal,Open Play,0
+7559,Saudi Arabia,Salem Mohammed Al Dawsari,94,116.0,53.0,Goal,0.021029433,Right Foot,Half Volley,Open Play,1
